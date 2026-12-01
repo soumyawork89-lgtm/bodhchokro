@@ -1,0 +1,17 @@
+BodhSutra | Bengali verb morphology and formal semantics
+PHASE 1 — static web application
+
+UPLOAD TO GITHUB PAGES
+1. Create a separate repository named bodhsutra. Keep the multilingual dictionary repository unchanged.
+2. Upload index.html, style.css, app.js and the entire data folder to its root. Do not upload the outer ZIP itself. README.txt may also be uploaded.
+3. Settings > Pages > Build and deployment > Deploy from a branch > main > /(root) > Save.
+4. Open the URL displayed by Pages. Enable Issues in repository Settings > General > Features to allow suggestions. GitHub users submit suggestions as issues; the maintainer reviews and publishes changes. No automatic approval or public write access.
+
+MORPHOLOGY DATA
+All 59,349 source morphology records are included in data/verbs.csv. The uploaded CSV encoded every row as a single quoted field; the five columns have been restored without changing any values. The hosted website uses its own local CSV and does not fetch external morphology data. The standalone preview includes the same CSV inline for offline testing. The 737 source inventory lemmas remain unchanged; the morphology file contains 737 nonblank parent lemmas and 47 records with missing parent words. All rows are preserved, but the 47 incomplete records are not indexed. The searchable morphology count is 59,302 before any Admin deletions. No missing inflections have been invented. Source: BengaliAI/bengaliAnalyzer (BSD-3-Clause): https://github.com/BengaliAI/bengaliAnalyzer . IMPORTANT: obtain and include the exact upstream LICENSE file before public redistribution; the original notice could not be retrieved in the build environment: https://github.com/BengaliAI/bengaliAnalyzer/blob/main/LICENSE .
+
+SEMANTIC DATA
+The 737-verb inventory is from BodhSutra_737_Verbs_Semantic_Components.xlsx. The 39 original curated records come from bangla_verb_senses.json in the original starter project. Eight explicit causative analyses follow the previously established causative design (including Causee and inherited base roles). They are not externally validated. The 707 automatically estimated workbook rows have deliberately not been exposed as validated analyses. Missing fields remain unspecified; the 39 curated records are preserved as supplied. The full original workbook remains your separate research resource.
+
+ADMIN
+Use the separate offline admin-tool.html (outside the site folder in the ZIP). Open the file in a browser, load data/lexicon.js, edit/add a reviewed semantic record, hide/restore individual semantic records or whole lemmas, then export lexicon.js. Replace the repository's data/lexicon.js with the exported file and commit it using your GitHub account. Only users with repository write rights can publish data. The editor itself is NOT authentication; do not upload it publicly. Keep a backup of the original file and use Git version history. To update morphology, use the private Admin tool’s Update morphology CSV section. Choose the COMPLETE replacement CSV, inspect counts and preview, then export verbs.csv. Open the repository data folder and upload the exported file as data/verbs.csv, commit to main. Newly added parent lemmas are indexed and browsable; no semantic facts are generated from morphology alone. Publishing a semantic lemma alone does not create a morphology paradigm. Deleting a lemma also filters its morphology when loaded. No central submission service or automatic generation in this static version.
