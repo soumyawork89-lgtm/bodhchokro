@@ -1,0 +1,6 @@
+Upload index.html and sitemap.xml to the bodhsutra repository root; retain all other files.
+Open https://search.google.com/search-console/ and add URL prefix https://soumyawork89-lgtm.github.io/bodhsutra/
+Choose HTML file verification, download the exact Google-provided file and upload it to the repository root. Once deployed, click Verify.
+In Sitemaps submit sitemap.xml. In URL Inspection inspect the homepage and request indexing.
+The project is hosted in a subdirectory. robots.txt is read at the host root, so this package intentionally does not add a project-level robots.txt.
+No verification token has been fabricated. Google controls crawling, indexing, and ranking. The application body, stylesheet links and existing script references are unchanged.
