@@ -1,0 +1,23 @@
+BodhSutra v34 — GitHub Pages incremental update
+
+1. Back up your current repository or use a new Git branch before replacing files.
+2. Extract this ZIP. Upload ALL 12 files listed below into the ROOT of the existing bodhsutra repository. Replace index.html and pos-v33.js when prompted. Do not upload the ZIP itself.
+
+index.html
+pos-v33.js
+grammar-v34.js
+samas-v34.js
+samas-ui-v34.js
+syntax-v34.js
+syntax-ui-v34.js
+voice-v34.js
+sentence-inventory-v34.js
+sentences-v34.json
+NOTICE-v33.txt
+LICENSE-tessdata.txt
+
+3. Keep all existing data and older modules: lexicon.js, verbs.csv, complex_predicates.csv, sequence_verbs.csv, style.css, grammar-v25.js, pos-v31.js, karak-v27.js, sentence-v27.js, word-formation-v20.js, app-semantic-composition-v22.js, nominal-ui-v25.js, phrase-ui-v25.js, verbnet-v19.js, semantics-lab-v31.js, etc. The new index uses grammar-v34.js instead of grammar-v33.js; keep the old file for rollback. No manual edits or Colab required. The homepage is based on the saved v33r3 index, not a fresh copy of live GitHub edits.
+4. Commit with message 'BodhSutra v34: corrected samasa, voice controls and syntax laboratory'. After deployment use Ctrl+Shift+R.
+5. Test দাদু-দিদা, মামা মামি, মামাবাড়ি, গাছপাকা, নীলকণ্ঠ; check all legacy analysis tabs, and load the syntax inventory. Test microphone only in a supported browser with Bengali recognition permission; speech may be sent to browser provider. Auto-submit is opt-in; edit transcription first. The browser may not provide Bengali text-to-speech.
+
+Research limits: samasa classification follows the requested traditional taxonomy, with competing readings and lexicalized exceptions. No universal coverage. No automatic syntactic proof of movement, Case, full GB or Minimalist phase constraints, and no rule-by-rule attribution to Chatterji. Syntax is a bounded candidate chart parser and diagnostic views. The 10,000 examples are generated and not individually validated. The original 5,500 lexical entries retain prior provisional status. TEST-v34.txt and test-v34.cjs are developer documentation/tests; no need to upload them.

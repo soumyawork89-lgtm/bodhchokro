@@ -1,0 +1,59 @@
+PASS দাদু-দিদা
+PASS দাদুদিদা
+PASS দাদু দিদা
+PASS মামা-মামি
+PASS মামামামি
+PASS মামা মামী
+PASS বাবা মা
+PASS খালা-খালু
+PASS চা-বিস্কুট
+PASS দা-কুমড়া
+PASS আয়-ব্যয়
+PASS আমরা
+PASS হাতে-কলমে
+PASS কাঁচামিঠা
+PASS স্মৃতিসৌধ
+PASS তুষারশুভ্র
+PASS মুখচন্দ্র
+PASS মনমাঝি
+PASS রথদেখা
+PASS ঢেঁকিছাঁটা
+PASS গুরুদক্ষিণা
+PASS গাছপাকা
+PASS মামাবাড়ি
+PASS অকালমৃত্যু
+PASS অজানা
+PASS পীতাম্বর
+PASS আশীবিষ
+PASS হাতাহাতি
+PASS বেতার
+PASS সেতার
+PASS ত্রিফলা
+PASS শতাব্দী
+PASS পঞ্চবটী
+PASS উপনদী
+PASS দুর্ভিক্ষ
+PASS অনুকূল
+PASS আমরণ
+PASS প্রতিদিন
+PASS গ্রামান্তর
+PASS দর্শনমাত্র
+PASS সবুজ বাঁচাও কমিটি
+PASS গাছপাকা alternative retained
+PASS নীলকণ্ঠ contextual external possessor
+PASS unknown no forced samasa
+PASS productive kinship not explicit lexical pair
+PASS productive nested compound
+PASS 5,500 base inventory retained
+PASS derivation retained
+PASS inflection retained
+PASS inventory unique
+PASS 50 construction groups
+PASS voice compound route
+PASS voice derivation route
+PASS voice literal dictation
+PASS bounded full-span phrase tree
+PASS OSV movement hypothesis
+56 functional assertions passed. Not a corpus accuracy estimate.
+
+Browser smoke test: Chromium, original v32 JavaScript modules and saved local lexicon/verbs.csv, scripts injected into the recovered HTML with fetch fixtures. Normal URL navigation was blocked by browser administrator policy. Observed 5,500 inventory entries and 34,063 source verb-form records; 21 microphone buttons; seven sample compound renders; candidate phrase tree for রাম বই পড়ল; 10,000 inventory entries accessible; VBN retained in POS; no page JavaScript exceptions. Real microphone/audio and live GitHub deployment not tested. Sentence database is constructed, not an independent gold corpus.
