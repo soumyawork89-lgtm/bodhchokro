@@ -1,0 +1,13 @@
+Theoretical sources consulted for v38 (not an exhaustive literature review)
+
+Rizzi, L. (1997). The fine structure of the left periphery. In L. Haegeman (Ed.), Elements of grammar. Springer. https://doi.org/10.1007/978-94-011-5420-8_7
+
+Bayer, J., Dasgupta, P., Mukhopadhyay, S., & Ghosh, R. (2014, February). Functional structure and the Bangla discourse particle “to”. SALA 30, Hyderabad. Especially sections 6–7, pp. 10–11. https://ling.sprachwiss.uni-konstanz.de/pages/StructureUtterance/web/Events_files/Bayer_Dasgupta_MukhopadhyayGhosh_SALA.pdf
+
+Bayer, J., & Dasgupta, P. (2016). Emphatic topicalization and the structure of the left periphery: Evidence from German and Bangla. Syntax, 19(4), 309–353. https://doi.org/10.1111/synt.12125
+
+Syntactic and semantic analysis of Bangla to, je and ar: A pragmatic interlude. Dissertation, chapter 5 (publicly accessible text consulted). https://www.academia.edu/61642078/SYNTACTIC_AND_SEMANTIC_ANALYSIS_OF_BANGLA_to_je_AND_ar_A_PRAGMATIC_INTERLUDE
+
+Thompson, H.-R. (2006). Negation patterns in Bengali. Bulletin of the School of Oriental and African Studies. https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/negation-patterns-in-bengali/3274146BA5A63CB917CD0A2ED4379460
+
+Implementation uses a surface constituency tree and separately labels cartographic hypotheses. Rizzi's original hierarchy is not claimed to contain PrtP. The Bengali-specific PrtP analyses, including movement hypotheses for to and emphatic je, are not a complete implementation of the theoretical literature. The available text does not resolve every particle reading.

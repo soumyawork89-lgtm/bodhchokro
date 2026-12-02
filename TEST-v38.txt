@@ -1,0 +1,9 @@
+BodhSutra v38 functional verification
+
+JavaScript syntax checks: passed (syntax-v38.js, syntax-ui-v38.js).
+Existing v37 tests: 20 smoke cases, each checking a nonempty tree and children; 12 targeted linguistic assertions passed.
+New particle-specific checks: 26 cases passed, each verifying full-span candidate status and a targeted reading or projection. Includes negative and nonnegative na, two na tokens, prefix nonfinite negation, negative response, tag, to narrow/wide scope candidates, je vs C, ar vs coordination, ki vs ki with long vowel, and attached focus clitics.
+200 selected discourse-particle construction records from the existing sentence inventory: all 200 obtained full-span candidate parses. This is coverage, not accuracy. No claim about full 10,000-sentence v38 coverage.
+Local Chromium: loaded existing homepage and scripts via local injection, verified the runtime BodhLab particle inventory exposes 63 entries, selected the cartography view, submitted two multi-particle sentences, and confirmed PrtP / NegP rendering with no page errors.
+
+Limitations: automatic full-span parse does not prove correctness. Text alone cannot resolve all force, scope, prosody, particle attachment or movement ambiguities. Narrow/wide movement is generated only where the host is recoverable in the selected chart tree; other positions may remain surface-anchored candidates. The Rizzi split-CP view is schematic. Embedded emphatic topicalization, full feature checking, ForceP movement, phase constraints, and LF licensing/c-command of ar are not implemented exhaustively. The 63-entry reference inventory includes adverbs, connectives and interjections, not 63 uniformly classified particles. Actual GitHub deployment and mic recognition were not tested.

@@ -1,0 +1,12 @@
+BodhSutra v38 — Particle-aware syntax and cartographic analysis
+
+If v37 is installed, upload these THREE files together to the repository root:
+index.html
+syntax-v38.js
+syntax-ui-v38.js
+
+The updated index references only the new syntax scripts, preserving the previous grammar, POS, semantics, lexicon, sentence inventory and voice modules. Do not delete old files. Commit changes and hard-refresh after GitHub Pages deployment.
+
+For installations earlier than v37, upload the retained website modules included in this ZIP as needed, keeping your original v32 base files (including lexicon.js, verbs.csv, style.css and existing modules). The ZIP is an update to the existing repository, not a standalone site.
+
+TEST-v38.txt, SOURCES-v38.txt, UPLOAD-v38.txt and test*.cjs are local documentation/testing resources; no need to upload. Client-side rules are not displayed in the interface, but public JavaScript is inspectable.

@@ -1,0 +1,30 @@
+const vm=require('vm'),fs=require('fs'),path=require('path'),assert=require('assert');let base=process.argv[2]||'/mnt/data/v36-test-site';let c={console};c.window=c;c.globalThis=c;vm.createContext(c);for(const f of ['lexicon.js','grammar-v25.js','pos-v31.js','pos-v33.js','samas-v34.js','rules-data-v35.js','rules-v35.js','lexicon-v36.js','rules-v36.js','grammar-v36.js'])vm.runInContext(fs.readFileSync(path.join(base,f),'utf8'),c);c.BodhOpenGrammar.ingestCSV(fs.readFileSync(path.join(base,'verbs.csv'),'utf8'));vm.runInContext(fs.readFileSync(path.join(__dirname,'syntax-v38.js'),'utf8'),c);const parse=s=>c.BodhSyntaxV38.parse(s).sentences[0];const has=(r,w,p)=>r.particles.some(x=>x.word===w&&x.projection===p);const node=(x,k)=>x?.category===k||x?.children?.some(y=>node(y,k));
+const checks=[
+['তুমি না বইটা পড়ো।',r=>has(r,'না','PrtP')&&!has(r,'না','NegP')],
+['সে যাবে না।',r=>has(r,'না','NegP')],
+['সে না আসতে পারে।',r=>has(r,'না','NegP')],
+['তুমি তো যাবে না।',r=>has(r,'তো','PrtP')&&has(r,'না','NegP')],
+['তুমি আসবে তো?',r=>r.clauseForce==='Interrogative'&&r.movements.some(x=>x.type.startsWith('TP movement'))],
+['সে আসবে, না?',r=>has(r,'না','PrtP')&&!has(r,'না','NegP')],
+['না, সে আসবে।',r=>has(r,'না','RespP')&&!has(r,'না','NegP')],
+['সে তো বই পড়েছে।',r=>node(r.cartographicTree,'PrtP')&&r.movements.some(x=>x.type.startsWith('XP movement'))],
+['সে আজ তো আসবে।',r=>has(r,'তো','PrtP')&&r.particles[0].host==='আজ'],
+['সে বই পড়েছে তো।',r=>r.movements.some(x=>x.type.startsWith('TP movement'))],
+['সে যে আসবে।',r=>has(r,'যে','PrtP')&&r.movements.some(x=>x.target==='Spec-PrtP')],
+['আমি জানি যে সে আসবে।',r=>has(r,'যে','C')&&r.clauses.length>=2],
+['রাম আর সীতা যাবে।',r=>has(r,'আর','Conj')],
+['সে আর যাবে না।',r=>has(r,'আর','PolP')&&has(r,'না','NegP')],
+['সে আবার আসবে।',r=>has(r,'আবার','Adv')],
+['রামই বই পড়েছে।',r=>has(r,'ই','FocP (local candidate)')&&node(r.cartographicTree,'FocP')],
+['রামও এসেছে।',r=>has(r,'ও','FocP (local candidate)')],
+['তুমি কি যাবে?',r=>has(r,'কি','IntP')&&r.clauseForce==='Interrogative'],
+['তুমি কী খাবে?',r=>has(r,'কী','Pron')&&!has(r,'কী','IntP')],
+['তুই আসবি তো রে।',r=>has(r,'তো','PrtP')&&has(r,'রে','PrtP')],
+['সে নাকি আসবে।',r=>has(r,'নাকি','PrtP')],
+['সে যেন আসে।',r=>has(r,'যেন','PrtP')],
+['না খেয়ে সে চলে গেল।',r=>has(r,'না','NegP')&&r.particles[0].host==='খেয়ে'],
+['তুমি না বলো না।',r=>has(r,'না','PrtP')&&has(r,'না','NegP')],
+['সে আসবে নাকি যাবে?',r=>has(r,'নাকি','IntP')],
+['তুমি না কাল এসো না।',r=>has(r,'না','PrtP')&&has(r,'না','NegP')]];
+for(const [s,f] of checks){const r=parse(s);assert(r.status==='candidate',s+' status '+r.status);assert(f(r),s+' '+JSON.stringify(r.particles));}console.log(checks.length+' particle-specific assertions passed');
+const inv=JSON.parse(fs.readFileSync(path.join(base,'sentences-v34.json'),'utf8'));const group=inv.filter(x=>/particle/i.test(x.construction||x.construction_id||'')||/particle/i.test(x.construction_bn||''));console.log('Selected construction rows:',group.length);let counts={};for(const x of group){const r=parse(x.sentence);counts[r.status]=(counts[r.status]||0)+1;}console.log('Particle construction coverage:',counts);
