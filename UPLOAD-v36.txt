@@ -1,0 +1,8 @@
+If v35 is already installed, upload/replace these six files in the repository root:
+index.html
+lexicon-v36.js
+rules-v36.js
+grammar-v36.js
+rules-ui-v36.js
+NOTICE-v36.txt
+Keep rules-data-v35.js, rules-v35.js, samas-v34.js, voice-v35.js and all older modules. The new engine imports the v35 reference layer. If v35 has not been installed, upload all website files in this ZIP (excluding UPLOAD-v36.txt and TEST-v36.txt). Older v32 dependencies, lexicon.js, verbs.csv and style.css must remain in the existing repository. No manual edits or server are required. The research archive is separate and not required by the browser. After GitHub Pages deploys, refresh with Ctrl+Shift+R.
