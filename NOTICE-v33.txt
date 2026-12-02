@@ -1,0 +1,17 @@
+BodhSutra v33r3 — lexical source attribution
+New 3,190 nominal headword candidates were selected from the locally installed
+Tesseract tessdata_fast Bengali language word DAWG (ben.traineddata, extracted
+with combine_tessdata and dawg2wordlist). Upstream:
+https://github.com/tesseract-ocr/tessdata_fast
+Copyright 1988–1995 Hewlett Packard Company; 2006–2022 Google Inc.
+Licensed under Apache License 2.0; see LICENSE-tessdata.txt.
+Changes: normalized and deduplicated Bengali strings, excluded known verb
+surface forms and suspected inflections, ranked remaining strings using one
+or more potential nominal affix families, selected 3,190 candidates, and
+assigned provisional nominal labels. The source is an OCR lexicon, not a
+linguistically annotated dictionary. No claim of verified POS, roots,
+segmentation or dictionary headword status. The other 2,310 entries are from
+the earlier BodhSutra seed and the user's existing verb database, also not
+independently expert-reviewed. Preserve existing source notices for verbs.csv.
+The candidate generation, scoring, and classification rules are BodhSutra
+additions and are not annotations provided by Tesseract.
