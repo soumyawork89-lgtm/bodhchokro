@@ -1,0 +1,26 @@
+Local Chromium checks with saved v42 SEO markup and injected existing scripts, archived lexical/morphological data, and local inventory response. No live GitHub navigation or submission.
+All saved-page analysis and project panels have persistent controls.
+Sandhi split row buttons present
+Sandhi join row buttons present
+Sandhi join feedback captures specific row and input.
+Compound row buttons present
+Derivation row buttons present
+Verb sample: মনে হয়Lexical constructionFormMeaningSubject case (finite use)Complementমনে হওয়াfiniteepistemic impression / seemGenitivePropositionSuggest correcti
+Individual predicate lambda and event semantics buttons present; exact lambda copied.
+Pragmatics expressions 4 সে তো আসবে না।FeatureAnalysisSubjectসেSuggest correctionEvent lemmaআসাSuggest correctionFinite head lemmaআসাSuggest correctionOperatorBase eventSuggest correctionTense / aspectSimple futureSuggest correctionPolarityNegativeSuggest correctionEvent realisationUnresolvedSuggest correctionComplement materialNoneSuggest correctionRecorded lemma candidatesআসাSuggest correctionDiscourse scope is unresolv
+posResults rendered; feedback present
+nominalResults rendered; feedback present
+nominalParadigm rendered; feedback present
+frameResults rendered; feedback present
+karakResults rendered; feedback present
+deriveResults rendered; feedback present
+phraseResults rendered; feedback present
+sentenceResults rendered; feedback present
+syntaxResultsV34 rendered; feedback present
+labGenResults rendered; feedback present
+Re-rendered Sandhi row buttons present
+Repeat refresh does not duplicate controls.
+GitHub draft payload captures current result and pending-review status; no actual issue submitted.
+Page errors: []
+
+SEO metadata, canonical URL, structured data and title match saved v42 SEO release. Only feedback script/style references and visible release markers changed.
