@@ -1,0 +1,12 @@
+BodhSutra v40
+Prerequisite: v39 installed. Upload the following files to the repository root and commit. Do not remove previous modules or data.
+index.html
+predicates-v40.js
+nominal-v40.js
+pos-v40.js
+morphology-v40.js
+syntax-v40.js
+syntax-ui-v40.js
+interface-v40.js
+ipa-v40.js
+No manual editing required. Refresh after GitHub Pages deploys.
