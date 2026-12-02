@@ -1,0 +1,9 @@
+BodhSutra v37 verification
+
+Node syntax validation: both JS files passed.
+20 representative phrase/sentence smoke checks (tree presence) passed.
+12 targeted linguistic assertions passed: SOV, object fronting, embedded clause, Principle A/c-command candidate, infinitive, omitted subject, phrase vs sentence, instrument, zero copula, experiencer, coordination, historical form.
+Batch: all 10,000 v34 constructed sentences processed; 9,602 full-span candidate trees, 398 partial. Candidate coverage 96.02%; NOT linguistic accuracy. No gold reference trees.
+Local Chromium with saved homepage, injected scripts and mocked local file fetches: six sentence checks, framework switching, inventory selection and microphone-control presence passed. No page errors. Normal browser navigation was blocked by the environment; deployment and actual microphone input not tested. The old verb lookup in the local browser reported unavailable; parser uses the v36 morphology fallback.
+Limit: 60 lexical tokens per sentence, 12 sentences per submission. Bounded candidate parser with imperfect POS, lexical frames, role assignment and movement inference. Full GB/Minimalism, exact historical grammar attribution and automatic proof of phase constraints are not implemented.
+The 10,000 sentence inventory was used for batch evaluation, not direct lookup or statistical training.

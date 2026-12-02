@@ -1,0 +1,12 @@
+BodhSutra v37 — Automatic syntax parser
+
+If v36 is installed, upload these THREE files together to the repository root:
+index.html
+syntax-v37.js
+syntax-ui-v37.js
+
+The supplied index.html replaces the v34 syntax script references and preserves the existing tab ID for voice/navigation compatibility. Do not edit the scripts or remove older files.
+For an installation from v32, also upload the retained modules included in this ZIP. Keep existing v32 scripts, style.css, lexicon.js, verbs.csv and existing data files.
+Commit changes and hard-refresh after deployment.
+TEST-v37.txt and UPLOAD-v37.txt are local documentation; no need to upload.
+The rules are not displayed in the UI. Public browser JavaScript remains inspectable in developer tools.
