@@ -1,0 +1,8 @@
+BodhSutra v39 — update from v38
+
+Upload ONLY these three website files from this ZIP to the repository root:
+1. index.html (replace existing)
+2. frontend-v39.css (new)
+3. ipa-v39.js (new)
+
+Keep style.css, lexicon.js, verbs.csv, all existing v38 and older JavaScript modules, data files, notices and licence files. This package is an incremental v38 update, not a standalone site. No manual index changes, new server, or API key are required. The new index already references the new assets. Commit changes, wait for GitHub Pages deployment, then reload using Ctrl+Shift+R. The TEST file and these instructions need not be uploaded. Preview screenshots are provided separately. If you have independently modified the live homepage since the saved v38 homepage, merge those changes first.
