@@ -1,0 +1,19 @@
+BodhSutra v35 — GitHub Pages incremental update
+Extract the ZIP. Upload these 14 files into the ROOT of the existing bodhsutra repository, replacing matching names. Keep all old modules and data files. No code edits needed.
+
+index.html
+rules-data-v35.js
+rules-v35.js
+rules-ui-v35.js
+grammar-v35.js
+voice-v35.js
+samas-v34.js
+pos-v33.js
+syntax-v34.js
+syntax-ui-v34.js
+sentence-inventory-v34.js
+sentences-v34.json
+NOTICE-v33.txt
+LICENSE-tessdata.txt
+
+TEST-v35.txt, test-v35.cjs and this file are documentation and tests only. Do not upload ZIP itself. Preserve lexicon.js, verbs.csv, style.css, grammar-v25.js, word-formation-v20.js, pos-v31.js, and all other v32/v34 dependencies. If v34 already uploaded successfully, only the first six files are new or changed. Commit: BodhSutra v35 - workbook-based Samas Pratyaya Sandhi. After Pages deployment hard-refresh. Test দাদু-দিদা, গাছপাকা, পঙ্কজ, দৈনিক, সামাজিকতা, বিদ্যালয়, দিগন্ত, মনোরম, নরেন্দ্র and the join form. No Python, Colab or paid API. Microphone browser support and permissions vary. See TEST-v35.txt for limitations.
