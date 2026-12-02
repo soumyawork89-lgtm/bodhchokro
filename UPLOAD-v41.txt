@@ -1,0 +1,16 @@
+BodhSutra v41 — IPA, predicate semantics and community review
+
+Prerequisite: the v40 release is installed. Upload these files together to the repository root:
+index.html
+app-semantics-v41.js
+predicate-semantics-v41.js
+interface-v41.js
+ipa-v41.js
+feedback-v41.js
+feedback-v41.css
+
+Keep all previous scripts, CSS, and data files (including lexicon.js, verbs.csv, complex_predicates.csv and sequence_verbs.csv). No CSV replacement is included. Do not upload private REVIEW_ONLY datasets. The updated homepage references the replacement scripts automatically.
+
+Feedback setup: GitHub repository Settings > General > Features > Issues must be enabled. Each result panel opens a public GitHub issue draft (GitHub login required). Users may edit the draft and submit it; opening a draft is not submission. Alternatively download a proposal and paste it into a new issue. Review in the repository Issues tab. Mark proposals approved/rejected using maintainer comments or labels (optional). For an accepted proposal, make a separate verified edit to the relevant lexical CSV, lexicon, or code, commit, and close the issue. Approving/closing an issue does NOT itself edit the website. There is no public write API, embedded access token, or automatic promotion. Private suggestions would require a separate authenticated backend.
+
+IPA: offline broad approximate Standard Bengali, with orthographic normalization, lexical exceptions, and suffix/cluster rules. Dialect-specific phonetics and all word-level vowel patterns are not guaranteed.
