@@ -1,0 +1,8 @@
+BodhSutra v42 — negation analysis references
+Simpson, A., & Syed, S. (2014). Finiteness, negation and the directionality of headedness in Bangla. Natural Language & Linguistic Theory, 32, 231–261. https://doi.org/10.1007/s11049-013-9223-7
+Especially Fig. 41, p. 251: low NegP; alternating finite Neg-head / nonfinite Spec-NegP; rightward V–Neg–T head movement in the finite analysis. The software's trees are surface-anchored candidate structures, not complete derivations of Fig. 41. A theory note identifies the head-movement hypothesis.
+Banerjee, N. (2020). Ellipsis as obliteration: Evidence from Bengali negative allomorphy. Proceedings of the Linguistic Society of America, 5(1), 133–143. https://doi.org/10.3765/plsa.v5i1.4692
+Perfect-context ni and elsewhere na. The software does not simulate Distributed Morphology obliteration.
+Ramchand, G. (2004). Two types of negation in Bengali. Semantic alternative: event vs temporal negation. Schematic interpretation, not a full compositional implementation.
+Thompson, H.-R. (2006). Negation patterns in Bengali. Background for negative predicate forms.
+Prior sources and acknowledgements are retained in index.html. See existing project source notices.

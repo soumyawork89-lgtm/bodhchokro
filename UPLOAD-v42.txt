@@ -1,0 +1,6 @@
+BodhSutra v42 — NegP update
+Prerequisite: v41 installed and working. Upload these three files together to the existing repository root:
+index.html
+syntax-v42.js
+syntax-ui-v42.js
+Commit. Keep all earlier scripts, stylesheets and databases. No manual editing needed. The old syntax-v40 scripts remain in the repository but are no longer loaded by the new index. The new parser retains its old API alias for the case-analysis interface. No user-facing statistical displays added. TEST-v42.txt, SOURCES-v42.txt, test-v42.cjs and this file are optional local documentation; no need to upload. To reproduce tests from an installed repository with Node: node test-v42.cjs /path/to/repository (or specify separately the directory holding the v40 predicate/POS modules as second argument). No Node runtime is needed by website visitors.

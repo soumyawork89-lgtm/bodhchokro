@@ -1,0 +1,40 @@
+PASS সে বই পড়বে না। finite
+PASS সে না খেয়ে চলে গেল। nonfinite
+PASS না খেয়ে সে চলে গেল। nonfinite
+PASS না এলে জানিও। nonfinite
+PASS না এলে, জানিও। nonfinite
+PASS সে আসেনি। perfect
+PASS আমি করিনি। perfect
+PASS সে শিক্ষক নয়। copular
+PASS আমি শিক্ষক নই। copular
+PASS তুমি শিক্ষক নও। copular
+PASS ঘরে কেউ নেই। existential
+PASS আমার টাকা নাই। existential
+PASS সে যেতে চায় না। finite
+PASS সে না যেতে চায়। nonfinite
+PASS আমার মনে হয় সে আসবে না। finite
+PASS আমার মনে হয় না সে আসবে। finite
+PASS আমার যেতে ইচ্ছে করছে না। finite
+PASS আমার না যেতে ইচ্ছে করছে। nonfinite
+PASS তুমি না কাল এসো না। finite
+PASS সে আর যাবে না। finite
+PASS সে তো যাবে না। finite
+PASS কেউ আসেনি। perfect
+PASS তুমি না একটু শোনো। PrtP
+PASS সে আসবে, না? PrtP
+PASS না, সে আসবে। RespP
+PASS রানি বই পড়ছে। nonnegative regression
+PASS আমি জানি। nonnegative regression
+PASS আমি মানি। nonnegative regression
+PASS আমি শুনি। nonnegative regression
+PASS রাম বইটি পড়েছে। nonnegative regression
+PASS সে শিক্ষক। nonnegative regression
+PASS আমি জানি যে সে আসবে। nonnegative regression
+PASS আমার মনে হয় সে আসবে। nonnegative regression
+PASS সে তো বই পড়েছে। nonnegative regression
+PASS রাম নিজেকে আয়নায় দেখল। nonnegative regression
+PASS সে বই পড়তে চায়। nonnegative regression
+All selected assertions passed.
+JavaScript syntax checks: passed.
+Local Chromium: saved v41 homepage markup with injected parser, lexical and morphological resources, IPA and feedback modules. The syntax form rendered the expected NegP or PrtP output for finite, conditional, negative-perfect, matrix-epistemic and discourse-particle cases. No page errors were observed in this check.
+Limitations: not a complete live-site navigation test. Actual GitHub Pages deployment, microphone input and feedback submission were not exercised. Scope and licensing are candidates, not independent linguistic judgements. Negative-perfect recognition uses positive/negative morphology when available and stem/TAM evidence where the older lookup omits negation metadata. Ambiguous prefinite na, ellipsis, historical forms, and more complex scope interactions remain incompletely covered.
