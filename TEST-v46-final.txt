@@ -1,0 +1,11 @@
+PASS initial landing page only, all four cards, voice dock correctly placed
+PASS four category menus and all twelve tools; return to category works
+PASS semantic parser and corrected gloss
+PASS voice control expand/collapse
+PASS back/forward and retained input
+PASS research and contact routes
+PASS chatbot navigation
+PASS direct link and utterance analysis
+PASS mobile width
+Page errors: []
+Local Chromium integration tests using recovered site assets and fixture fetches. JavaScript syntax checks passed. The linguistic engines and datasets were not modified. Live deployment and speech recognition were not tested.
