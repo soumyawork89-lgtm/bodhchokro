@@ -1,0 +1,65 @@
+BodhChokro v50 — targeted alignment audit
+
+Recovered v50 base and proper-name fix; only the seven listed code files are updated.
+Interpretation of user’s romanised forms: জ্বলা/জ্বালানো and চাওয়া; no exact original Bengali sentence supplied for those.
+Browser testing: local Chromium, HTML with scripts injected in declared order, original recovered verbs.csv, empty lexical-sense fixture; not actual network loading or live deployment. JavaScript syntax checks passed on all six changed JS files.
+23 targeted inputs: {'candidate': 22, 'unresolved': 1}. The candidate status is not expert validation. The negative conditional না এলে জানিও remains partial.
+Both labs: 8 test inputs each, 16 successful form submissions via requestSubmit, visible result container and expected formula strings. No captured page exceptions.
+NegP local expressions preserve free-variable abstraction for display; main formula supplies the argument binding. AffectiveAddress/FamiliarAddress and Purpose/Overlap are schematic candidate operators, not a complete context model. Purpose reading limited to supported motion constructions; simultaneity to selected reduplicated constructions. Lexical alternatives and ambiguity remain. No exhaustive negative, particle, nonfinite or NER test in this revision.
+
+ENGINE RESULTS
+সে আসবে না। | candidate | ¬[FUT(w₀, λw:s. ∃e [COME(e) ∧ InWorld(e, w) ∧ Agent(e, ⟦সে⟧)])]
+  NegP আসবে | actual application: λx:e. ¬[FUT(w₀, λw:s. ∃e [COME(e) ∧ InWorld(e, w) ∧ Agent(e, x)])]
+সে না খেয়ে চলে গেল। | candidate | ∃e [LEAVE(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦সে⟧) ∧ Past(e, w₀) ∧ ¬[∃e₁ [EAT(e₁) ∧ InWorld(e₁, w₀) ∧ Agent(e₁, ⟦সে⟧) ∧ Before(e₁, e)]]]
+  NegP খেয়ে | actual application: λx:e. λe:v. ¬[∃e₁ [EAT(e₁) ∧ InWorld(e₁, w₀) ∧ Agent(e₁, x) ∧ Before(e₁, e)]]
+সে না যেতে চায়। | candidate | ∃e [WANT(e) ∧ InWorld(e, w₀) ∧ Experiencer(e, ⟦সে⟧) ∧ Content(e, λw:s. ¬[∃e′ [GO(e′) ∧ InWorld(e′, w) ∧ Agent(e′, ⟦সে⟧)]]) ∧ Present(e, w₀)]
+  NegP যেতে | actual application: λw:s. λx:e. ¬[∃e [GO(e) ∧ InWorld(e, w) ∧ Agent(e, x)]]
+সে যেতে চায় না। | candidate | ¬[∃e [WANT(e) ∧ InWorld(e, w₀) ∧ Experiencer(e, ⟦সে⟧) ∧ Content(e, λw:s. ∃e′ [GO(e′) ∧ InWorld(e′, w) ∧ Agent(e′, ⟦সে⟧)]) ∧ Present(e, w₀)]]
+  NegP যেতে চায় | actual application: λx:e. ¬[∃e [WANT(e) ∧ InWorld(e, w₀) ∧ Experiencer(e, x) ∧ Content(e, λw:s. ∃e′ [GO(e′) ∧ InWorld(e′, w) ∧ Agent(e′, x)]) ∧ Present(e, w₀)]]
+আগুন জ্বলে। | candidate | ∃u [N⟦আগুন⟧(u) ∧ ∃e [BURN(e) ∧ InWorld(e, w₀) ∧ Theme(e, u) ∧ Present(e, w₀)]]
+বাতি জ্বলছে। | candidate | ∃u [N⟦বাতি⟧(u) ∧ PRS_PROG(w₀, λw:s. ∃e [BURN(e) ∧ InWorld(e, w) ∧ Theme(e, u)])]
+সে বাতি জ্বালাল। | candidate | ∃u [N⟦বাতি⟧(u) ∧ ∃e [LIGHT(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦সে⟧) ∧ Theme(e, u) ∧ Past(e, w₀)]]
+সে বাতি জ্বালাতে চায়। | candidate | ∃e [WANT(e) ∧ InWorld(e, w₀) ∧ Experiencer(e, ⟦সে⟧) ∧ Content(e, λw:s. ∃u [N⟦বাতি⟧(u) ∧ ∃e′ [LIGHT(e′) ∧ InWorld(e′, w) ∧ Agent(e′, ⟦সে⟧) ∧ Theme(e′, u)]]) ∧ Present(e, w₀)]
+আমি জল চাই। | candidate | ∃u [N⟦জল⟧(u) ∧ ∃e [WANT(e) ∧ InWorld(e, w₀) ∧ Experiencer(e, ⟦আমি⟧) ∧ Theme(e, u) ∧ Present(e, w₀)]]
+আমি যেতে চাই। | candidate | ∃e [WANT(e) ∧ InWorld(e, w₀) ∧ Experiencer(e, ⟦আমি⟧) ∧ Content(e, λw:s. ∃e′ [GO(e′) ∧ InWorld(e′, w) ∧ Agent(e′, ⟦আমি⟧)]) ∧ Present(e, w₀)]
+তুমি কী চাও? | candidate | λq:⟨s,t⟩. ∃a [PropEq(q, λw:s. ContextualDomain(a) ∧ ∃e [WANT(e) ∧ InWorld(e, w) ∧ Experiencer(e, ⟦তুমি⟧) ∧ Theme(e, a) ∧ Present(e, w)])]
+শোনো গো। | candidate | λc:c. DirectiveContent(λw:s. ∃e [HEAR(e) ∧ InWorld(e, w) ∧ Experiencer(e, ⟦addressee⟧)], c)
+  গো | AffectiveAddress(u₀, c₀)
+তুমি গো কোথায় যাবে? | candidate | λq:⟨s,t⟩. ∃a [PropEq(q, λw:s. LOCATION(a) ∧ FUT(w, λw′:s. ∃e [GO(e) ∧ InWorld(e, w′) ∧ Agent(e, ⟦তুমি⟧) ∧ GoalOrLocation(e, a)]))]
+  গো | AffectiveAddress(u₀, c₀)
+তুই কোথায় যাবি রে? | candidate | λq:⟨s,t⟩. ∃a [PropEq(q, λw:s. LOCATION(a) ∧ FUT(w, λw′:s. ∃e [GO(e) ∧ InWorld(e, w′) ∧ Agent(e, ⟦তুই⟧) ∧ GoalOrLocation(e, a)]))]
+  রে | FamiliarAddress(u₀, c₀)
+এসো রে। | candidate | λc:c. DirectiveContent(λw:s. ∃e [COME(e) ∧ InWorld(e, w) ∧ Agent(e, ⟦addressee⟧)], c)
+  রে | FamiliarAddress(u₀, c₀)
+আমি বই পড়তে গেলাম। | candidate | ∃e [GO(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦আমি⟧) ∧ Past(e, w₀) ∧ Purpose(e, λw:s. ∃u [N⟦বই⟧(u) ∧ ∃e₂ [READ(e₂) ∧ InWorld(e₂, w) ∧ Agent(e₂, ⟦আমি⟧) ∧ Theme(e₂, u)]])]
+সে বই পড়ে ঘুমাল। | candidate | ∃u [N⟦বই⟧(u) ∧ ∃e₁ [∃e [READ(e₁) ∧ InWorld(e₁, w₀) ∧ Agent(e₁, ⟦সে⟧) ∧ Theme(e₁, u) ∧ SLEEP(e) ∧ InWorld(e, w₀) ∧ Experiencer(e, ⟦সে⟧) ∧ Past(e, w₀) ∧ Before(e₁, e)]]]
+সে বই পড়তে পড়তে ঘুমাল। | candidate | ∃u [N⟦বই⟧(u) ∧ ∃e₁ [∃e [READ(e₁) ∧ InWorld(e₁, w₀) ∧ Agent(e₁, ⟦সে⟧) ∧ Theme(e₁, u) ∧ SLEEP(e) ∧ InWorld(e, w₀) ∧ Experiencer(e, ⟦সে⟧) ∧ Past(e, w₀) ∧ Overlap(e₁, e)]]]
+না এলে জানিও। | unresolved | NP internal composition unresolved: না এলে
+  NegP এলে | unresolved
+সে বই পড়ে। | candidate | ∃u [N⟦বই⟧(u) ∧ ∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦সে⟧) ∧ Theme(e, u) ∧ Present(e, w₀)]]
+সে আসেনি। | candidate | ¬[PERF(w₀, λw:s. ∃e [COME(e) ∧ InWorld(e, w) ∧ Agent(e, ⟦সে⟧)])]
+  NegP আসেনি | actual application: λx:e. ¬[PERF(w₀, λw:s. ∃e [COME(e) ∧ InWorld(e, w) ∧ Agent(e, x)])]
+কেউ আসেনি। | candidate | ¬[∃u [PERSON(u) ∧ PERF(w₀, λw:s. ∃e [COME(e) ∧ InWorld(e, w) ∧ Agent(e, u)])]]
+  NegP আসেনি | actual application: ¬[∃u [PERSON(u) ∧ PERF(w₀, λw:s. ∃e [COME(e) ∧ InWorld(e, w) ∧ Agent(e, u)])]]
+তুমি কি দরজাটা খুলতে পারবে? | candidate | λq:⟨s,t⟩. PropEq(q, λw:s. FUT(w, λw′:s. ∃w′′ [AbilityAccessible(⟦তুমি⟧, w′, w′′) ∧ ∃u [N⟦দরজা⟧(u) ∧ CARD_1(u) ∧ ContextIdentified(u) ∧ ∃e [OPEN(e) ∧ InWorld(e, w′′) ∧ Agent(e, ⟦তুমি⟧) ∧ Theme(e, u)]]])) ∨ PropEq(q, λw:s. ¬[FUT(w, λw′:s. ∃w′′ [AbilityAccessible(⟦তুমি⟧, w′, w′′) ∧ ∃u [N⟦দরজা⟧(u) ∧ CARD_1(u) ∧ ContextIdentified(u) ∧ ∃e [OPEN(e) ∧ InWorld(e, w′′) ∧ Agent(e, ⟦তুমি⟧) ∧ Theme(e, u)]]])])
+  কি | λq:⟨s,t⟩. PropEq(q, p) ∨ PropEq(q, λw:s. ¬[p(w)])
+
+BROWSER FORM RESULTS
+errors []
+PASS semantic-lab সে না যেতে চায়।
+PASS semantic-lab সে যেতে চায় না।
+PASS semantic-lab বাতি জ্বলছে।
+PASS semantic-lab আমি জল চাই।
+PASS semantic-lab আমি বই পড়তে গেলাম।
+PASS semantic-lab শোনো গো।
+PASS semantic-lab তুই কোথায় যাবি রে?
+PASS semantic-lab তুমি কি দরজাটা খুলতে পারবে?
+PASS lab সে না যেতে চায়।
+PASS lab সে যেতে চায় না।
+PASS lab বাতি জ্বলছে।
+PASS lab আমি জল চাই।
+PASS lab আমি বই পড়তে গেলাম।
+PASS lab শোনো গো।
+PASS lab তুই কোথায় যাবি রে?
+PASS lab তুমি কি দরজাটা খুলতে পারবে?
+final errors []

@@ -18,7 +18,9 @@ group('বটে|বটেই|বৈকি','Acknowledgment / affirmation','Ackn
 group('আবার','Recurrence / counterexpectation','Counterexpectation','Signals a possible counterexpectation or rhetorical recurrence, depending on reading.');
 group('যেন','Optative / appearance / subordination','OptativeOrAppearance','Optative, comparative, and appearance readings have distinct scope and truth conditions.','unresolved');
 group('তা|যাইহোক','Topic transition','ShiftTopic','Relates this turn to a change or resumption of discourse topic.');
-group('গো|রে|হে|ওরে|ওগো','Address / interpersonal relation','AddressAddressee','Directs attention toward the addressee; familiarity or affect depends on relationship and prosody.','act');
+group('গো|ওগো','Interpersonal address / affect','AffectiveAddress','Addresses the interlocutor, possibly with affection, appeal or familiarity; exact attitude depends on relationship and prosody.','act');
+group('রে|ওরে','Intimate or familiar address','FamiliarAddress','Marks an intimate or familiar address relation; affection, admonition or disrespect depend on social relation and prosody.','act');
+group('হে','Vocative / attention','AddressAddressee','Directs attention toward the addressee.','act');
 group('গে','Permission / dismissal','DismissOrPermit','Possible dismissive or permissive speech-act contribution; not an assertion of content.','act');
 group('দেখি|দিকি','Request / exhortation','InviteResponse','Invites an action or response; distinguishes the lexical verb reading.','act');
 group('ই','Emphatic / contrastive focus','HighlightAlternative','Highlights the associated constituent among contextual alternatives; exclusivity is not automatic.','focus');
