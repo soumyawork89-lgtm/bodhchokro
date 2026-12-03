@@ -1,0 +1,7 @@
+BodhChokro v46 — corrected dedicated cover and navigation
+Upload these three files to the root of the existing bodhsutra repository and commit:
+  index.html (replace)
+  cover-v46.css (new)
+  workspace-v46-cover.js (new)
+All prior v46 Smart Workspace and other linguistic module files must remain, including workspace-v46.css, help-v46.js, voice-v35.js, gloss-v46-smart.js, gloss-ui-v46-smart.js, feedback-v46.js, all datasets, sitemap.xml and Google verification file. No need to delete old home-nav-v46.js or workspace-v46.js; the new HTML no longer loads either. If Google verification was added manually as an HTML meta tag (not as a separate file), retain that tag in the replacement index.html.
+After GitHub Pages deploys, reload the homepage without a fragment; Ctrl+F5 on Windows. Direct tool hash links remain supported. No repository rename required.

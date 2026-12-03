@@ -1,0 +1,12 @@
+PASS initial landing page only, all four cards, voice dock correctly placed
+PASS four category menus and all twelve tools; return to category works
+PASS semantic parser and corrected gloss
+PASS voice control expand/collapse
+PASS back/forward and retained input
+PASS research and contact routes
+PASS chatbot navigation
+PASS direct link and utterance analysis
+PASS mobile width
+Page errors: []
+
+Test method: Chromium with the saved smart v46 scripts and CSS injected in index order and local fixture fetches (normal localhost navigation was blocked by the environment). This verifies DOM/UI integration, not production hosting. Browser speech recognition, live GitHub data, and public deployment not tested. No linguistic engine or dataset altered. Voice panel restored to a container within the tool view. Existing global correction control for About is hidden on other routes.
