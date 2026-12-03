@@ -1,0 +1,24 @@
+BodhChokro v46 revised — verification report
+
+PASS: node --check on all six new JavaScript files.
+PASS: typed lambda application and capture avoidance; 18 selected Bengali inputs checked for exact morpheme reconstruction, matched hyphen/equal boundaries, closed particle operators, closed candidate sentence ASTs. Selected verified outputs below (not independent linguistic gold-standard validation):
+রাম বইটি পড়ল। — read-PST.3
+আমি বই পড়ছিলাম। — read-PROG-PST-1; PST_PROG operator
+সে বই পড়েছে। — read-PRF-PRS.3; PRS_PERF operator
+তিনি বই পড়েছিলেন। — read-PRF-PST-3.HON; PST_PERF operator
+সে বই পড়ছে। — read-PROG-PRS.3; PRS_PROG operator
+সে আসেনি। — come-3-NEG.PRF; no unique tense inferred
+আমি তো আজ যাব। — typed IssueNotResolved contextual operator; person/time deixis
+সে যে এসেছে! — typed emphatic presentation candidate
+সে আর আসবে না। — contextual particle candidate separate from NegP
+আমিও যাব। — 1SG=ADD, shared pronoun referent in LF
+তুমি কি দরজাটা খুলতে পারবে? — Q; FUT-2; polar question operator; indirect request diagnostic; full clause question LF unresolved
+সে আবার এসেছে। — again, repetition cue and candidate presupposition
+তুমি না একটু শোনো। — PRT, mitigation candidate, not NEG; full sentence LF unresolved
+সে না যেতে চায়। — embedded NEG and content scope
+আমি জানি। / আমি মানি। — positive finite forms (no false NEG); মানা lexical LF unresolved
+তিনি করেননি। — do-3.HON-NEG.PRF; syntax null-subject analysis still unresolved.
+
+PASS: local Chromium (scripts injected in homepage order, recovered original verb data, fixture for unavailable live sense files): visible lab form, native submit, utterance analysis, particle operator, individual lambda feedback; compare → parse transition, disabled second input; progressive gloss; presupposition, indirect speech act, sample controls; separate semantic parser, past-perfect gloss and individual gloss feedback; no page errors.
+
+Limits: live deployment not tested. The previously reported visibility problem could not be reproduced on live site; the code contained a conflicting legacy mode listener, now bypassed. Full question/imperative compositional LF remains unresolved; utterance diagnostics still display. No general entailment prover, discourse intention recognizer or full lexical sense disambiguation. Tense/aspect operators are schematic. Some person and segmentation candidates remain ambiguous. Context fields other than preceding turn are recorded rather than used to infer intentions. Existing grammar/lexical inventory coverage is unchanged. The revised export adds utterance data to JSON; Word and LaTeX export code retained, not independently revalidated here.

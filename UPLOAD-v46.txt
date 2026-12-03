@@ -1,0 +1,2 @@
+BodhChokro v46 revised (v46, not v47)
+Extract the entire ZIP and upload its contents into the existing bodhsutra repository root. Commit changes. Retain all previously published files, especially original data, the existing sitemap and Google ownership verification. New script references are already included in index.html, with cache-busting suffix v=46r2. Refresh with Ctrl+F5 after GitHub Pages deploys. Open #lab for utterance analysis or #semantic-parser for dedicated parsing. No manual coding. The package is incremental over v43 and later, not a standalone full website.

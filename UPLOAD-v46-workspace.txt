@@ -1,0 +1,9 @@
+BodhChokro v46 workspace revision (46r3)
+If revised v46 (46r2) is already deployed, upload only these SIX files:
+index.html
+workspace-v46.css
+workspace-v46.js
+help-v46.js
+gloss-v46-smart.js
+gloss-ui-v46-smart.js
+This ZIP additionally contains the complete earlier v46 revised payload so you may upload the entire ZIP contents after extraction instead. It is still incremental: retain all older repository modules and data, sitemap.xml and Google verification files. If you manually added a Google verification meta tag to your live index.html, preserve it in the new file. Do not delete older files. Refresh after Pages deployment (Ctrl+F5). No API key or backend is needed. The helper is a rule-based bilingual site guide; no chat data is sent or stored beyond the open page.

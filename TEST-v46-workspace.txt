@@ -1,0 +1,10 @@
+Local regression testing, workspace revision v46r3
+PASS: node --check for the four new JavaScript files.
+PASS: Chromium DOM tests with recovered local v46r2 modules and data fixtures; all four primary tabs and all twelve analysis panels reachable, with one active panel visible.
+PASS: semantic parser input আমি বই পড়ি। shows পড়-ই and read-PRS.1; exact raw segments are পড় + ি in JSON; original পড়ি preserved.
+PASS: আমি বই পড়ছিলাম। shows পড়-ছি-ল-আম and read-PROG-PST-1.
+PASS: utterance analyser returns IssueNotResolved operator for আমি তো আজ যাব।
+PASS: Bengali chat question about Sandhi links to visible Sandhi Analyser, chat closes; unrelated question returns honest fallback; Escape closes chat.
+PASS: 390px mobile viewport chat width; inspected screenshot after overriding legacy global nav flex rule.
+PASS: no page errors in tested flows.
+Limits: browser scripts were loaded locally with a mocked file-fetch layer; the live website and live datasets were not tested. No new semantic theory or corpus validation. Existing suggestion workflow retained; no live issue submitted. The display uses independent vowel letters as a convention, not an assertion about standard word spelling or underlying allomorphs. Chat is not a generative model. Word/LaTeX exporters retain their previous mechanism with display notation updated; no new LaTeX compilation performed.

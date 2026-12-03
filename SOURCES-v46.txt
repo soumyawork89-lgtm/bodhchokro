@@ -1,0 +1,17 @@
+BodhChokro v46 revised — references and methodological boundaries
+
+Levinson, S. C. (1983). Pragmatics. Cambridge University Press. https://doi.org/10.1017/CBO9780511813313
+Consulted the publisher's contents and accessible previews, especially chapters 4–6; the complete text and some chapters are access-restricted. The five domains of chapters 2–6 organize the new diagnostic layer: deixis, conversational implicature, presupposition, speech acts and conversational structure. The code is an original bounded rule-based interpretation; it is not a full implementation or a quotation of Levinson's theory. Context, projection, cancellability, speaker intention and discourse relations require independent analysis. Other semantic concepts (argument structure, lexical relations, scope, modality, reference, tense/aspect and event realization) supplement the pragmatic framework; they are not attributed to Levinson alone.
+
+Comrie, B., Haspelmath, M., & Bickel, B. (2015). The Leipzig Glossing Rules. https://www.eva.mpg.de/lingua/resources/glossing-rules.php
+Rules 1–4 inform alignment, hyphens, clitic boundaries and fused category labels. Project-specific labels are explained in the glossary. The conventions do not establish a correct morphological analysis by themselves.
+
+University of Texas at Austin. Bangla Grammar. https://bangla.la.utexas.edu/resources/bangla-grammar/
+Search-index excerpt describes root/aspect/tense/person order; full page could not be opened. Recorded conjugations in existing verbs.csv and the selected syntax are primary computational evidence. Surface fallback is a candidate; person ambiguity and neutralized negative-perfect tense remain explicit.
+
+Thompson, H.-R. (2021). Bengali: A Comprehensive Grammar. Routledge. Accessible preview referenced for negative-perfect person/tense and the close relation of ni to verbal forms. https://api.pageplace.de/preview/DT0400.9781000284645_A40643614/preview-9781000284645_A40643614.pdf (search-index excerpt only).
+
+Bayer, J., Dasgupta, P., Mukhopadhyay, S., & Ghosh, R. (2014). Functional Structure and the Bangla Discourse Particle “to”. SALA 30. Existing project reference.
+Dash, Datta & Simpson. A Unified Analysis of the Hindi & Bangla discourse particle -to. https://ojs.ub.uni-konstanz.de/jsal/index.php/fasal/de/article/view/222 — accessible search-index abstract supports an issue-management alternative to topic/contrast analyses. The new λ functions are project hypotheses, not the authors' formal derivations. The discourse record type d and contextual conditions are schematic primitives, distinct from truth conditions. The polar question formula uses proposition identity as a schematic primitive, not a complete question semantics.
+
+Previous formal semantics references and sources remain in SOURCES-v44.txt, SOURCES-v45.txt and the homepage. Existing lexical and sentence data are preserved. All displayed example sentences are constructed test cases, not new corpus attestations.
