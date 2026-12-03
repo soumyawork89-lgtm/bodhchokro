@@ -1,0 +1,33 @@
+v45 local regression report
+Node checks: surface reconstruction, matching boundary counts, supported gloss examples, polarity contrasts and unknown words.
+PASS typed application and capture avoidance
+রাম বইটি পড়ল। রাম বই-টি পড়-ল | Ram book-CLF read-PST.3 candidate
+সে বই পড়বে না। সে বই পড়-বে না | 3 book read-FUT.3 NEG candidate
+সে আসেনি। সে আস-েনি | 3 come-NEG.PRF candidate
+সে না খেয়ে চলে গেল। সে না খেয়-ে চল-ে গে-ল | 3 NEG eat-CVB move-CVB go-PST.3 candidate
+সে না যেতে চায়। সে না যে-তে চা-য় | 3 NEG go-INF want-PRS.3 candidate
+আমি মাকে বই দিলাম। আমি মা-কে বই দি-লাম | 1SG mother-OBJ book give-PST.1 candidate
+তুমি না একটু শোনো। তুমি না একটু শোনো | 2 PRT a_little hear unresolved
+ঘরে কেউ নেই। ঘর-ে কেউ নেই | room-LOC someone NEG.EXIST candidate
+প্রত্যেক ছাত্র বই পড়ল। প্রত্যেক ছাত্র বই পড়-ল | every student book read-PST.3 candidate
+আমার মনে হয় সে আসবে না। আমা-র মনে হ-য় সে আস-বে না | 1SG-GEN mind.LOC become-PRS.3 3 come-FUT.3 NEG candidate
+সে বইও পড়ে। সে বই=ও পড়-ে | 3 book=ADD read-PRS.3 candidate
+ছেলেরা বইগুলি পড়ল। ছেলে-রা বই-গুলি পড়-ল | boy-PL book-PL read-PST.3 candidate
+আমি বই পড়ছি। আমি বই পড়-ছি | 1SG book read-PROG.PRS.1 candidate
+সে বই পড়েছে। সে বই পড়-েছে | 3 book read-PRF.3 candidate
+আমি জানি। আমি জান-ি | 1SG know-PRS.1 candidate
+আমি মানি। আমি মান-ি | 1SG obey-PRS.1 unresolved
+সে অজানাশব্দ পড়ল। সে অজানাশব্দ পড়-ল | 3 UNK read-PST.3 candidate
+ALL GLOSS TESTS PASSED
+
+Chromium local fixture integration (recovered scripts and original verb CSV; live databases and deployment not tested):
+api {'sem': True, 'morph': 10000, 'feedback': True, 'inventory': True}
+PASS lab gloss + logical form
+INDIVIDUAL GLOSS BUTTONS 3
+PASS exact feedback context
+PASS sentence + typed negation
+PASS syntax linked gloss
+PASS morphology word gloss
+PASS export data
+ERRORS []
+DOCX archive integrity and aligned table verified by python-docx after correcting missing table grid. LaTeX snippet generated and inspected; not compiled. No actual GitHub issue submitted.

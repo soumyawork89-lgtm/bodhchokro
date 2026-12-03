@@ -1,0 +1,10 @@
+Prerequisite: install v44 first. Upload these seven files from this ZIP to the existing GitHub repository root:
+index.html
+gloss-v45.js
+gloss-ui-v45.js
+gloss-v45.css
+unified-ui-v45.js
+feedback-v45.js
+SOURCES-v45.txt
+TEST-v45.txt may also be uploaded as documentation. Keep all earlier code, data, licences, copyright policy, sitemap and Google verification files. If a verification meta tag was added independently, carry that tag into the new homepage before replacement. No new repository or URL required.
+Use Semantic Lab or Sentence Analysis to see glosses automatically; in Syntax Laboratory expand Linked semantic analysis. The derivation analyser also includes a context-free word gloss. Review or enter the free English translation before export. Corrections open a GitHub issue draft; actual submission and maintainer review remain separate. No direct database changes.
