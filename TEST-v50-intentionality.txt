@@ -1,0 +1,28 @@
+v50 — Intentionality modifier vs finite desire predicate
+Based on maintainer-specified Bengali construction distinction; no independent validation claimed.
+Four JS files passed node --check. Local Chromium used original verbs.csv and an empty lexical-sense fixture; scripts injected in HTML order because direct test navigation was blocked. 18 form submissions passed (9 in each lab); no page errors. Shared POS, syntax, gloss and semantic records tested.
+Scope limitations: clause boundary and overt finite evidence drive this heuristic; complex embedding, pro-drop and deliberate omission under negation require further validation. Negative intentional-event candidate does not necessarily mean intentional non-action. Unsupported lexical verbs remain unresolved.
+BROWSER LOG
+errors []
+PASS semantic-lab ইচ্ছে করে সে বইটা পড়ল।
+PASS semantic-lab সে ইচ্ছে করে বই পড়ল।
+PASS semantic-lab সে ইচ্ছা করে বই পড়ল।
+PASS semantic-lab আমার যেতে ইচ্ছে করে।
+PASS semantic-lab আমার যেতে ইচ্ছে করে না।
+PASS semantic-lab আমার না যেতে ইচ্ছে করে।
+PASS semantic-lab তার ইচ্ছে করে না।
+PASS semantic-lab সে আসবে না।
+PASS semantic-lab তুমি কি দরজাটা খুলতে পারবে?
+PASS lab ইচ্ছে করে সে বইটা পড়ল।
+PASS lab সে ইচ্ছে করে বই পড়ল।
+PASS lab সে ইচ্ছা করে বই পড়ল।
+PASS lab আমার যেতে ইচ্ছে করে।
+PASS lab আমার যেতে ইচ্ছে করে না।
+PASS lab আমার না যেতে ইচ্ছে করে।
+PASS lab তার ইচ্ছে করে না।
+PASS lab সে আসবে না।
+PASS lab তুমি কি দরজাটা খুলতে পারবে?
+SHARED সে ইচ্ছে করে বই পড়ল। {"status": "candidate", "formula": "∃u [N⟦বই⟧(u) ∧ ∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦সে⟧) ∧ Theme(e, u) ∧ Intentional(e) ∧ Past(e, w₀)]]", "trace": [{"label": "Modifier λ · ইচ্ছে করে", "expression": "λQ:⟨v,t⟩. λe:v. Q(e) ∧ Intentional(e)", "type": "⟨⟨v,t⟩,⟨v,t⟩⟩", "note": "Event predicate modifier: the event is performed intentionally; no separate desire event."}], "pos": [["সে", "PRP", null], ["ইচ্ছে", "NN", "AdvP · intentionality / manner"], ["করে", "VBN", "AdvP · intentionality / manner"], ["বই", "NN", null], ["পড়ল", "VBD", null], ["।", "PUNCT", null]], "gloss": [["সে", "3"], ["ইচ্ছে", "desire"], ["করে", "do-CVB"], ["বই", "book"], ["পড়ল", "read-PST.3"]]}
+SHARED আমার যেতে ইচ্ছে করে। {"status": "candidate", "formula": "∃e [DESIRE(e) ∧ InWorld(e, w₀) ∧ Experiencer(e, ⟦আমি⟧) ∧ Content(e, λw:s. ∃e′ [GO(e′) ∧ InWorld(e′, w) ∧ Agent(e′, ⟦আমি⟧)]) ∧ Present(e, w₀)]", "trace": [], "pos": [["আমার", "PRP$", null], ["যেতে", "VINF", "Infinitival complement of desire predicate"], ["ইচ্ছে", "NN", "Lexical component · ইচ্ছে করা"], ["করে", "VBZ", "Predicate head · ইচ্ছে করা"], ["।", "PUNCT", null]], "gloss": [["আমার", "1SG-GEN"], ["যেতে", "go-INF"], ["ইচ্ছে", "desire"], ["করে", "do-PRS.3"]]}
+SHARED আমার না যেতে ইচ্ছে করে। {"status": "candidate", "formula": "∃e [DESIRE(e) ∧ InWorld(e, w₀) ∧ Experiencer(e, ⟦আমি⟧) ∧ Content(e, λw:s. ¬[∃e′ [GO(e′) ∧ InWorld(e′, w) ∧ Agent(e′, ⟦আমি⟧)]]) ∧ Present(e, w₀)]", "trace": [], "pos": [["আমার", "PRP$", null], ["না", "RP", null], ["যেতে", "VINF", "Infinitival complement of desire predicate"], ["ইচ্ছে", "NN", "Lexical component · ইচ্ছে করা"], ["করে", "VBZ", "Predicate head · ইচ্ছে করা"], ["।", "PUNCT", null]], "gloss": [["আমার", "1SG-GEN"], ["না", "NEG"], ["যেতে", "go-INF"], ["ইচ্ছে", "desire"], ["করে", "do-PRS.3"]]}
+final errors []
