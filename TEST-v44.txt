@@ -1,0 +1,48 @@
+BodhChokro v44 — local verification report
+Scope: actual recovered v43 homepage and earlier JS modules, original verbs.csv, v36 word inventory, original v34 sentence inventory. The deployed lexicon.js and approved live complex/sequence datasets were not accessible; the browser harness used an empty lexical-sense fixture for lexicon.js and returned 404 for absent optional data files. This fixture is NOT included in the update. Browser navigation was blocked by the environment, so the harness loaded the HTML and injected referenced scripts in their authored order, with a local mocked fetch. This is not an end-to-end production deployment test.
+
+Checks: JS syntax; selected typed application, alpha-renaming/capture avoidance, closed truth-valued formulas, matrix/non-finite/embedded negation, generalized quantification, copular/existential negation, sequence/vector distinction, state and event frames, instrument/goal/manner, and 80 smoke-test inputs sampled across 20 new construction groups. All 80 returned a syntactic candidate (not an accuracy measure). 10,000 additional distinct sentences, 20 groups, no duplicates with v34. Full local word batch returned candidate/status for every retained v36 word; 2,040 with derivational candidates, 1,190 inflection-only candidates, 6,770 listed/known with no licensed derivation. These are local candidate counts, not validated accuracy, and do not appear on the website.
+
+Known limitations: no complete tense/aspect, quantifier scope, intensional model theory, question/imperative semantics, binding, lexical ambiguity or automatic pragmatic resolution; no general entailment proof engine. Type checking checks the constructed term, not correctness of every lexical frame. Stored legacy annotations retained and marked unvalidated; not all individual records have been corrected. Selected primary syntax tree drives semantic composition; alternate syntax trees are not separately composed. No live Google or GitHub deployment tested. No statistical parser training; new sentences are original practice examples.
+
+PASS typed application and capture avoidance
+PASS morphology লেখক
+PASS morphology বন্ধুত্ব
+PASS morphology মধুরতা
+PASS morphology দয়ালু
+PASS morphology অংশগ্রহণকারীদের
+PASS morphology বইটি
+PASS semantic রাম বইটি পড়ল।
+PASS semantic সে বই পড়বে না।
+PASS semantic সে আসেনি।
+PASS semantic সে না খেয়ে চলে গেল।
+PASS semantic সে যেতে চায় না।
+PASS semantic সে না যেতে চায়।
+PASS semantic আমার মনে হয় সে আসবে না।
+PASS semantic আমার মনে হয় না সে আসবে।
+PASS semantic প্রত্যেক ছাত্র বই পড়ল।
+PASS semantic রাম একটি বই পড়ল।
+PASS semantic সে শিক্ষক নয়।
+PASS semantic ঘরে কেউ নেই।
+PASS semantic রাম ভাত খেয়ে ঘুমাল।
+PASS semantic রাম ভাত খেয়ে ফেলল।
+PASS semantic আমি তোমাকে ভালোবাসি।
+PASS semantic রাম স্কুলে গেল।
+PASS semantic রাম ধীরে হাঁটে।
+PASS semantic আমি মাকে বই দিলাম।
+PASS lexical পড়া
+PASS lexical ভালোবাসা
+PASS lexical মনে হওয়া
+PASS lexical খেয়ে ফেলা
+PASS lexical পড়ে ঘুমানো
+PASS inventory deduplication and 80 syntax smoke-test inputs {"candidate":80}
+ALL SELECTED ASSERTIONS PASSED
+api {'sem': True, 'morph': 10000, 'feedback': True, 'inventory': True}
+MORPH প্রকৃতি ও প্রত্যয় · অংশগ্রহণকারীদেরderivational candidates · all results are candidatesশব্দ / স্তরপ্রকৃতিপ্রত্যয় / বিভক্তিশ্রেণিউপশ্রেণিবিশ্লেষণউৎস / পদ্ধতিঅংশগ্রহণকারীদেরঅংশগ্রহণকারীদেরবিভক্তি / বচন / নির্দেশক (প্রত্যয় নয়)বহুবচন/সম্বন্ধঅংশগ্রহণকারী + দেরSurface split with lexical evidence; candidateSuggest correctionঅংশগ্রহণকারীঅংশগ্রহণকারীকৃৎজাত সংযোজনকারক/কর্তাবাচক গঠনঅংশগ্রহণ + কারীv44 han
+LAB সমন্বিত অর্থবিশ্লেষণ / Compositional semantic parserসে না যেতে চায়।Selected reading · type t · no free variablesNeo-Davidsonian sentence logical form∃e [WANT(e) ∧ InWorld(e, w₀) ∧ Experiencer(e, ⟦সে⟧) ∧ Content(e, λw:s. ¬[∃e′ [GO(e′) ∧ InWorld(e′, w) ∧ Agent(e′, ⟦সে⟧)]]) ∧ Present(e, w₀)]Suggest λ correctionSubject-control candidate; desired eventuality is not asserted.One candidate reading from the selected syntax tree; scope, contextual reference and lexical senses are not independently valid
+FORMULA BUTTONS 8
+SENT সমন্বিত অর্থবিশ্লেষণ / Compositional semantic parserরাম বইটি পড়ল।Selected reading · type t · no free variablesNeo-Davidsonian sentence logical form∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦রাম⟧) ∧ Theme(e, ⟦বইটি⟧) ∧ Past(e, w₀)]Suggest notation corre
+SYNTAX বাক্য বিশ্লেষণ · v44সে বই পড়বে না।সম্ভাব্য পূর্ণ বাক্য বিশ্লেষণ · সরল বাক্য (সম্ভাব্য)উদ্দেশ্য ও বিধেয়খণ্ডবাক্যউদ্দেশ্যবিধেয়প্রধান ক্রিয়াপ্রকারসেবই পড়বে নাপড়বেFinite clauseSuggest correctionকারক
+INV {'size': 20000, 'groups': 70}
+LEXICAL SEQUENCE λw:s. λy1:e. λx:e. λe1:v. λe2:v. READ(e1) ∧ Agent(e1, x) ∧ Theme(e1, y1) ∧ SLEEP(e2) ∧ Experiencer(e2, x) ∧ Before(e1, e2) ∧ InWorld(e1, w) ∧ InWorld(e2, w)
+ERRORS []
