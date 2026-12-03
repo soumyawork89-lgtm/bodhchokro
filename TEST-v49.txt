@@ -1,0 +1,90 @@
+BodhChokro v49 — local verification (3 Dec 2026)
+Node VM: loaded recovered grammar and original verbs.csv (wrapped CSV rows normalized). Asserted classifier/number agreement between selected POS, nominal and morphology for ten words; cardinality 2 for three numeral phrases; object identity of the selected syntax tree and semantic analysis for seven sentences; no reported classifier-gloss/binding consistency issues on those inputs. All assertions passed.
+Browser: Chromium with actual updated index and scripts injected in declared order, recovered prior modules, fetch fixture using original verbs.csv, and empty lexical-sense fixture. No live network deployment. Tested POS form, nominal form, derivation form, phrase form, case form, semantic parser, sentence form, utterance form and Bodhi analysis. All assertions passed and no page errors recorded. CSS not loaded in this DOM integration test; layout is unchanged. Browser UI of specialist verb, frame, compound and sandhi tools not exercised in this run. No accuracy guarantee; shared selected records are not a complete grammar. Existing lexical/specialist inventories are not consolidated. Context-dependent alternatives remain possible. Correction proposals are not automatically applied.
+
+Selected VM outputs:
+বইটা Singular 1 টা ∅ বিভক্তি / বচন / নির্দেশক (প্রত্যয় নয়)
+বইটি Singular 1 টি ∅ বিভক্তি / বচন / নির্দেশক (প্রত্যয় নয়)
+দুটো Plural 2 টো ∅ বিভক্তি / বচন / নির্দেশক (প্রত্যয় নয়)
+দুটোকে Plural 2 টো কে বিভক্তি / বচন / নির্দেশক (প্রত্যয় নয়)
+বইগুলো Plural null গুলো ∅ বিভক্তি / বচন / নির্দেশক (প্রত্যয় নয়)
+বইগুলি Plural null গুলি ∅ বিভক্তি / বচন / নির্দেশক (প্রত্যয় নয়)
+বইখানা Singular 1 খানা ∅ বিভক্তি / বচন / নির্দেশক (প্রত্যয় নয়)
+বইখানি Singular 1 খানি ∅ বিভক্তি / বচন / নির্দেশক (প্রত্যয় নয়)
+বইটাকে Singular 1 টা কে বিভক্তি / বচন / নির্দেশক (প্রত্যয় নয়)
+বইগুলোর Plural null গুলো র বিভক্তি / বচন / নির্দেশক (প্রত্যয় নয়)
+রাম দুটো বই পড়ল। candidate ∃X [N*⟦বই⟧(X) ∧ CARD_2(X) ∧ ∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦রাম⟧) ∧ Theme(e, X) ∧ Past(e, w₀)]] {"issues":[],"status":"consistent for checked features"}
+রাম বই দুটো পড়ল। candidate ∃X [N*⟦বই⟧(X) ∧ CARD_2(X) ∧ ContextIdentified(X) ∧ ∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦রাম⟧) ∧ Theme(e, X) ∧ Past(e, w₀)]] {"issues":[],"status":"consistent for checked features"}
+রাম দুটো পড়ল। candidate ∃X [ContextualDomain(X) ∧ CARD_2(X) ∧ ∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦রাম⟧) ∧ Theme(e, X) ∧ Past(e, w₀)]] {"issues":[],"status":"consistent for checked features"}
+রাম বইগুলো পড়ল। candidate ∃X [N*⟦বই⟧(X) ∧ NON_ATOMIC(X) ∧ ContextIdentified(X) ∧ ∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦রাম⟧) ∧ Theme(e, X) ∧ Past(e, w₀)]] {"issues":[],"status":"consistent for checked features"}
+রাম দুটো বই পড়ছিল। candidate PST_PROG(w₀, λw:s. ∃X [N*⟦বই⟧(X) ∧ CARD_2(X) ∧ ∃e [READ(e) ∧ InWorld(e, w) ∧ Agent(e, ⟦রাম⟧) ∧ Theme(e, X)]]) {"issues":[],"status":"consistent for checked features"}
+সে যেতে চায় না। candidate ¬[∃e [WANT(e) ∧ InWorld(e, w₀) ∧ Experiencer(e, ⟦সে⟧) ∧ Content(e, λw:s. ∃e′ [GO(e′) ∧ InWorld(e′, w) ∧ Agent(e′, ⟦সে⟧)]) ∧ Present(e, w₀)]] {"issues":[],"status":"consistent for checked features"}
+সে না যেতে চায়। candidate ∃e [WANT(e) ∧ InWorld(e, w₀) ∧ Experiencer(e, ⟦সে⟧) ∧ Content(e, λw:s. ¬[∃e′ [GO(e′) ∧ InWorld(e′, w) ∧ Agent(e′, ⟦সে⟧)]]) ∧ Present(e, w₀)] {"issues":[],"status":"consistent for checked features"}
+PASS
+
+Browser results (selected excerpts):
+বই
+Recorded component / pronoun
+Base / মূলপদ
+বই
+Category
+Nominal candidate
+Nominal structure
+N+CLF
+Classifier
+গুলো
+Number marker
+গুলো
+Marker type
+plural classifier
+Compatibility
+Shared classifier candidate; contextual interpretation
+Number
+Plural
+Surface case possibilities
+Unmarked
+কারক (case candidates; context require
+derivation প্রকৃতি ও প্রত্যয় · বইখানি
+
+inflection / classifier candidate; no outer derivation · all results are candidates
+
+শব্দ / স্তর	প্রকৃতি	প্রত্যয় / বিভক্তি	শ্রেণি	উপশ্রেণি	বিশ্লেষণ	উৎস / পদ্ধতি
+বইখানি	বই	খানি	বিভক্তি / বচন / নির্দেশক (প্রত্যয় নয়)	nominal classifier · Singular	বই + খানি	Shared classifier analysis; not a derivational suffixSuggest correction
+Word gloss · context-free candidate
+Analytical segmentation	Gloss	Status
+বই-খানি	book-CLF	ca
+phrase NP candidate
+
+Selected structural candidate; grammatical case and thematic roles are distinct.
+
+Base	Numeral	Classifier	Number	Cardinality	Case marker	Reference
+বই	দুই	টো	Plural	2	∅	Indefinite / scope candidateSuggest correction
+
+λX[N*[বই](X) ∧ CARD_2(X)]
+
+Suggest λ correctionDownload shared analysis (JSON)
+karak কারক ও বিভক্তি · shared syntactic analysis
+
+Selected structural candidate; grammatical case and thematic roles are distinct.
+
+Constituent	কারক	Case expression	Classifier	Cardinality	Relation	Thematic candidate	Predicate
+রাম	কর্তৃ	∅	∅	—	Subject	External argument candidate	পড়লSuggest correction
+দুটো বই	কর্ম	∅	টো	2	Theme	Theme	পড়লSuggest correction
+Download shared analysis (JSON)
+sentence সমন্বিত অর্থবিশ্লেষণ / Compositional semantic parser
+
+রাম দুটো বই পড়ল।
+
+Selected reading · type t · no free variables
+
+Neo-Davidsonian sentence logical form
+
+∃X [N*⟦বই⟧(X) ∧ CARD_2(X) ∧ ∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦রাম⟧) ∧ Theme(e, X) ∧ Past(e, w₀)]]
+
+Suggest notation correction
+
+One candidate reading from the selected syntax tree; scope, contextual reference and lexical senses are not independently validated. Bare nominals may also 
+Bodhi shared  I am Bodhi. Ask me about linguistic concepts, examples, references or analysis tools. Type “topics” to browse the knowledge base. বাংলা or English.
+Analyse: রাম দুটো বই পড়ল।
+Website analysis: রাম দুটো বই পড়ল। Candidate logical form: ∃X [N*⟦বই⟧(X) ∧ CARD_2(X) ∧ ∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦রাম⟧) ∧ Theme(e, X) ∧ Past(e, w₀)]] One candidate reading from the selected syntax tree; scope, contextual reference and lexical senses are not independently validated. Bare nominals may also be generic, definite or number-neutral. Open the full analyser for detailed output.Open Semantic Parser
+errors []
