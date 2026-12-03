@@ -1,0 +1,10 @@
+BodhChokro v50 — Bengali named entity recognition
+
+Research background (not training data):
+1. B-NER: A Novel Bangla Named Entity Recognition Dataset With Largest Entities and Its Baseline Evaluation. IEEE Access 11 (2023), 45194–45205. DOI: 10.1109/ACCESS.2023.3267746. https://doi.org/10.1109/ACCESS.2023.3267746
+2. BanNERD: A Benchmark Dataset and Context-Driven Approach for Bangla Named Entity Recognition. Findings of NAACL 2025. https://aclanthology.org/2025.findings-naacl.380/
+3. Jurafsky & Martin, Speech and Language Processing, named entity recognition / sequence labeling. https://web.stanford.edu/~jurafsky/slp3/
+
+Implementation: original project-curated gazetteer and pattern rules, not a trained model or a reproduction of the cited annotation schemes. No third-party NER corpus, model weights or external API is included. 265 distinct normalized dictionary forms, including homographs. The dictionary is an initial set of candidate mentions, not a list of verified identities. The class system distinguishes PER, ORG, GPE, LOC, EVENT, WORK, NAT, DATE, TIME, MONEY, PERCENT and QUANTITY; AMBIG marks unresolved readings and is not a resolved BIO type. Date, time and measured quantities are expression extraction extensions, not always named entities in the strict sense.
+
+BIO: B marks the beginning of a recognized span; I marks continuation; O marks unassigned tokens, including ambiguous candidates (which carry a separate ambiguity flag). Character offsets use UTF-16 code units on the exact input of the NER call. Shared syntax/semantic analysis may normalize its input; offsets for those results refer to the corresponding sentence's own NER input. Canonical forms and attached suffixes are stored separately from the surface span. A named-entity annotation does not assign a verified real-world identity or modify the truth-conditional representation by itself. Recognition of unfamiliar names and context-dependent homographs remains limited. The published research benchmark scores do not apply to this implementation.

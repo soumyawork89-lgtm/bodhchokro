@@ -1,0 +1,10 @@
+startup [] []
+NER display, navigation, export, offsets, corrections PASS
+POS NER PASS
+Syntax NER PASS
+Semantic NER PASS
+lab NER and v49 regression PASS
+semantic-lab NER and v49 regression PASS
+shared API {'ner': ['PER', 'GPE'], 'pos': ['B-PER', 'B-GPE', 'O', 'O'], 'syntax': ['PER', 'GPE'], 'sem': ['PER', 'GPE']}
+Bodhi NER PASS
+Page errors: []
