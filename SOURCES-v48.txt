@@ -1,0 +1,36 @@
+Bodhi v48: Original concise definitions and constructed examples, not textbook extracts. Suggested reading is domain-level, not page-specific attribution. No claim of exhaustive coverage or independent expert verification.
+
+General: Anderson et al. (2022), Essentials of Linguistics, 2nd ed., https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/; Saussure (1916), Course in General Linguistics; Chomsky (1965), Aspects of the Theory of Syntax.
+
+Phonetics: Ladefoged & Johnson, A Course in Phonetics; Anderson et al. (2022), Essentials of Linguistics, ch. 3.
+
+Phonology: Hayes (2009), Introductory Phonology; Prince & Smolensky (2004), Optimality Theory; Anderson et al. (2022), ch. 4.
+
+Morphology: Haspelmath & Sims (2010), Understanding Morphology, 2nd ed.; Anderson et al. (2022), ch. 5; Thompson (2010), Bengali: A Comprehensive Grammar.
+
+Syntax: Chomsky (1981), Lectures on Government and Binding; Chomsky (1995), The Minimalist Program; Carnie, Syntax: A Generative Introduction; Rizzi (1997), The Fine Structure of the Left Periphery.
+
+Semantics: Heim & Kratzer (1998), Semantics in Generative Grammar; Partee, ter Meulen & Wall (1990), Mathematical Methods in Linguistics; Lyons (1977), Semantics; Comrie (1976), Aspect.
+
+Pragmatics: Levinson (1983), Pragmatics; Grice (1975), Logic and Conversation; Austin (1962), How to Do Things with Words; Brown & Levinson (1987), Politeness; Sperber & Wilson (1995), Relevance, 2nd ed.
+
+Society: Wardhaugh & Fuller, An Introduction to Sociolinguistics; Labov (1972), Sociolinguistic Patterns; Anderson et al. (2022), chs. 2, 9–10.
+
+Historical: Campbell (2013), Historical Linguistics: An Introduction, 3rd ed.; Hopper & Traugott (2003), Grammaticalization, 2nd ed.; Chatterji (1926), The Origin and Development of the Bengali Language.
+
+Typology: Comrie (1989), Language Universals and Linguistic Typology, 2nd ed.; Dryer & Haspelmath (eds.), WALS Online, https://wals.info/.
+
+Acquisition: Anderson et al. (2022), chs. 11–13; Clark, First Language Acquisition; Ellis, The Study of Second Language Acquisition.
+
+Applied: Davies (2007), An Introduction to Applied Linguistics; Himmelmann (1998), Documentary and Descriptive Linguistics; SIL Glossary, https://glossary.sil.org/.
+
+Corpus: McEnery & Hardie (2012), Corpus Linguistics: Method, Theory and Practice; University of Graz CorpusLab glossary, https://corpuslab.uni-graz.at/en/corpora-and-corpus-linguistics/glossary/.
+
+NLP: Jurafsky & Martin, Speech and Language Processing, https://web.stanford.edu/~jurafsky/slp3/; de Marneffe et al. (2021), Universal Dependencies, https://doi.org/10.1162/coli_a_00402.
+
+Reference scope checks: SIL Glossary of Linguistic Terms https://glossary.sil.org/ ; Essentials of Linguistics 2e https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/ ; Graz CorpusLab glossary; Universal Dependencies article DOI 10.1162/coli_a_00402. The books listed were not all read in full.
+
+Bengali classifiers and numeral interpretation (v48):
+Dayal, V. (2012). Bangla classifiers: Mediating between kinds and objects. Rivista di Linguistica, 24(2), 195–226. https://linguistica.sns.it/RdL/24.2/dayal.pdf
+Dayal, V. (2014). Bangla plural classifiers. Language and Linguistics, 15(1), 47–87. https://doi.org/10.1177/1606822X13506151
+These works motivate the distinction between numeral–classifier–noun and noun–numeral–classifier order, classifier allomorphy and plural reference. The v48 code uses original schematic predicates CARD_n, N* and ContextIdentified, not Dayal's complete kind-to-object or definiteness derivation. The plural sum is represented with entity type e. No general exhaustivity, uniqueness, maximality, distributivity, or ambiguity-resolution guarantee. The suffixes গুলো/গুলি receive project fine tag CLF.PL; their host noun retains NOUN. Other languages' tagging conventions may differ. Original glosses and explanations are project candidates, not copied reference annotations.

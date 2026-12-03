@@ -1,0 +1,145 @@
+v48 local verification — 3 December 2026
+All new JavaScript files passed node --check.
+18 isolated chatbot interactions checked, including topic definitions, references, comparisons, bilingual questions, follow-up examples, browsable topic directory and honest unknown-topic fallback.
+Shared classifier engine and semantic fragment exercised in a Node VM, with recovered project grammar and original verbs.csv (wrapped rows normalized for the VM). Live approved lexical-sense database not available.
+Full-page DOM/script integration exercised using Chromium with the actual v48 index, recovered prior modules in declared script order, original verbs.csv supplied through a fetch stub, and empty lexical-sense fixture. Direct navigation was blocked by environment policy, so scripts were injected into the page rather than served on GitHub Pages. Missing optional datasets returned 404. POS form, Semantic Parser form, Utterance Analyser form, per-result suggestions and chatbot response passed; no page errors recorded. CSS and full live deployment were not evaluated in this test. No universal linguistic accuracy or exhaustive knowledge claimed.
+
+ENGINE OUTPUTS (selected candidates):
+বইটা NOUN NN+CLF বই null 
+বইটি NOUN NN+CLF বই null 
+দুটো NUM CD+CLF দু 2 
+দুইটা NUM CD+CLF দুই 2 
+তিনটে NUM CD+CLF তিন 3 
+বইখানা NOUN NN+CLF বই null 
+বইখানি NOUN NN+CLF বই null 
+বইগুলো NOUN NN+CLF.PL বই null 
+বইগুলি NOUN NN+CLF.PL বই null 
+বইটাকে NOUN NN+CLF+CASE বই null কে
+বইগুলোর NOUN NN+CLF.PL+CASE বই null র
+দুটোকে NUM CD+CLF+CASE দু 2 কে
+জুতো NOUN undefined undefined undefined undefined
+খাতা NOUN undefined undefined undefined undefined
+কাটা VERB undefined undefined undefined undefined
+তো PART undefined undefined undefined undefined
+তা PART undefined undefined undefined undefined
+
+ রাম দুটো বই পড়ল। candidate ∃X [N*⟦বই⟧(X) ∧ CARD_2(X) ∧ ∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦রাম⟧) ∧ Theme(e, X) ∧ Past(e, w₀)]] [[{"phrase":"রাম","relation":"Subject","karak":"কর্তৃ","case":"Unmarked","theta":"External argument candidate"},{"phrase":"দুটো বই","relation":"Theme","karak":"কর্ম","case":"Unmarked","theta":"Theme"}]] রাম:Ram | দু-টো:two-CLF | বই:book | পড়-ল:read-PST.3
+
+ রাম বই দুটো পড়ল। candidate ∃X [N*⟦বই⟧(X) ∧ CARD_2(X) ∧ ContextIdentified(X) ∧ ∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦রাম⟧) ∧ Theme(e, X) ∧ Past(e, w₀)]] [[{"phrase":"রাম","relation":"Subject","karak":"কর্তৃ","case":"Unmarked","theta":"External argument candidate"},{"phrase":"বই দুটো","relation":"Theme","karak":"কর্ম","case":"Unmarked","theta":"Theme"}]] রাম:Ram | বই:book | দু-টো:two-CLF | পড়-ল:read-PST.3
+
+ রাম দুটো পড়ল। candidate ∃X [ContextualDomain(X) ∧ CARD_2(X) ∧ ∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦রাম⟧) ∧ Theme(e, X) ∧ Past(e, w₀)]] [[{"phrase":"রাম","relation":"Subject","karak":"কর্তৃ","case":"Unmarked","theta":"External argument candidate"},{"phrase":"দুটো","relation":"Theme","karak":"কর্ম","case":"Unmarked","theta":"Theme"}]] রাম:Ram | দু-টো:two-CLF | পড়-ল:read-PST.3
+
+ দুটো ছেলে এল। candidate ∃X [N*⟦ছেলে⟧(X) ∧ CARD_2(X) ∧ ∃e [COME(e) ∧ InWorld(e, w₀) ∧ Agent(e, X) ∧ Past(e, w₀)]] [[{"phrase":"দুটো ছেলে","relation":"Subject","karak":"কর্তৃ","case":"Unmarked","theta":"External argument candidate"}]] দু-টো:two-CLF | ছেলে:boy | এল:come.PST.3
+
+ রাম বইটা পড়ল। candidate ∃u [N⟦বই⟧(u) ∧ CARD_1(u) ∧ ContextIdentified(u) ∧ ∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦রাম⟧) ∧ Theme(e, u) ∧ Past(e, w₀)]] [[{"phrase":"রাম","relation":"Subject","karak":"কর্তৃ","case":"Unmarked","theta":"External argument candidate"},{"phrase":"বইটা","relation":"Theme","karak":"কর্ম","case":"Unmarked","theta":"Theme"}]] রাম:Ram | বই-টা:book-CLF | পড়-ল:read-PST.3
+
+ রাম বইগুলো পড়ল। candidate ∃X [N*⟦বই⟧(X) ∧ NON_ATOMIC(X) ∧ ContextIdentified(X) ∧ ∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦রাম⟧) ∧ Theme(e, X) ∧ Past(e, w₀)]] [[{"phrase":"রাম","relation":"Subject","karak":"কর্তৃ","case":"Unmarked","theta":"External argument candidate"},{"phrase":"বইগুলো","relation":"Theme","karak":"কর্ম","case":"Unmarked","theta":"Theme"}]] রাম:Ram | বই-গুলো:book-CLF.PL | পড়-ল:read-PST.3
+
+ রাম দুটো লাল বই পড়ল। candidate ∃X [N*⟦বই⟧(X) ∧ CARD_2(X) ∧ Property⟦লাল⟧(X) ∧ ∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦রাম⟧) ∧ Theme(e, X) ∧ Past(e, w₀)]] [[{"phrase":"রাম","relation":"Subject","karak":"কর্তৃ","case":"Unmarked","theta":"External argument candidate"},{"phrase":"দুটো লাল বই","relation":"Theme","karak":"কর্ম","case":"Unmarked","theta":"Theme"}]] রাম:Ram | দু-টো:two-CLF | লাল:UNK | বই:book | পড়-ল:read-PST.3
+
+ রাম তিনটে বই পড়ল। candidate ∃X [N*⟦বই⟧(X) ∧ CARD_3(X) ∧ ∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦রাম⟧) ∧ Theme(e, X) ∧ Past(e, w₀)]] [[{"phrase":"রাম","relation":"Subject","karak":"কর্তৃ","case":"Unmarked","theta":"External argument candidate"},{"phrase":"তিনটে বই","relation":"Theme","karak":"কর্ম","case":"Unmarked","theta":"Theme"}]] রাম:Ram | তিন-টে:three-CLF | বই:book | পড়-ল:read-PST.3
+
+ সে যেতে চায় না। candidate ¬[∃e [WANT(e) ∧ InWorld(e, w₀) ∧ Experiencer(e, ⟦সে⟧) ∧ Content(e, λw:s. ∃e′ [GO(e′) ∧ InWorld(e′, w) ∧ Agent(e′, ⟦সে⟧)]) ∧ Present(e, w₀)]] [[{"phrase":"সে","relation":"Subject","karak":"কর্তৃ","case":"Unmarked","theta":"External argument candidate"},{"phrase":"যেতে","relation":"Non-finite complement / adjunct","karak":"অনির্ণীত","case":"—","theta":"Non-finite complement / adjunct"}]] সে:3 | যে-তে:go-INF | চা-য়:want-PRS.3 | না:NEG
+
+ সে না যেতে চায়। candidate ∃e [WANT(e) ∧ InWorld(e, w₀) ∧ Experiencer(e, ⟦সে⟧) ∧ Content(e, λw:s. ¬[∃e′ [GO(e′) ∧ InWorld(e′, w) ∧ Agent(e′, ⟦সে⟧)]]) ∧ Present(e, w₀)] [[{"phrase":"সে","relation":"Subject","karak":"কর্তৃ","case":"Unmarked","theta":"External argument candidate"},{"phrase":"না যেতে","relation":"Non-finite complement / adjunct","karak":"অনির্ণীত","case":"—","theta":"Non-finite complement / adjunct"}]] সে:3 | না:NEG | যে-তে:go-INF | চা-য়:want-PRS.3
+
+CHATBOT TESTS:
+True What is binding theory? binding theory Theory of structural relations governing the distribution and interpretation of anaph
+True Give me a reference Suggested reading: Chomsky (1981), Lectures on Government and Binding; Chomsky (1995), The Minimalis
+True What is phonology? phonology Study of how sounds pattern and contrast in a language. Example: Bengali contrasts /k/ and
+True What is a phoneme? phoneme An abstract contrastive sound category in a language. Example: কাল versus খাল distinguishes 
+True স্বনিম কী? স্বনিম ভাষায় অর্থপার্থক্য সৃষ্টিকারী বিমূর্ত ধ্বনিশ্রেণি। উদাহরণ: কাল ও খাল /k/ ও /kʰ/-এর পার্থক্য 
+True What is the difference between phonetics and phonology? phonetics: Study of the physical production, transmission and perception of speech sounds. phonology
+True Explain grammaticalization grammaticalization Historical development of more grammatical functions from lexical or less grammat
+True Explain sociophonetics sociophonetics Study of how phonetic variation relates to social meanings and patterns. Example: Com
+True What is optimality theory? optimality theory Phonological theory in which ranked, violable constraints select an optimal candid
+True What is a generalized quantifier? generalized quantifier A nominal meaning modeled as a relation between sets or a function from predi
+True What is a scalar implicature? scalar implicature A defeasible inference from choosing a weaker expression over a relevant stronger
+True What is NLP? natural language processing Computational methods for analyzing, generating or transforming human la
+True topics Ask about any of these fields: General, Phonetics, Phonology, Morphology, Syntax, Semantics, Pragmat
+True topics in Syntax Syntax topics: constituent · phrase structure · head · complement · adjunct · specifier · x-bar theo
+True Explain lambda calculus Lambda calculus Lambda notation represents functions and binds variables. In formal semantics it let
+True Give me an example (λx.READ(x))(ram) → READ(ram). Here READ is an illustrative one-place predicate.Open Semantic Parser
+True What is a type token ratio? type token ratio Ratio of distinct types to total tokens; sensitive to text length and tokenization.
+True What is an unknown xyzzy? I can continue our discussion of type token ratio. Do you want an example, a simpler explanation, a 
+errors []
+
+BROWSER TESTS:
+home True
+scripts {'pos': 48, 'sem': True, 'clf': True}
+POS v48 · Part-of-speech analysis / পদ বিশ্লেষণ
+Token	Fine-grained POS	Broad POS	Morphological POS	Finiteness	Syntactic / semantic function	Base / lemma	Morpheme tags	Grammatical features / alternatives
+বইটা	NN · Common noun (unmarked number / mass)	NOUN · বিশেষ্য	NN+CLF	—	—	বই	বই / NN + টা / CLF	NOUN: Classifier=টা (CLF); Number=Singular | Selection: Classifier=টা (CLF); Number=SingularSuggest correction
+বইটি	NN · Common noun (unmarked number / mass)	NOUN · বিশেষ্য	NN+CLF	—	—	বই	বই / NN + টি / CLF	NOUN: Classifier=টি (CLF); Number=Singular | Selection: Classifier=টি (CLF); Number=SingularSuggest correction
+দুটো	CD · Numeral	NUM · সংখ্যাবাচক	CD+CLF	—	—	দুই	দু / CD + টো / CLF	NUM: Classifier=টো (CLF); Number=Plural; Cardinality=2 | Selection: Classifier=টো (CLF); Number=Plural; Cardinality=2Suggest correction
+বইখানা	NN · Common noun (unmarked number / mass)	NOUN · বিশেষ্য	NN+CLF	—	—	বই	বই / NN + খানা / CLF	NOUN: Classifier=খানা (CLF); Number=Singular | Selection: Classifier=খানা (CLF); Number=SingularSuggest correction
+বইখানি	NN · Common noun (unmarked number / mass)	NOUN · বিশেষ্য	NN+CLF	—	—	বই	বই / NN + খানি / CLF	NOUN: Classifier=খানি (CLF); Number=Singular | Selection: Classifier=খানি (CLF); Number=SingularSuggest correction
+বইগুলো	NNS · Plural common noun	NOUN · বিশেষ্য	NN+CLF.PL	—	—	বই	বই / NN + গুলো / CLF.PL	NOUN: Classifier=গুলো (CLF.PL); Number=Plural | Selection: Classifier=গুলো (CLF.PL); Number=PluralSuggest correction
+বইগুলি	NNS · Plural common noun	NOUN · বিশেষ্য	NN+CLF.PL	—	—	বই	বই / NN + গুলি / CLF.PL	NOUN: Classifier=গুলি (CLF.PL); Number=Plural | Selection: Clas
+semantic সমন্বিত অর্থবিশ্লেষণ / Compositional semantic parser
+
+রাম দুটো বই পড়ল।
+
+Selected reading · type t · no free variables
+
+Neo-Davidsonian sentence logical form
+
+∃X [N*⟦বই⟧(X) ∧ CARD_2(X) ∧ ∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦রাম⟧) ∧ Theme(e, X) ∧ Past(e, w₀)]]
+
+Suggest notation correction
+
+One candidate reading from the selected syntax tree; scope, contextual reference and lexical senses are not independently validated. Bare nominals may also be generic, definite or number-neutral.
+
+λ composition and β-reduction
+NP interpretation · দুটো বই
+Type: ⟨⟨e,t⟩,t⟩
+Expression
+
+λQ:⟨e,t⟩. ∃X [N*⟦বই⟧(X) ∧ CARD_2(X) ∧ (Q)(X)]
+
+Suggest λ correction
+
+numeral-classifier existential candidate; CARD_n counts atomic members of the selected individual/sum, not all entities in the context. N* is plural closure; ContextIdentified is schematic, not an iota derivation.
+
+Lexical λ · পড়া
+Type: ⟨s,⟨e,⟨e,⟨v,t⟩⟩⟩⟩
+Expression
+
+λw:s. λy:e. λx:e. λe:v. READ(e) ∧ InWorld(e, w) ∧ Agent(e, x) ∧ Theme(e, y)
+
+Suggest λ correction
+β-reduction · পড়া
+Type: t
+Expression
+
+((((λw:s. λy:e. λx:e. λe:v. READ(e) ∧ InWorld(e, w) ∧ Agent(e, x) ∧ Theme(e, y))(w₀))(y))(x))(e)
+
+Suggest λ correction
+Reduced result
+
+READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, x) ∧ Theme(e, y)
+
+Suggest notation correction
+Functional application · দুটো বই
+Type: t
+Expression
+
+(λQ:⟨e,t⟩. ∃X [N*⟦বই⟧(X) ∧ CARD_2(X) ∧ (Q)(X)])(λy:e. ∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, x) ∧ Theme(e, y) ∧ Past(e, w₀)])
+
+Suggest λ correction
+Reduced result
+
+∃X [N*⟦বই⟧(X) ∧ CARD_2(X) ∧ ∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, x) ∧ Theme(e, X) ∧ Past(e, w₀)]]
+
+Suggest nota
+lab Utterance analysis · semantics and pragmatics
+
+declarative/expressive candidate · contextual hypotheses, not proven speaker intentions
+
+Concept	Evidence	Interpretation	Status
+Speech act / illocution	Declarative surface form	Assertion candidate; communicative force may differ.	candidateSuggest correction
+Conversational structure	No preceding turn su
+chat নমস্কার! আমি বোধি। Hello! I am Bodhi. Ask me about linguistic concepts, examples, references or analysis tools. Type “topics” to browse the knowledge base. বাংলা or English.
+What is binding theory?
+binding theory Theory of structural relations governing the distribution and interpretation of anaphors, pronouns and referring expressions. Example: English himself requires a suitable local binder.Open Automatic Syntax Parser
+errors []

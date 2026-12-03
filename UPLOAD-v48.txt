@@ -1,0 +1,6 @@
+বোধ-চক্র v48 — Bodhi linguistic reference and classifier update
+Incremental update over v47 (or the final v46 workspace with all its preceding modules).
+Extract this ZIP and upload all its contents to the repository root. Replace index.html; the other scripts are new. Do not delete previous modules, approved CSV/JS datasets, Google verification file or sitemap.xml. The new index points to new v48 scripts while retaining the existing navigation, feedback, utterance and export UI.
+No server, API key or separate model required. Bodhi is still a bounded local knowledge assistant, not a general generative AI model.
+If you added an independent Google meta verification tag to the live index.html, preserve it; the original verification file need not be changed.
+After GitHub Pages deployment, Ctrl+F5. Try POS: বইটা বইটি দুটো বইখানা বইখানি বইগুলো বইগুলি বইটাকে. Try Semantic Parser and Utterance Analyser: রাম দুটো বই পড়ল। Then রাম বই দুটো পড়ল। Try Bodhi: What is binding theory? / Give me a reference / topics.
