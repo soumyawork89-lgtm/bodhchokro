@@ -1,0 +1,145 @@
+তো candidate 1 PrtP Selected contextual use Discourse particle / reassurance or emphasis candidate আমি
+যে candidate 1 PrtP Selected contextual use Emphatic discourse particle candidate সে
+আর candidate 1 PolP Selected contextual use Negative-polarity / aspectual continuation candidate আসবে না
+না candidate 1 PrtP Selected contextual use Politeness / interpersonal mitigation তুমি
+বা unresolved 1 Conj Ordinary grammatical use Coordinator —
+কি unresolved 1 IntP Selected contextual use Polar question particle তুমি
+কী candidate 1 Pron Ordinary grammatical use Pronoun / wh-expression —
+নাকি candidate 1 PrtP Selected contextual use Reportative / epistemic particle candidate সে
+বুঝি candidate 1 PrtP Selected contextual use Conjecture / inference candidate সে
+বটে unresolved 2 PrtP Selected contextual use Discourse / modal particle candidate ভালো
+বটেই candidate 1 PrtP Selected contextual use Discourse / modal particle candidate সে যাবে তো
+বৈকি unresolved 1 PrtP Selected contextual use Discourse / modal particle candidate যাব
+আবার unresolved 1 PrtP Selected contextual use Discourse / modal particle candidate সে
+যেন unresolved 1 PrtP Selected contextual use Discourse / modal particle candidate সে
+তা unresolved 1 RespP Selected contextual use Discourse transition / response; demonstrative homograph তুমি যাবে
+গো unresolved 1 PrtP Selected contextual use Addressee / interpersonal particle শোনো
+রে unresolved 1 PrtP Selected contextual use Addressee / interpersonal particle কী হল
+হে unresolved 1 RespP Selected contextual use Addressee / interpersonal particle বন্ধু শোনো
+গে unresolved 0 PrtP Selected contextual use Dismissive / permissive discourse particle যাক
+দেখি unresolved 1 PrtP Selected contextual use Request / invitation candidate বলো
+দিকি unresolved 1 PrtP Selected contextual use Discourse / modal particle candidate বলো
+কিনা unresolved 2 IntP Selected contextual use Embedded polar question marker candidate সে যাবে
+ই candidate 1 FocP (local candidate) Selected contextual use Emphatic focus আমি
+ও candidate 1 FocP (local candidate) Selected contextual use Additive focus আমি
+টা candidate 1 Classifier Classifier, not discourse particle No selected particle analysis লোক
+হি candidate 1 PrtP Selected contextual use Discourse / modal particle candidate সে
+হয়তো unresolved 1 AdvP Selected contextual use Possibility Proposition / discourse
+বোধহয় candidate 1 AdvP Selected contextual use Conjecture / probability Proposition / discourse
+সম্ভবত unresolved 1 AdvP Selected contextual use Probability Proposition / discourse
+নিশ্চয় candidate 1 AdvP Selected contextual use Epistemic confidence / inference Proposition / discourse
+নিশ্চয়ই unresolved 1 AdvP Selected contextual use Emphatic epistemic confidence Proposition / discourse
+অবশ্য unresolved 1 AdvP Selected contextual use Concession / qualification Proposition / discourse
+অবশ্যই unresolved 1 AdvP Selected contextual use Strong affirmation / necessity candidate Proposition / discourse
+আসলে unresolved 1 AdvP Selected contextual use Explanation / correction Proposition / discourse
+সত্যিই unresolved 1 AdvP Selected contextual use Emphatic confirmation Proposition / discourse
+এমনকি unresolved 1 FocP Selected contextual use Scalar additive focus সেও
+শুধু unresolved 1 FocP Selected contextual use Restriction সে
+কেবল unresolved 1 FocP Selected contextual use Restriction সে
+মাত্র unresolved 1 FocP Selected contextual use Restriction / minimisation; measure homograph এক দিন
+পর্যন্ত candidate 1 FocP Selected contextual use Scalar focus candidate সে
+বরং candidate 1 RespP Selected contextual use Correction / preference তুমি যাও
+কিন্তু candidate 1 PrtP Selected contextual use Contrast / adversative; emphasis candidate তুমি
+তবে candidate 1 RespP Selected contextual use Contrast / qualification / condition তুমি যাও
+তাহলে candidate 1 RespP Selected contextual use Consequence / conditional transition আমি যাব
+তাই candidate 1 RespP Selected contextual use Consequence / anaphoric focus আমি গেলাম
+অথচ unresolved 1 RespP Selected contextual use Counterexpectation / contrast সে এল না
+তবু candidate 1 RespP Selected contextual use Concession সে এল
+তবুও candidate 1 RespP Selected contextual use Concession সে এল
+যাইহোক candidate 1 RespP Selected contextual use Topic transition আমি যাব
+মানে unresolved 1 RespP Selected contextual use Reformulation / hesitation; lexical verb or noun আমি যাব না
+আচ্ছা unresolved 1 RespP Selected contextual use Acknowledgment / transition / question তুমি যাবে
+হ্যাঁ unresolved 1 RespP Selected contextual use Affirmation / acknowledgment যাব
+হুঁ unresolved 1 RespP Selected contextual use Acknowledgment / hesitation বুঝলাম
+আরে unresolved 0 RespP Selected contextual use Surprise / address / objection তুমি
+ওহ unresolved 0 RespP Selected contextual use Realisation / affect তাই
+আহা candidate 1 RespP Selected contextual use Affect / sympathy / admiration কী সুন্দর
+উফ candidate 1 RespP Selected contextual use Exasperation / pain কী গরম
+বাহ unresolved 0 RespP Selected contextual use Admiration / evaluation দারুণ
+ছিঃ candidate 1 RespP Selected contextual use Disapproval এমন কথা
+হায় unresolved 1 RespP Selected contextual use Lament কী হল
+ওরে unresolved 1 RespP Selected contextual use Address / affect শোন
+ওগো unresolved 1 RespP Selected contextual use Address / affect শোনো
+ইশ unresolved 1 RespP Selected contextual use Regret / desire / surprise যদি পারতাম
+CHECK তো Commitment / discourse management composed candidate CommitInvolved(Speaker(c₀), p, c₀)
+CHECK যে Emphatic presentation composed candidate HighlightContent(p, c₀)
+CHECK আর Discontinuation / polarity composed candidate BackgroundPriorPhase(p, c₀)
+CHECK না Interpersonal / speech-act management speech-act candidate MitigateDirective(u₀, c₀)
+CHECK বা Ordinary grammatical function ordinary 
+CHECK কি Interrogative force composed candidate λq:⟨s,t⟩. PropEq(q, p) ∨ PropEq(q, λw:s. ¬[p(w)])
+CHECK কী Wh / exclamative (grammatical) unresolved 
+CHECK নাকি Reportative / sourcehood composed candidate ReportContent(p, c₀)
+CHECK বুঝি Epistemic conjecture composed candidate Conjecture(p, c₀, w₀)
+CHECK বটে Acknowledgment / affirmation schema 
+CHECK বটেই Acknowledgment / affirmation composed candidate AcknowledgeContent(p, CommitInvolved(Speaker(c₀), p, c₀))
+CHECK বৈকি Acknowledgment / affirmation schema 
+CHECK আবার Recurrence / counterexpectation schema 
+CHECK যেন Optative / appearance / subordination unresolved 
+CHECK তা Topic transition schema 
+CHECK গো Address / interpersonal relation speech-act candidate AddressAddressee(u₀, c₀)
+CHECK রে Address / interpersonal relation speech-act candidate AddressAddressee(u₀, c₀)
+CHECK হে Address / interpersonal relation speech-act candidate AddressAddressee(u₀, c₀)
+CHECK গে Permission / dismissal speech-act candidate DismissOrPermit(u₀, c₀)
+CHECK দেখি Request / exhortation speech-act candidate InviteResponse(u₀, c₀)
+CHECK দিকি Request / exhortation speech-act candidate InviteResponse(u₀, c₀)
+CHECK কিনা Interrogative force schema 
+CHECK ই Emphatic / contrastive focus composed candidate HighlightAlternative(p, Host⟦আমি⟧, c₀)
+CHECK ও Additive focus composed candidate RequireBackground(c₀, ∃q [RelevantAlternative(q, p, Host⟦আমি⟧, c₀) ∧ ¬[PropEq(q, p)] ∧ BackgroundHolds(q, c₀)])
+CHECK টা Classifier / possible affect ordinary 
+CHECK হি Emphatic presentation composed candidate HighlightContent(p, c₀)
+CHECK হয়তো Epistemic possibility composed candidate ∃w′ [EpistemicallyAccessible(w′, w₀, c₀) ∧ p(w′)]
+CHECK বোধহয় Epistemic conjecture composed candidate Conjecture(p, c₀, w₀)
+CHECK সম্ভবত Epistemic probability composed candidate Probable(p, c₀, w₀)
+CHECK নিশ্চয় Epistemic confidence composed candidate Confident(p, c₀, w₀)
+CHECK নিশ্চয়ই Epistemic confidence composed candidate Confident(p, c₀, w₀)
+CHECK অবশ্য Concession / qualification schema 
+CHECK অবশ্যই Necessity / strong commitment unresolved 
+CHECK আসলে Reformulation / correction schema 
+CHECK সত্যিই Emphatic presentation schema 
+CHECK এমনকি Scalar focus schema 
+CHECK শুধু Restrictive focus composed candidate p(w₀) ∧ ∀q [RelevantAlternative(q, p, Host⟦সে⟧, c₀) ∧ ¬[PropEq(q, p)] → ¬[q(w₀)]]
+CHECK কেবল Restrictive focus composed candidate p(w₀) ∧ ∀q [RelevantAlternative(q, p, Host⟦সে⟧, c₀) ∧ ¬[PropEq(q, p)] → ¬[q(w₀)]]
+CHECK মাত্র Restrictive focus schema 
+CHECK পর্যন্ত Scalar focus composed candidate RequireBackground(c₀, ∃q [RelevantAlternative(q, p, Host⟦সে⟧, c₀) ∧ ¬[PropEq(q, p)] ∧ BackgroundHolds(q, c₀) ∧ LessExpected(p, q, c₀)])
+CHECK বরং Correction / preference speech-act candidate PreferAlternative(u₀, c₀)
+CHECK কিন্তু Contrast / counterexpectation composed candidate ContrastContent(p, c₀)
+CHECK তবে Consequence / qualification unresolved 
+CHECK তাহলে Consequence / qualification unresolved 
+CHECK তাই Consequence / qualification unresolved 
+CHECK অথচ Contrast / counterexpectation schema 
+CHECK তবু Concession / qualification composed candidate ConcedeContent(p, c₀)
+CHECK তবুও Concession / qualification composed candidate ConcedeContent(p, c₀)
+CHECK যাইহোক Topic transition composed candidate ShiftTopic(p, c₀)
+CHECK মানে Reformulation / correction schema 
+CHECK আচ্ছা Conversational acknowledgment speech-act candidate AcknowledgeTurn(u₀, c₀)
+CHECK হ্যাঁ Affirmative response speech-act candidate AcceptPrior(u₀, c₀)
+CHECK হুঁ Conversational acknowledgment speech-act candidate AcknowledgeTurn(u₀, c₀)
+CHECK আরে Expressive / attention or surprise speech-act candidate AttendOrSurprise(u₀, c₀)
+CHECK ওহ Expressive / realization speech-act candidate MarkRealization(u₀, c₀)
+CHECK আহা Expressive / admiration or sympathy speech-act candidate ExpressAppreciation(u₀, c₀)
+CHECK উফ Expressive / exasperation speech-act candidate ExpressDiscomfort(u₀, c₀)
+CHECK বাহ Expressive / evaluation speech-act candidate ExpressEvaluation(u₀, c₀)
+CHECK ছিঃ Expressive / disapproval speech-act candidate ExpressDisapproval(u₀, c₀)
+CHECK হায় Expressive / lament speech-act candidate ExpressLament(u₀, c₀)
+CHECK ওরে Address / interpersonal relation speech-act candidate AddressAddressee(u₀, c₀)
+CHECK ওগো Address / interpersonal relation speech-act candidate AddressAddressee(u₀, c₀)
+CHECK ইশ Expressive / regret or desire speech-act candidate ExpressRegretOrWish(u₀, c₀)
+INVENTORY 63 composed marker examples 43
+COMPOSE আমি তো আজ যাব। CommitInvolved(Speaker(c₀), p, c₀) BASE λw:s. FUT(w, λw′:s. ∃e [GO(e) ∧ InWorld(e, w′) ∧ Agent(e, ⟦আমি⟧) ∧ Time⟦আজ⟧(e)])
+COMPOSE সে যে এসেছে! HighlightContent(p, c₀) BASE λw:s. PRS_PERF(w, λw′:s. ∃e [COME(e) ∧ InWorld(e, w′) ∧ Agent(e, ⟦সে⟧)])
+COMPOSE সে আর আসবে না। BackgroundPriorPhase(p, c₀) BASE λw:s. ¬[FUT(w, λw′:s. ∃e [COME(e) ∧ InWorld(e, w′) ∧ Agent(e, ⟦সে⟧)])]
+COMPOSE আমিও যাব। RequireBackground(c₀, ∃q [RelevantAlternative(q, p, Host⟦আমি⟧, c₀) ∧ ¬[PropEq(q, p)] ∧ BackgroundHolds(q, c₀)]) BASE λw:s. FUT(w, λw′:s. ∃e [GO(e) ∧ InWorld(e, w′) ∧ Agent(e, ⟦আমি⟧)])
+COMPOSE আমিই যাব। HighlightAlternative(p, Host⟦আমি⟧, c₀) BASE λw:s. FUT(w, λw′:s. ∃e [GO(e) ∧ InWorld(e, w′) ∧ Agent(e, ⟦আমি⟧)])
+COMPOSE সে নাকি এসেছে। ReportContent(p, c₀) BASE λw:s. PRS_PERF(w, λw′:s. ∃e [COME(e) ∧ InWorld(e, w′) ∧ Agent(e, ⟦সে⟧)])
+COMPOSE সে বুঝি এসেছে। Conjecture(p, c₀, w₀) BASE λw:s. PRS_PERF(w, λw′:s. ∃e [COME(e) ∧ InWorld(e, w′) ∧ Agent(e, ⟦সে⟧)])
+COMPOSE সে কিন্তু আসবে। ContrastContent(p, c₀) BASE λw:s. FUT(w, λw′:s. ∃e [COME(e) ∧ InWorld(e, w′) ∧ Agent(e, ⟦সে⟧)])
+COMPOSE তুমি কি যাবে? λq:⟨s,t⟩. PropEq(q, p) ∨ PropEq(q, λw:s. ¬[p(w)]) BASE λw:s. FUT(w, λw′:s. ∃e [GO(e) ∧ InWorld(e, w′) ∧ Agent(e, ⟦তুমি⟧)])
+COMPOSE সে হয়তো আসবে। ∃w′ [EpistemicallyAccessible(w′, w₀, c₀) ∧ p(w′)] BASE λw:s. FUT(w, λw′:s. ∃e [COME(e) ∧ InWorld(e, w′) ∧ Agent(e, ⟦সে⟧)])
+COMPOSE সে সম্ভবত আসবে। Probable(p, c₀, w₀) BASE λw:s. FUT(w, λw′:s. ∃e [COME(e) ∧ InWorld(e, w′) ∧ Agent(e, ⟦সে⟧)])
+COMPOSE সে বোধহয় আসবে। Conjecture(p, c₀, w₀) BASE λw:s. FUT(w, λw′:s. ∃e [COME(e) ∧ InWorld(e, w′) ∧ Agent(e, ⟦সে⟧)])
+NON-COMPOSE রাম আর রহিম আসবে। ordinary
+NON-COMPOSE আমি জানি যে সে আসবে। ordinary
+NON-COMPOSE সে আসবে না। ordinary
+NON-COMPOSE তুমি তা জানো। unresolved
+NON-COMPOSE রাম বইটা পড়ল। ordinary
+NON-COMPOSE যদি বৃষ্টি হয় তো যাব না। unresolved

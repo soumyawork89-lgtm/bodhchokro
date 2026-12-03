@@ -1,0 +1,64 @@
+﻿Marker	Functional category in test example	Composition status	Displayed contribution
+তো	Commitment / discourse management	composed candidate	CommitInvolved(Speaker(c₀), p, c₀)
+যে	Emphatic presentation	composed candidate	HighlightContent(p, c₀)
+আর	Discontinuation / polarity	composed candidate	BackgroundPriorPhase(p, c₀)
+না	Interpersonal / speech-act management	speech-act candidate	MitigateDirective(u₀, c₀)
+বা	Ordinary grammatical function	ordinary	—
+কি	Interrogative force	composed candidate	λq:⟨s,t⟩. PropEq(q, p) ∨ PropEq(q, λw:s. ¬[p(w)])
+কী	Wh / exclamative (grammatical)	unresolved	—
+নাকি	Reportative / sourcehood	composed candidate	ReportContent(p, c₀)
+বুঝি	Epistemic conjecture	composed candidate	Conjecture(p, c₀, w₀)
+বটে	Acknowledgment / affirmation	schema	—
+বটেই	Acknowledgment / affirmation	composed candidate	AcknowledgeContent(p, CommitInvolved(Speaker(c₀), p, c₀))
+বৈকি	Acknowledgment / affirmation	schema	—
+আবার	Recurrence / counterexpectation	schema	—
+যেন	Optative / appearance / subordination	unresolved	—
+তা	Topic transition	schema	—
+গো	Address / interpersonal relation	speech-act candidate	AddressAddressee(u₀, c₀)
+রে	Address / interpersonal relation	speech-act candidate	AddressAddressee(u₀, c₀)
+হে	Address / interpersonal relation	speech-act candidate	AddressAddressee(u₀, c₀)
+গে	Permission / dismissal	speech-act candidate	DismissOrPermit(u₀, c₀)
+দেখি	Request / exhortation	speech-act candidate	InviteResponse(u₀, c₀)
+দিকি	Request / exhortation	speech-act candidate	InviteResponse(u₀, c₀)
+কিনা	Interrogative force	schema	—
+ই	Emphatic / contrastive focus	composed candidate	HighlightAlternative(p, Host⟦আমি⟧, c₀)
+ও	Additive focus	composed candidate	RequireBackground(c₀, ∃q [RelevantAlternative(q, p, Host⟦আমি⟧, c₀) ∧ ¬[PropEq(q, p)] ∧ BackgroundHolds(q, c₀)])
+টা	Classifier / possible affect	ordinary	—
+হি	Emphatic presentation	composed candidate	HighlightContent(p, c₀)
+হয়তো	Epistemic possibility	composed candidate	∃w′ [EpistemicallyAccessible(w′, w₀, c₀) ∧ p(w′)]
+বোধহয়	Epistemic conjecture	composed candidate	Conjecture(p, c₀, w₀)
+সম্ভবত	Epistemic probability	composed candidate	Probable(p, c₀, w₀)
+নিশ্চয়	Epistemic confidence	composed candidate	Confident(p, c₀, w₀)
+নিশ্চয়ই	Epistemic confidence	composed candidate	Confident(p, c₀, w₀)
+অবশ্য	Concession / qualification	schema	—
+অবশ্যই	Necessity / strong commitment	unresolved	—
+আসলে	Reformulation / correction	schema	—
+সত্যিই	Emphatic presentation	schema	—
+এমনকি	Scalar focus	schema	—
+শুধু	Restrictive focus	composed candidate	p(w₀) ∧ ∀q [RelevantAlternative(q, p, Host⟦সে⟧, c₀) ∧ ¬[PropEq(q, p)] → ¬[q(w₀)]]
+কেবল	Restrictive focus	composed candidate	p(w₀) ∧ ∀q [RelevantAlternative(q, p, Host⟦সে⟧, c₀) ∧ ¬[PropEq(q, p)] → ¬[q(w₀)]]
+মাত্র	Restrictive focus	schema	—
+পর্যন্ত	Scalar focus	composed candidate	RequireBackground(c₀, ∃q [RelevantAlternative(q, p, Host⟦সে⟧, c₀) ∧ ¬[PropEq(q, p)] ∧ BackgroundHolds(q, c₀) ∧ LessExpected(p, q, c₀)])
+বরং	Correction / preference	speech-act candidate	PreferAlternative(u₀, c₀)
+কিন্তু	Contrast / counterexpectation	composed candidate	ContrastContent(p, c₀)
+তবে	Consequence / qualification	unresolved	—
+তাহলে	Consequence / qualification	unresolved	—
+তাই	Consequence / qualification	unresolved	—
+অথচ	Contrast / counterexpectation	schema	—
+তবু	Concession / qualification	composed candidate	ConcedeContent(p, c₀)
+তবুও	Concession / qualification	composed candidate	ConcedeContent(p, c₀)
+যাইহোক	Topic transition	composed candidate	ShiftTopic(p, c₀)
+মানে	Reformulation / correction	schema	—
+আচ্ছা	Conversational acknowledgment	speech-act candidate	AcknowledgeTurn(u₀, c₀)
+হ্যাঁ	Affirmative response	speech-act candidate	AcceptPrior(u₀, c₀)
+হুঁ	Conversational acknowledgment	speech-act candidate	AcknowledgeTurn(u₀, c₀)
+আরে	Expressive / attention or surprise	speech-act candidate	AttendOrSurprise(u₀, c₀)
+ওহ	Expressive / realization	speech-act candidate	MarkRealization(u₀, c₀)
+আহা	Expressive / admiration or sympathy	speech-act candidate	ExpressAppreciation(u₀, c₀)
+উফ	Expressive / exasperation	speech-act candidate	ExpressDiscomfort(u₀, c₀)
+বাহ	Expressive / evaluation	speech-act candidate	ExpressEvaluation(u₀, c₀)
+ছিঃ	Expressive / disapproval	speech-act candidate	ExpressDisapproval(u₀, c₀)
+হায়	Expressive / lament	speech-act candidate	ExpressLament(u₀, c₀)
+ওরে	Address / interpersonal relation	speech-act candidate	AddressAddressee(u₀, c₀)
+ওগো	Address / interpersonal relation	speech-act candidate	AddressAddressee(u₀, c₀)
+ইশ	Expressive / regret or desire	speech-act candidate	ExpressRegretOrWish(u₀, c₀)
