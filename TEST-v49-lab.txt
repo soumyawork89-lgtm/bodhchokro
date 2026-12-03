@@ -1,0 +1,193 @@
+v49 Semantic Lab navigation correction
+
+Local Chromium test using recovered prior scripts and styles, actual v49 modules, original verb CSV and an empty lexical-sense fixture. Scripts and styles were injected in index order; live deployment was not tested. Tested cover -> Semantic Analyzer -> Semantic Lab Analysis, actual visible input and Run analysis, parse result CARD_2, comparison mode and second input, cross-link to utterance lab, browser Back, existing POS/nominal/derivation/phrase/case/sentence/semantic parser/Bodhi regressions. No page errors. The old lab route remains compatible. No linguistic rules changed.
+
+home True
+scripts {'pos': 49, 'sem': True, 'clf': True}
+semantic lab alias and actual form PASS
+comparison PASS
+pragmatics lab and crosslink PASS
+browser Back PASS
+POS v49 · Part-of-speech analysis / পদ বিশ্লেষণ
+Token	Fine-grained POS	Broad POS	Morphological POS	Finiteness	Syntactic / semantic function	Base / lemma	Morpheme tags	Grammatical features / alternatives
+বইটা	NN · Common noun (unmarked number / mass)	NOUN · বিশেষ্য	NN+CLF	—	—	বই	বই / NN + টা / CLF	NOUN: Classifier=টা (CLF); Number=Singular | Selection: Classifier=টা (CLF); Number=Singular
+Suggest correction
+
+বইটি	NN · Common noun (unmarked number / mass)	NOUN · বিশেষ্য	NN+CLF	—	—	বই	বই / NN + টি / CLF	NOUN: Classifier=টি (CLF); Number=Singular | Selection: Classifier=টি (CLF); Number=Singular
+Suggest correction
+
+দুটো	CD · Numeral	NUM · সংখ্যাবাচক	CD+CLF	—	—	দুই	দু / CD + টো / CLF	NUM: Classifier=টো (CLF); Number=Plural; Cardinality=2 | Selection: Classifier=টো (CLF); Number=Plural; Cardinality=2
+Suggest correction
+
+বইখানা	NN · Common noun (unmarked number / mass)	NOUN · বিশেষ্য	NN+CLF	—	—	বই	বই / NN + খানা / CLF	NOUN: Classifier=খানা (CLF); Number=Singular | Selection: Classifier=খানা (CLF); Number=Singular
+Suggest correction
+
+বইখানি	NN · Common noun (unmarked number / mass)	NOUN · বিশেষ্য	NN+CLF	—	—	বই	বই / NN + খানি / CLF	NOUN: Classifier=খানি (CLF); Number=Singular | Selection: Classifier=খানি (CLF); Number=Singular
+Suggest correction
+
+বইগুলো	NNS · Plural common noun	NOUN · বিশেষ্য	NN+CLF.PL	—	—	বই	বই / NN + গুলো / CLF.PL	NOUN: Classifier=গুলো (CLF.PL); Number=Plural | Selection: Classifier=গুলো (CLF.PL); Number=Plural
+Suggest correction
+
+বইগুলি	NNS · Plural common noun	NOUN · বিশেষ্য	NN+CLF.PL	—	—	বই	বই / NN + গুলি / CLF.PL	NOUN: Classifier=গুলি (CLF.PL); Number=Plural | Sel
+semantic সমন্বিত অর্থবিশ্লেষণ / Compositional semantic parser
+
+রাম দুটো বই পড়ল।
+
+Selected reading · type t · no free variables
+
+Neo-Davidsonian sentence logical form
+
+∃X [N*⟦বই⟧(X) ∧ CARD_2(X) ∧ ∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦রাম⟧) ∧ Theme(e, X) ∧ Past(e, w₀)]]
+
+Suggest notation correction
+
+One candidate reading from the selected syntax tree; scope, contextual reference and lexical senses are not independently validated. Bare nominals may also be generic, definite or number-neutral.
+
+λ composition and β-reduction
+NP interpretation · দুটো বই
+Type: ⟨⟨e,t⟩,t⟩
+Expression
+
+λQ:⟨e,t⟩. ∃X [N*⟦বই⟧(X) ∧ CARD_2(X) ∧ (Q)(X)]
+
+Suggest λ correction
+
+numeral-classifier existential candidate; CARD_n counts atomic members of the selected individual/sum, not all entities in the context. N* is plural closure; ContextIdentified is schematic, not an iota derivation.
+
+Lexical λ · পড়া
+Type: ⟨s,⟨e,⟨e,⟨v,t⟩⟩⟩⟩
+Expression
+
+λw:s. λy:e. λx:e. λe:v. READ(e) ∧ InWorld(e, w) ∧ Agent(e, x) ∧ Theme(e, y)
+
+Suggest λ correction
+β-reduction · পড়া
+Type: t
+Expression
+
+((((λw:s. λy:e. λx:e. λe:v. READ(e) ∧ InWorld(e, w) ∧ Agent(e, x) ∧ Theme(e, y))(w₀))(y))(x))(e)
+
+Suggest λ correction
+Reduced result
+
+READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, x) ∧ Theme(e, y)
+
+Suggest notation correction
+Functional application · দুটো বই
+Type: t
+Expression
+
+(λQ:⟨e,t⟩. ∃X [N*⟦বই⟧(X) ∧ CARD_2(X) ∧ (Q)(X)])(λy:e. ∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, x) ∧ Theme(e, y) ∧ Past(e, w₀)])
+
+Suggest λ correction
+Reduced result
+
+∃X [N*⟦বই⟧(X) ∧ CARD_2(X) ∧ ∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, x) ∧ Theme(e, X) ∧ Past(e, w₀)]]
+
+Suggest nota
+lab Utterance analysis · semantics and pragmatics
+
+declarative/expressive candidate · contextual hypotheses, not proven speaker intentions
+
+Concept	Evidence	Interpretation	Status
+Speech act / illocution	Declarative surface form	Assertion candidate; communicative force may differ.	candidate
+Suggest correction
+
+Conversational structure	No preceding turn 
+nominal Candidate analyses are ranked by recorded base and marker evidence. Unknown roots and lexical ambiguities require confirmation.
+
+(contextual nominal)
+Possible segmentation · lexical identity unverified
+Base / মূলপদ
+(contextual nominal)
+Category
+Numeral-classifier / nominal ellipsis
+Nominal structure
+NUM+CLF (nominal ellipsis)
+Numeral / সংখ্যাবাচক মূলপদ
+দুই
+Numeral surface form
+দু
+Classifier
+টো
+Marker type
+classifier
+Compatibility
+Shared classifie
+nominal Candidate analyses are ranked by recorded base and marker evidence. Unknown roots and lexical ambiguities require confirmation.
+
+বই
+Recorded component / pronoun
+Base / মূলপদ
+বই
+Category
+Nominal candidate
+Nominal structure
+N+CLF
+Classifier
+গুলো
+Number marker
+গুলো
+Marker type
+plural classifier
+Compatibility
+Shared classifier candidate; contextual interpretation
+Number
+Plural
+Surface case possibilities
+Unmarked
+কারক (case candidates; context require
+derivation প্রকৃতি ও প্রত্যয় · বইখানি
+
+inflection / classifier candidate; no outer derivation · all results are candidates
+
+শব্দ / স্তর	প্রকৃতি	প্রত্যয় / বিভক্তি	শ্রেণি	উপশ্রেণি	বিশ্লেষণ	উৎস / পদ্ধতি
+বইখানি	বই	খানি	বিভক্তি / বচন / নির্দেশক (প্রত্যয় নয়)	nominal classifier · Singular	বই + খানি	Shared classifier analysis; not a derivational suffix
+Suggest correction
+Word gloss · context-free candidate
+Analytical segmentation	Gloss	Status
+বই-খানি	book-CLF	c
+phrase NP candidate
+
+Selected structural candidate; grammatical case and thematic roles are distinct.
+
+Base	Numeral	Classifier	Number	Cardinality	Case marker	Reference
+বই	দুই	টো	Plural	2	∅	Indefinite / scope candidate
+Suggest correction
+
+λX[N*[বই](X) ∧ CARD_2(X)]
+
+Suggest λ correctionDownload shared analysis (JSON)
+karak কারক ও বিভক্তি · shared syntactic analysis
+
+Selected structural candidate; grammatical case and thematic roles are distinct.
+
+Constituent	কারক	Case expression	Classifier	Cardinality	Relation	Thematic candidate	Predicate
+রাম	কর্তৃ	∅	∅	—	Subject	External argument candidate	পড়ল
+Suggest correction
+
+দুটো বই	কর্ম	∅	টো	2	Theme	Theme	পড়ল
+Suggest correction
+Download shared analysis (JSON)
+sentence সমন্বিত অর্থবিশ্লেষণ / Compositional semantic parser
+
+রাম দুটো বই পড়ল।
+
+Selected reading · type t · no free variables
+
+Neo-Davidsonian sentence logical form
+
+∃X [N*⟦বই⟧(X) ∧ CARD_2(X) ∧ ∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦রাম⟧) ∧ Theme(e, X) ∧ Past(e, w₀)]]
+
+Suggest notation correction
+
+One candidate reading from the selected syntax tree; scope, contextual reference and lexical senses are not independently validated. Bare nominals may also 
+Bodhi shared I am Bodhi. Ask me about linguistic concepts, examples, references or analysis tools. Type “topics” to browse the knowledge base. বাংলা or English.
+Analyse: রাম দুটো বই পড়ল।
+Website analysis: রাম দুটো বই পড়ল।
+Candidate logical form:
+∃X [N*⟦বই⟧(X) ∧ CARD_2(X) ∧ ∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦রাম⟧) ∧ Theme(e, X) ∧ Past(e, w₀)]]
+One candidate reading from the selected syntax tree; scope, contextual reference and lexical senses are not independently validated. Bare nominals may also be generic, definite or number-neutral.
+Open the full analyser for detailed output.
+Open Semantic Parser
+errors []
