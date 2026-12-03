@@ -1,0 +1,43 @@
+BodhChokro v49 — Result visibility and typed notation patch
+Local Chromium test: audited HTML with actual script ordering and data-URL substitutions for local resources; original recovered verbs.csv and a lexical-sense fixture. Not a live GitHub Pages test.
+The prior local package returned lab results; the screenshot does not establish why the live output was not visible. This patch makes rendered results focusable, moves them into view, exposes a jump link and avoids reporting success without visible analytical content.
+Notation metadata comes from the typed AST used by the compositional parser. Older untyped strings are marked as having no reliable variable-role metadata. No linguistic inference coverage has been expanded.
+JSON research export includes notationMetadata. DOCX and LaTeX retain the previous content and do not include the new notation tables.
+All modified JS passed node --check.
+Test output:
+CORE {'core': True, 'sem': True, 'ready': 'complete'}
+errors [] missing []
+LAB আমি তো আজ যাব। status: Analysis results available. View results ↓ viewport: {'x': 156.5, 'y': 17.515625, 'width': 1094, 'height': 145.6875}
+FIRST Analysis results
+
+Results are displayed below. Unresolved interpretations are identified separately.
+
+↑ Back to input
+Utterance analysis · semantics and pragmatics
+
+declarative/expressive candidate · contextual hypotheses, not proven speaker intentions
+
+Concept	Evidence	Interpretation	Status
+Person deixis	আমি	Speaker/addressee anchored; reference requires context.	candidate
+Suggest correction
+
+Temporal deixis	আজ	Relative to speech/reference time; কাল is ambiguous.	candidate
+Suggest correction
+
+Speech act / illocution	Declarative surface form	Assertion candidate; communicative force may differ.	candidate
+Suggest correction
+
+Conversational structure	No preceding turn supplied	Adjacency pairs, repair and turn-taking require dialogue context.	unresolved
+Suggest correction
+
+Discourse / information structure	তো · PrtP	Common-ground management / contrast / expectation; the issue may remain open
+LAB তুমি কি দরজাটা খুলতে পারবে? status: Analysis results available. View results ↓ viewport: {'x': 156.5, 'y': 17.515625, 'width': 1094, 'height': 145.6875}
+QUESTION p/q PASS
+LAB সে যেতে চায় না। status: Analysis results available. View results ↓ viewport: {'x': 156.5, 'y': 17.515625, 'width': 1094, 'height': 145.6875}
+PARSER {'x': 156.5, 'y': 18.171875, 'width': 1094, 'height': 145.6875}
+KEYS 10 with typed rows 10
+JSON keys 8
+COMPARISON PASS
+LAB আমি তো আজ যাব। status: Analysis results available. View results ↓ viewport: {'x': 27, 'y': 17.609375, 'width': 336, 'height': 198.46875}
+MOBILE width {'window': 390, 'document': 390}
+ERRORS []
