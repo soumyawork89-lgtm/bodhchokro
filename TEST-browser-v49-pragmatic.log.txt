@@ -1,0 +1,9 @@
+CORE {'core': True, 'sem': True, 'ready': 'complete'}
+errors [] missing []
+TO LAB PASS
+COORDINATION PASS
+POLARITY PASS
+SEMANTIC LAB PASS
+NO PARTICLE PARSER PASS
+KINTU PARSER PASS
+ERRORS []

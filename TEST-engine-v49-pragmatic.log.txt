@@ -1,0 +1,21 @@
+PASS আমি তো আজ যাব। তো Selected contextual use Confirmation, expectation, contrast or reassurance; host and prosody affect the contribution.
+PASS রাম আর রহিম আসবে। আর Ordinary grammatical use Coordinates expressions; no independent discourse stance established.
+PASS রাম আর আসবে না। আর Selected contextual use With the local NegP, a no-more or no-longer reading is possible; an earlier phase may be backgrounded. আর does not itself supply negation.
+PASS আর বছর রাম এসেছিল। আর Temporal / additional modifier candidate May modify the following temporal nominal; a prior or additional time reading depends on context. Not necessarily a discourse particle.
+PASS যদি বৃষ্টি হয় তো যাব না। তো Ambiguous conditional / discourse reading Possible conditional consequence marker (then); a confirmative particle reading is also possible. Do not assume content preservation for the conditional reading.
+PASS আমি জানি যে সে আসবে। যে Ordinary grammatical use Introduces a subordinate clause in the selected parse; no independent emphatic contribution established.
+PASS সে যে এসেছে! যে Selected contextual use Emphatic presentation or an appeal to recognize the content; surprise is possible but not necessary.
+PASS যে আসবে সে যাবে। যে Relative-correlative candidate Possible relative expression paired with a correlative; no emphatic particle meaning established.
+PASS তুমি না একটু শোনো। না Selected contextual use Appeal, mitigation, confirmation request or cautious modality, depending on clause type and prosody.
+PASS তুমি এসো না। না Ambiguous prohibition / appeal Selected NegP gives a prohibition; with a different intonation this may be an invitation or polite appeal. Written input does not settle the distinction.
+PASS না, সে আসবে। না Response marker Rejects or qualifies an earlier turn; does not itself negate the following assertion.
+PASS তুমি চা বা কফি খাবে। বা Ordinary grammatical use Introduces grammatical alternatives; no rhetorical force established.
+PASS তুমি কি যাবে? কি Selected contextual use Raises a question about the content; indirect request or challenge needs context.
+PASS আমিও যাব। ও Selected contextual use Additive focus on the host; suggests a salient alternative, not necessarily an asserted alternative.
+PASS আমিই যাব। ই Selected contextual use Highlights the host; exclusivity is not automatic.
+PASS সে কিন্তু আসবে। কিন্তু Selected contextual use Clause-internal emphasis or speaker insistence; as coordinator, contrasts two contents.
+PASS সে আবার এসেছে। আবার Ordinary grammatical use Repetition reading may background a prior occurrence; counterexpectation requires further context.
+PASS তুমি তা জানো। তা Ambiguous referential / discourse reading May refer to previously mentioned content (that), rather than marking a discourse transition.
+PASS রাম বইটা পড়ল। টা Classifier, not discourse particle May carry affect or evaluative coloring in context; classifier alone does not establish attitude.
+NO PARTICLE PASS
+INVENTORY EXAMPLE COVERAGE 63 / 63 []
