@@ -1,0 +1,14 @@
+BodhChokro v50 — Proper-name and verbal-inflection disambiguation
+Reproduced: হরি was VERB, lemma হরা, gloss হর-ই / UNK-PRS.1. Added হরি to the shared named-entity inventory; selected single-token person-name candidates feed POS, syntax and glossing. Preserve alternative lexical readings in POS metadata. Case/focus suffixes are distinguished from internal vowel signs. Named referents are used for supported participant expressions. The specific name's unsupported derivation is suppressed. Actual lexical forms and ordinary finite verbs are not globally stripped or rewritten.
+Local Chromium tested the full script order with recovered original verbs and sentence inventories, and a lexical-sense fixture (live data not accessible). Existing NER navigation, entity display/offsets, BIO/JSON exports, suggestions, POS/syntax/semantics annotations, both labs, question/negative regression and Bodhi NER tests passed. No page errors. Targeted results:
+startup [] []
+lab Hari visible formula PASS
+semantic-lab Hari visible formula PASS
+হরি বই পড়ল। হরি Hari PASS
+হরিই বই পড়ল। হরি=ই Hari=FOC PASS
+হরিও বই পড়ল। হরি=ও Hari=ADD PASS
+হরিকে দেখলাম। হরি-কে Hari-OBJ PASS
+হরির বই। হরি-র Hari-GEN PASS
+No page errors; genuine verbal inflection retained; no spurious derivation for Hari.
+Limitations: gazetteer-supported candidates, not a universal name disambiguator. The ambiguous রবি example can still require contextual disambiguation. হরির বই obtains a supported gloss but full possessive fragment semantics remains unresolved. No live deployment or exhaustive linguistic accuracy test.
+Upload the six code files (index.html and five JS files), plus updated NER inventory TSV for provenance. Retain previous v50 files and lexical databases. Cache-busting script versions updated.
