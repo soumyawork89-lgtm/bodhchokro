@@ -1,0 +1,45 @@
+v47 local Chromium regression test
+Used recovered v46 site files and local fetch fixture; live repository, external data and speech recognition not tested.
+PASS initial landing page only, all four cards, voice dock correctly placed
+PASS four category menus and all twelve tools; return to category works
+PASS semantic parser and corrected gloss
+PASS voice control expand/collapse
+PASS back/forward and retained input
+PASS research and contact routes
+PASS chatbot navigation
+Semantic answer: Website analysis: রাম বইটি পড়ল।
+Candidate logical form:
+∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦রাম⟧) ∧ Theme(e, ⟦বইটি⟧) ∧ Past(e, w₀)]
+One candidate reading from the selected syntax tree; scope, contextual reference and lexical senses are not independently validated. Bare nominals may also be generic, definite or number-neutral.
+Open the full analyser for detailed output.
+Open Semantic Parser
+Gloss answer: Website analysis: রাম বইটি পড়ল।
+Candidate logical form:
+∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦রাম⟧) ∧ Theme(e, ⟦বইটি⟧) ∧ Past(e, w₀)]
+রাম / Ram
+বই-টি / book-CLF
+পড়-ল / read-PST.3
+One candidate reading from the selected syntax tree; scope, contextual reference and lexical senses are not independently validated. Bare nominals may also be generic, definite or number-neutral.
+Open the full analyser for detailed output.
+Open Semantic Parser
+Morphology answer: Morphology engine: বন্ধুত্ব
+বন্ধু + ত্ব (তদ্ধিত প্রত্যয়)
+Status: derivational candidates
+These are candidates, not verified analyses.
+Open Suffix Analyser
+Utterance answer: Website analysis: আমি তো আজ যাব।
+Candidate logical form:
+FUT(w₀, λw:s. ∃e [GO(e) ∧ InWorld(e, w) ∧ Agent(e, ⟦আমি⟧) ∧ Time⟦আজ⟧(e)])
+Person deixis: আমি
+Temporal deixis: আজ
+Speech act / illocution: Declarative surface form
+Discourse / information structure: তো · PrtP
+Tense, aspect and modality: যাব : FUT.SIMPLE.1
+FUT is a schematic tense/aspect operator over world-indexed content; temporal semantics and event realization are not independently proved. One candidate reading from the selected syntax tree; scope, contextual reference
+Open the full analyser for detailed output.
+Open Utterance Analyser
+PASS conversational turns, definitions, reference, comparison, actual parser, gloss, morphology, reset
+PASS direct link and utterance analysis
+PASS mobile width
+Page errors: []
+JavaScript syntax checks passed. Knowledge summaries are original concise explanations, not a trained or independently validated linguistic model. The current topic is retained in memory during the page session; no chat persistence or remote chat requests. Existing tools use their own browser/network behavior.

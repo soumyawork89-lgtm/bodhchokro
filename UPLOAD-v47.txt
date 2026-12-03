@@ -1,0 +1,7 @@
+BodhChokro v47 — Bodhi conversational assistant
+For an existing working v46 Final installation:
+Upload index.html, bodhi-knowledge-v47.js, help-v47-bodhi.js to the repository root.
+Retain all existing CSS, JS, CSV, JSON, licences, sitemap.xml and Google verification files.
+Do not replace any existing site verification meta tag if you independently added one.
+After GitHub Pages deployment, reload with Ctrl+F5.
+No server, API key or new software needed. Bodhi is a local bounded knowledge-based assistant, not an LLM.
