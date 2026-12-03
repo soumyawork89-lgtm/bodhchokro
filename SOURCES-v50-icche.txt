@@ -1,0 +1,12 @@
+BodhChokro v50 — research attribution for Bengali ইচ্ছে
+
+Primary reference for the finite-desire / intentionality distinction:
+Roychowdhury, D., & Karmakar, S. (2022). Desiderative predicates itʃtʃʰe kɔre and itʃtʃʰe kore in Bangla: semantic and pragmatic interface. Bulletin of the Department of Linguistics, 23, 64–87. University of Calcutta.
+https://www.caluniv.ac.in/academic/Linguistics/DJ_Linguistics_23.pdf#page=65
+
+Related research:
+Roychowdhury, D., Ghosh, S. S., & Karmakar, S. (2023). Desire Predicates in Presence and Absence of the Light Verbs: Addressing their Embedded Clausal Structure in Bangla. Indian Journal of Language and Linguistics, 4(3). https://doi.org/10.54392/ijll2333
+Roychowdhury, D. (2025). Desire predicate icche in Bangla: An individual-level and stage-level dichotomy. Doctoral thesis, Jadavpur University. https://irju.jdvu.ac.in/jspui/handle/123456789/9800
+Roychowdhury, D., & Karmakar, S. (2026). Desire Predicates in Bangla: Comparing Desire Existence, Occurrence. In A. Rahal (Ed.), Research in Linguistics (pp. 229–250). Springer. https://doi.org/10.1007/978-3-662-72541-2_14
+
+The original research is acknowledged; BodhChokro's positional/contextual rules and simplified Intentional and DESIRE operators are computational candidates. They are not a reproduction of the authors' full formal account. This attribution update changes no linguistic rule or data. Bibliographic metadata verified from the university bulletin, journal page, thesis catalogue and book listing; not all works read in full.
