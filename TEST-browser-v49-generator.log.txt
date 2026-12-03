@@ -1,0 +1,38 @@
+CORE {'core': True, 'sem': True, 'ready': 'complete'}
+errors [] missing []
+lab তুমি কি দরজাটা খুলতে পারবে? λq:⟨s,t⟩. PropEq(q, p) ∨ PropEq(q, λw:s. ¬[p(w)])
+lab তুমি দরজাটা খুলতে পারবে না। ¬[FUT(w₀, λw:s. ∃w′ [AbilityAccessible(⟦তুমি⟧, w, w′) ∧ ∃u [N⟦দরজা⟧(u) ∧ CARD_1(u) ∧ ContextIdentifi
+lab কেউ আসেনি। ¬[∃u [PERSON(u) ∧ PERF(w₀, λw:s. ∃e [COME(e) ∧ InWorld(e, w) ∧ Agent(e, u)])]]
+lab আমি জানি না সে আসবে। ¬[∃e [KNOW(e) ∧ InWorld(e, w₀) ∧ Experiencer(e, ⟦আমি⟧) ∧ Content(e, λw:s. FUT(w, λw′:s. ∃e′ [COME(e′
+lab আমার টাকা নেই। ¬[∃u [N⟦টাকা⟧(u) ∧ Possess(⟦আমি⟧, u, w₀)]]
+lab সে না খেয়ে চলে গেল। ∃e [LEAVE(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦সে⟧) ∧ Past(e, w₀) ∧ ¬[∃e₁ [EAT(e₁) ∧ InWorld(e₁, w₀) ∧ Ag
+lab সে আসতে পারেনি। ¬[PERF(w₀, λw:s. ∃w′ [AbilityAccessible(⟦সে⟧, w, w′) ∧ ∃e [COME(e) ∧ InWorld(e, w′) ∧ Agent(e, ⟦সে⟧)
+lab সে কী পড়ল? λq:⟨s,t⟩. ∃a [PropEq(q, λw:s. ContextualDomain(a) ∧ ∃e [READ(e) ∧ InWorld(e, w) ∧ Agent(e, ⟦সে⟧) ∧ T
+lab তুমি কি আসবে না? λq:⟨s,t⟩. PropEq(q, p) ∨ PropEq(q, λw:s. ¬[p(w)])
+additional coverage 1
+semantic-lab তুমি কি দরজাটা খুলতে পারবে? λq:⟨s,t⟩. PropEq(q, p) ∨ PropEq(q, λw:s. ¬[p(w)])
+semantic-lab তুমি দরজাটা খুলতে পারবে না। ¬[FUT(w₀, λw:s. ∃w′ [AbilityAccessible(⟦তুমি⟧, w, w′) ∧ ∃u [N⟦দরজা⟧(u) ∧ CARD_1(u) ∧ ContextIdentifi
+semantic-lab কেউ আসেনি। ¬[∃u [PERSON(u) ∧ PERF(w₀, λw:s. ∃e [COME(e) ∧ InWorld(e, w) ∧ Agent(e, u)])]]
+semantic-lab আমি জানি না সে আসবে। ¬[∃e [KNOW(e) ∧ InWorld(e, w₀) ∧ Experiencer(e, ⟦আমি⟧) ∧ Content(e, λw:s. FUT(w, λw′:s. ∃e′ [COME(e′
+semantic-lab আমার টাকা নেই। ¬[∃u [N⟦টাকা⟧(u) ∧ Possess(⟦আমি⟧, u, w₀)]]
+semantic-lab সে না খেয়ে চলে গেল। ∃e [LEAVE(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦সে⟧) ∧ Past(e, w₀) ∧ ¬[∃e₁ [EAT(e₁) ∧ InWorld(e₁, w₀) ∧ Ag
+semantic-lab সে আসতে পারেনি। ¬[PERF(w₀, λw:s. ∃w′ [AbilityAccessible(⟦সে⟧, w, w′) ∧ ∃e [COME(e) ∧ InWorld(e, w′) ∧ Agent(e, ⟦সে⟧)
+semantic-lab সে কী পড়ল? λq:⟨s,t⟩. ∃a [PropEq(q, λw:s. ContextualDomain(a) ∧ ∃e [READ(e) ∧ InWorld(e, w) ∧ Agent(e, ⟦সে⟧) ∧ T
+semantic-lab তুমি কি আসবে না? λq:⟨s,t⟩. PropEq(q, p) ∨ PropEq(q, λw:s. ¬[p(w)])
+additional coverage 1
+PARSER PASS
+JSON QUESTION EXPORT PASS
+CHAT নমস্কার! আমি বোধি। Hello! I am Bodhi. Ask me about linguistic concepts, examples, references or analysis tools. Type “topics” to browse the knowledge base. বাংলা or English.
+Analyse: তুমি কি দরজাটা খুলতে পারবে?
+Website analysis: তুমি কি দরজাটা খুলতে পারবে?
+Question denotation (neither answer asserted):
+λq:⟨s,t⟩. PropEq(q, p) ∨ PropEq(q, λw:s. ¬[p(w)])
+Proposition under question: λw:s. FUT(w, λw′:s. ∃w′′ [AbilityAccessible(⟦তুমি⟧, w′, w′′) ∧ ∃u [N⟦দরজা⟧(u) ∧ CARD_1(u) ∧ ContextIdentified(u) ∧ ∃e [OPEN(e) ∧ InWorld(e, w′′) ∧ Agent(e, ⟦তুমি⟧) ∧ Theme(e, u)]]])
+Pragmatic contribution: কি — Interrogative force: λq:⟨s,t⟩. PropEq(q, p) ∨ PropEq(q, λw:s. ¬[p(w)]) · Forms the set of p and its negation; neither answer is asserted.
+টা — Classifier / possible affect: May carry affect or evaluative coloring in context; classifier alone does not establish attitude. (scope/readings may require review)
+Do not read the bare prejacent as an independently asserted truth.
+Subject-control candidate; complement eventuality is not asserted. Selected ability reading of পারা; permission or circumstantial possibility may be alternatives. Perfect negation uses schematic NEG(PERF(ABILITY)).
+Open the full analyser for detailed output.
+Open Semantic Parser
+BODHI PASS
+ERRORS []

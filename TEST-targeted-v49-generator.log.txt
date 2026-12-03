@@ -1,0 +1,30 @@
+PASS তুমি কি দরজাটা খুলতে পারবে? ⟨⟨s,t⟩,t⟩ λq:⟨s,t⟩. PropEq(q, λw:s. FUT(w, λw′:s. ∃w′′ [AbilityAccessible(⟦তুমি⟧, w′, w′′) ∧ ∃u [N⟦দরজা⟧(u) ∧ CARD_1(u) ∧ ContextIdentified(u) ∧ ∃e [OPEN(e) ∧ InWorld(e, w′′) ∧ Agent(e, ⟦তুমি⟧) ∧ Theme(e, u)]]])) ∨ PropEq(q, λw:s. ¬[FUT(w, λw′:s. ∃w′′ [AbilityAccessible(⟦তুমি⟧, w′, w′′) ∧ ∃u [N⟦দরজা⟧(u) ∧ CARD_1(u) ∧ ContextIdentified(u) ∧ ∃e [OPEN(e) ∧ InWorld(e, w′′) ∧ Agent(e, ⟦তুমি⟧) ∧ Theme(e, u)]]])])
+PASS তুমি কি দরজাটা খুলতে পারবে না? ⟨⟨s,t⟩,t⟩ λq:⟨s,t⟩. PropEq(q, λw:s. ¬[FUT(w, λw′:s. ∃w′′ [AbilityAccessible(⟦তুমি⟧, w′, w′′) ∧ ∃u [N⟦দরজা⟧(u) ∧ CARD_1(u) ∧ ContextIdentified(u) ∧ ∃e [OPEN(e) ∧ InWorld(e, w′′) ∧ Agent(e, ⟦তুমি⟧) ∧ Theme(e, u)]]])]) ∨ PropEq(q, λw:s. ¬[¬[FUT(w, λw′:s. ∃w′′ [AbilityAccessible(⟦তুমি⟧, w′, w′′) ∧ ∃u [N⟦দরজা⟧(u) ∧ CARD_1(u) ∧ ContextIdentified(u) ∧ ∃e [OPEN(e) ∧ InWorld(e, w′′) ∧ Agent(e, ⟦তুমি⟧) ∧ Theme(e, u)]]])]])
+PASS তুমি দরজাটা খুলতে পারবে না। t ¬[FUT(w₀, λw:s. ∃w′ [AbilityAccessible(⟦তুমি⟧, w, w′) ∧ ∃u [N⟦দরজা⟧(u) ∧ CARD_1(u) ∧ ContextIdentified(u) ∧ ∃e [OPEN(e) ∧ InWorld(e, w′) ∧ Agent(e, ⟦তুমি⟧) ∧ Theme(e, u)]]])]
+PASS সে আসতে পারেনি। t ¬[PERF(w₀, λw:s. ∃w′ [AbilityAccessible(⟦সে⟧, w, w′) ∧ ∃e [COME(e) ∧ InWorld(e, w′) ∧ Agent(e, ⟦সে⟧)]])]
+PASS কেউ আসেনি। t ¬[∃u [PERSON(u) ∧ PERF(w₀, λw:s. ∃e [COME(e) ∧ InWorld(e, w) ∧ Agent(e, u)])]]
+PASS কোনো ছাত্র আসেনি। t ¬[∃u [N⟦ছাত্র⟧(u) ∧ PERF(w₀, λw:s. ∃e [COME(e) ∧ InWorld(e, w) ∧ Agent(e, u)])]]
+PASS কেউই আসেনি। t ¬[∃u [PERSON(u) ∧ PERF(w₀, λw:s. ∃e [COME(e) ∧ InWorld(e, w) ∧ Agent(e, u)])]]
+PASS আমি কিছুই খাইনি। t ¬[PERF(w₀, λw:s. ∃u [THING(u) ∧ ∃e [EAT(e) ∧ InWorld(e, w) ∧ Agent(e, ⟦আমি⟧) ∧ Theme(e, u)]])]
+PASS আমি যাইনি। t ¬[PERF(w₀, λw:s. ∃e [GO(e) ∧ InWorld(e, w) ∧ Agent(e, ⟦আমি⟧)])]
+PASS বইটা পড়িনি। t ¬[PERF(w₀, λw:s. ∃u [N⟦বই⟧(u) ∧ CARD_1(u) ∧ ContextIdentified(u) ∧ ∃e [READ(e) ∧ InWorld(e, w) ∧ Agent(e, ⟦pro:1⟧) ∧ Theme(e, u)]])]
+PASS যাব না। t ¬[FUT(w₀, λw:s. ∃e [GO(e) ∧ InWorld(e, w) ∧ Agent(e, ⟦pro:1⟧)])]
+PASS সে কাউকে দেখেনি। t ¬[PERF(w₀, λw:s. ∃u [PERSON(u) ∧ ∃e [SEE(e) ∧ InWorld(e, w) ∧ Experiencer(e, ⟦সে⟧) ∧ Theme(e, u)]])]
+PASS সে না খেয়ে চলে গেল। t ∃e [LEAVE(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦সে⟧) ∧ Past(e, w₀) ∧ ¬[∃e₁ [EAT(e₁) ∧ InWorld(e₁, w₀) ∧ Agent(e₁, ⟦সে⟧) ∧ Before(e₁, e)]]]
+PASS সে যেতে চায় না। t ¬[∃e [WANT(e) ∧ InWorld(e, w₀) ∧ Experiencer(e, ⟦সে⟧) ∧ Content(e, λw:s. ∃e′ [GO(e′) ∧ InWorld(e′, w) ∧ Agent(e′, ⟦সে⟧)]) ∧ Present(e, w₀)]]
+PASS সে না যেতে চায়। t ∃e [WANT(e) ∧ InWorld(e, w₀) ∧ Experiencer(e, ⟦সে⟧) ∧ Content(e, λw:s. ¬[∃e′ [GO(e′) ∧ InWorld(e′, w) ∧ Agent(e′, ⟦সে⟧)]]) ∧ Present(e, w₀)]
+PASS সে শিক্ষক নয়। t ¬[N⟦শিক্ষক⟧(⟦সে⟧)]
+PASS আমার টাকা নেই। t ¬[∃u [N⟦টাকা⟧(u) ∧ Possess(⟦আমি⟧, u, w₀)]]
+PASS ঘরে কেউ নেই। t ¬[∃u [PERSON(u) ∧ At(u, ⟦ঘরে⟧)]]
+PASS আমি জানি না সে আসবে। t ¬[∃e [KNOW(e) ∧ InWorld(e, w₀) ∧ Experiencer(e, ⟦আমি⟧) ∧ Content(e, λw:s. FUT(w, λw′:s. ∃e′ [COME(e′) ∧ InWorld(e′, w′) ∧ Agent(e′, ⟦সে⟧)])) ∧ Present(e, w₀)]]
+PASS রাম দুটো বই পড়েনি। t ¬[PERF(w₀, λw:s. ∃X [N*⟦বই⟧(X) ∧ CARD_2(X) ∧ ∃e [READ(e) ∧ InWorld(e, w) ∧ Agent(e, ⟦রাম⟧) ∧ Theme(e, X)]])]
+PASS সে কী পড়ল? ⟨⟨s,t⟩,t⟩ λq:⟨s,t⟩. ∃a [PropEq(q, λw:s. ContextualDomain(a) ∧ ∃e [READ(e) ∧ InWorld(e, w) ∧ Agent(e, ⟦সে⟧) ∧ Theme(e, a) ∧ Past(e, w)])]
+PASS কে বইটি পড়েছে? ⟨⟨s,t⟩,t⟩ λq:⟨s,t⟩. ∃a [PropEq(q, λw:s. PERSON(a) ∧ PRS_PERF(w, λw′:s. ∃u [N⟦বই⟧(u) ∧ CARD_1(u) ∧ ContextIdentified(u) ∧ ∃e [READ(e) ∧ InWorld(e, w′) ∧ Agent(e, a) ∧ Theme(e, u)]]))]
+PASS তুমি কাকে দেখলে? ⟨⟨s,t⟩,t⟩ λq:⟨s,t⟩. ∃a [PropEq(q, λw:s. PERSON(a) ∧ ∃e [SEE(e) ∧ InWorld(e, w) ∧ Experiencer(e, ⟦তুমি⟧) ∧ Theme(e, a) ∧ Past(e, w)])]
+PASS তুমি কীভাবে যাবে? ⟨⟨s,t⟩,t⟩ λq:⟨s,t⟩. ∃a [PropEq(q, λw:s. MANNER(a) ∧ FUT(w, λw′:s. ∃e [GO(e) ∧ InWorld(e, w′) ∧ Agent(e, ⟦তুমি⟧) ∧ Manner(e, a)]))]
+PASS সে কোথায় যাবে? ⟨⟨s,t⟩,t⟩ λq:⟨s,t⟩. ∃a [PropEq(q, λw:s. LOCATION(a) ∧ FUT(w, λw′:s. ∃e [GO(e) ∧ InWorld(e, w′) ∧ Agent(e, ⟦সে⟧) ∧ GoalOrLocation(e, a)]))]
+PASS তুমি যাও। ⟨c,t⟩ λc:c. DirectiveContent(λw:s. ∃e [GO(e) ∧ InWorld(e, w) ∧ Agent(e, ⟦তুমি⟧)], c)
+PARTIAL তুমি কেন আসবে না? Non-declarative force requires a separate question/imperative semantics. Lexical λ · আসা | Negation λ · না
+PARTIAL কিছুই খাইনি। First-person negative verb conflicts with the selected indefinite subject; pro-drop/object scope requires review. Lexical λ · খাওয়া | Negation λ · নি
+PARTIAL তুমি না গেলে আমি যাব না। Syntax/lexical valency conflict: যাওয়া Lexical λ · যাওয়া | Negation λ · না
+TARGETED 26 candidate tests and 3 partial tests
