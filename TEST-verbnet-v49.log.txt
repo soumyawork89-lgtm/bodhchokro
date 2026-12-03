@@ -1,0 +1,31 @@
+CORE {'core': True, 'sem': True, 'ready': 'complete'}
+errors [] missing []
+VERBNET VerbNet · পড়া
+
+Bengali verb-frame network · stored and proposed frames
+
+No annotated semantic frames for this lemma.
+
+Suggest this analysis
+Shared lexical and POS analysis
+Shared type-checked lexical frame
+
+Selected compositional candidate; stored sense annotations may represent alternatives.
+
+Lexical λ expression
+
+λw:s. λy:e. λx:e. λe:v. READ(e) ∧ InWorld(e, w) ∧ Agent(e, x) ∧ Theme(e, y)
+
+Suggest λ correction
+Event-closed lexical representation
+
+λw:s. λy:e. λx:e. ∃e [READ(e) ∧ InWorld(e, w) ∧ Agent(e, x) ∧ Theme(e, y)]
+
+Suggest λ correction
+Semantic type
+
+⟨s,⟨e,⟨e,⟨v,t⟩⟩⟩⟩
+
+Suggest form correction
+Suggest this analysis
+FINAL FRAME/STARTUP PASS

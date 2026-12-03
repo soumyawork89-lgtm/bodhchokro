@@ -1,0 +1,11 @@
+বোধ-চক্র · v49 Audited Integration Release
+
+1. Unzip BodhChokro_v49_Audited_System_Update.zip.
+2. Upload the extracted files to the ROOT of the existing bodhsutra GitHub repository, replacing same-name files. Do not upload the enclosing folder or the ZIP itself. This is a consolidated code update, not a replacement repository.
+3. Retain the existing authoritative lexicon.js, verbs.csv, complex_predicates.csv, sequence_verbs.csv, Google site verification HTML files, sitemap.xml, .nojekyll, licences, attribution notices and any other approved or custom data. Do not delete older files. No mock lexical data is included.
+4. The ZIP includes the previously generated two sentence inventories; these are constructed examples. If you have separately edited these inventories, preserve a backup and reconcile before replacing.
+5. Commit the upload and check GitHub Actions / Pages deployment. Then open the website and hard refresh (Ctrl+F5 on desktop).
+6. Test Semantic Analyzer > Semantic Lab Analysis > Run analysis, with রাম দুটো বই পড়ল।; then test Semanto-Pragmatic Analyzer with আমি তো আজ যাব।. On startup the new system check warns if required analysis scripts did not load.
+7. No server, API key or installation required. Public suggestions still require a GitHub account and a separate reviewed commit. Do not add test suggestions to the live repository.
+
+Existing page URL and SEO canonical URL unchanged. Release number v49 retained. Local checks are not a guarantee of every possible linguistic analysis; see TEST-v49-AUDITED.txt.

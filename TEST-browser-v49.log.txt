@@ -1,0 +1,46 @@
+CORE {'core': True, 'sem': True, 'ready': 'complete'}
+errors [] missing []
+FORM posSearch visible True RESULT v49 · Part-of-speech analysis / পদ বিশ্লেষণ | Token	Fine-grained POS	Broad POS	Morphological POS	Finiteness	Syntactic / semantic function	Base / lemma	Morpheme tags	Grammatical features / alternatives | আমি	PRP · Personal / other pronoun	PRON · সর্বনাম	PRP	—	—	আমি	—	PRON: Unmarked | Selection: Recorded personal pronoun | Sug
+FORM nominalSearch visible True RESULT Candidate analyses are ranked by recorded base and marker evidence. Unknown roots and lexical ambiguities require confirmation. |  | (contextual nominal) | Possible segmentation · lexical identity unverified | Base / মূলপদ | (contextual nominal) | Category | Numeral-classifier / nominal ellipsis | Nominal structure | NUM+CLF (nominal el
+FORM nounGen visible True RESULT Compatible with recorded count reading Forms are rule-composed candidates, not corpus examples. |  | Case / pattern	Form | Unmarked	বইটা | Suggest correction |  | Accusative / Dative	বইটাকে | Suggest correction |  | Genitive	বইটার | Suggest correction |  | Locative	বইটাতে | Suggest correction |  | Instrumental	বইটা দিয়ে | Suggest correction |  | Ablativ
+FORM search visible True RESULT Morphological analysis · পড়া | Input | পড়া | Lemma | পড়া | Form type | Dictionary lemma / মূল ক্রিয়া |  | No finite tense or person assigned to a dictionary lemma. |  | Semantic analysis | পড়া |  | Semantic analysis not yet curated. Valency, roles and formal meaning are left unspecified. |  | Morphological & lexical profile · পড়া |  | Database-deriv
+FORM frameSearch visible True RESULT VerbNet · পড়া |  | Bengali verb-frame network · stored and proposed frames |  | No annotated semantic frames for this lemma. |  | Suggest this analysis | Shared lexical and POS analysis
+FORM compoundSearch visible True RESULT সমস্তপদ	পূর্বপদ + পরপদ	প্রধান ভাগ	উপবিভাগ	ব্যাসবাক্য	ব্যাখ্যা	উৎস | রাজপুত্র	রাজ + পুত্র	তৎপুরুষ	সম্বন্ধ	রাজার পুত্র	'র/এর' বিভক্তি লোপ	Workbook · Samas (সমাস) · row 33 | Suggest correction |  | Workbook reference = প্রদত্ত শ্রেণি; productive candidate = নিয়মভিত্তিক সম্ভাব্য বিশ্লেষণ; hypothesis = দুর্বল অভিধান/অর্থগত প্রমাণ।
+FORM derivationSearch visible True RESULT প্রকৃতি ও প্রত্যয় · বন্ধুত্ব |  | derivational candidates · all results are candidates |  | শব্দ / স্তর	প্রকৃতি	প্রত্যয় / বিভক্তি	শ্রেণি	উপশ্রেণি	বিশ্লেষণ	উৎস / পদ্ধতি | বন্ধুত্ব	বন্ধু	ত্ব	তদ্ধিত প্রত্যয়	সংস্কৃত তদ্ধিত	বন্ধু + ত্ব	Workbook · Pratyaya (প্রত্যয়) · row 62 | Suggest correction |  | Lexical inventory source: BodhSutra 
+FORM deriveGenerate visible True RESULT উৎপন্ন রূপ	প্রকৃতি	প্রত্যয়	প্রধান ভাগ	উৎস | বন্ধুত্ব	বন্ধু	ত্ব	তদ্ধিত প্রত্যয়	Workbook · Pratyaya (প্রত্যয়) · row 62 | Suggest correction |  | Workbook reference = প্রদত্ত শ্রেণি; productive candidate = নিয়মভিত্তিক সম্ভাব্য বিশ্লেষণ; hypothesis = দুর্বল অভিধান/অর্থগত প্রমাণ। কোনো স্বয়ংক্রিয় ফলই বিশেষজ্ঞ দ্বারা যাচাইকৃত ন
+FORM sandhiSearchV35 visible True RESULT সন্ধিবদ্ধ পদ	সন্ধি বিচ্ছেদ	প্রকার	সূত্র	বর্ণের পরিবর্তন	উৎস | বিদ্যালয়	বিদ্যা + আলয়	স্বরসন্ধি	অ/আ + অ/আ = আ	আ + আ = আ	Workbook · Sandhi (সন্ধি) · row 2 | Suggest correction |  | Workbook reference = প্রদত্ত শ্রেণি; productive candidate = নিয়মভিত্তিক সম্ভাব্য বিশ্লেষণ; hypothesis = দুর্বল অভিধান/অর্থগত প্রমাণ। কোনো স্বয়ংক্র
+FORM sandhiJoinV35 visible True RESULT সন্ধিবদ্ধ পদ	সন্ধি বিচ্ছেদ	প্রকার	সূত্র	বর্ণের পরিবর্তন	উৎস | বিদ্যালয়	বিদ্যা + আলয়	স্বরসন্ধি	অ/আ + অ/আ = আ	আ + আ = আ	Workbook · Sandhi (সন্ধি) · row 2 | Suggest correction |  | Workbook reference = প্রদত্ত শ্রেণি; productive candidate = নিয়মভিত্তিক সম্ভাব্য বিশ্লেষণ; hypothesis = দুর্বল অভিধান/অর্থগত প্রমাণ। কোনো স্বয়ংক্র
+FORM karakSearch visible True RESULT কারক ও বিভক্তি · shared syntactic analysis |  | Selected structural candidate; grammatical case and thematic roles are distinct. |  | Constituent	কারক	Case expression	Classifier	Cardinality	Relation	Thematic candidate	Predicate | রাম	কর্তৃ	∅	∅	—	Subject	External argument candidate	পড়ল | Suggest correction |  | দুটো বই	কর্ম	∅	টো	2	The
+FORM phraseSearch visible True RESULT NP candidate |  | Selected structural candidate; grammatical case and thematic roles are distinct. |  | Base	Numeral	Classifier	Number	Cardinality	Case marker	Reference | বই	দুই	টো	Plural	2	∅	Indefinite / scope candidate | Suggest correction |  | λX[N*[বই](X) ∧ CARD_2(X)] |  | Suggest λ correctionDownload shared analysis (JSON)
+FORM sentenceSearch visible True RESULT সমন্বিত অর্থবিশ্লেষণ / Compositional semantic parser |  | রাম দুটো বই পড়ল। |  | Selected reading · type t · no free variables |  | Neo-Davidsonian sentence logical form |  | ∃X [N*⟦বই⟧(X) ∧ CARD_2(X) ∧ ∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦রাম⟧) ∧ Theme(e, X) ∧ Past(e, w₀)]] |  | Suggest notation correction |  | One candidate reading from
+FORM syntaxSearchV34 visible True RESULT বাক্য বিশ্লেষণ · v44 | সে না খেয়ে চলে গেল। |  | সম্ভাব্য পূর্ণ বাক্য বিশ্লেষণ · সরল বাক্য (সম্ভাব্য) |  | উদ্দেশ্য ও বিধেয় | খণ্ডবাক্য | উদ্দেশ্য	বিধেয়	প্রধান ক্রিয়া	প্রকার | সে	না খেয়ে চলে গেল	গেল	Finite clause | Suggest correction | কারক ও ব্যাকরণগত সম্পর্ক · 1 | পদগুচ্ছ	কারক	বিভক্তিগত রূপ	Grammatical relation | সে	কর্তৃ	Unmarked	Subje
+FORM semanticParserForm visible True RESULT সমন্বিত অর্থবিশ্লেষণ / Compositional semantic parser |  | রাম দুটো বই পড়ছিল। |  | Selected reading · type t · no free variables |  | Neo-Davidsonian sentence logical form |  | PST_PROG(w₀, λw:s. ∃X [N*⟦বই⟧(X) ∧ CARD_2(X) ∧ ∃e [READ(e) ∧ InWorld(e, w) ∧ Agent(e, ⟦রাম⟧) ∧ Theme(e, X)]]) |  | Suggest λ correction |  | PST_PROG is a schematic te
+FORM labCompare visible True RESULT সমন্বিত অর্থবিশ্লেষণ / Compositional semantic parser |  | সে যেতে চায় না। |  | Selected reading · type t · no free variables |  | Neo-Davidsonian sentence logical form |  | ¬[∃e [WANT(e) ∧ InWorld(e, w₀) ∧ Experiencer(e, ⟦সে⟧) ∧ Content(e, λw:s. ∃e′ [GO(e′) ∧ InWorld(e′, w) ∧ Agent(e′, ⟦সে⟧)]) ∧ Present(e, w₀)]] |  | Suggest λ correction
+FORM labCompare visible True RESULT Utterance analysis · semantics and pragmatics |  | declarative/expressive candidate · contextual hypotheses, not proven speaker intentions |  | Concept	Evidence	Interpretation	Status | Person deixis	আমি	Speaker/addressee anchored; reference requires context.	candidate | Suggest correction |  | Temporal deixis	আজ	Relative to speech/ref
+FORM labGenerate visible True RESULT Generated surface candidates |  | Surface realisation candidates from recorded paradigms; complement choice and sentence acceptability are not guaranteed. |  | আমি দুটো বই পড়লাম। |  | Suggest form correctionAnalyse generated sentenceDownload analysis (JSON)
+STARTUP CHECK []
+INVENTORY Constructed examples
+
+মায়া গল্পটি পড়ল। · কর্তা–কর্ম–ক্রিয়া
+
+বাবলু চিঠিটি পড়ল। · কর্তা–কর্ম–ক্রিয়া
+
+অজয় গল্পটি পড়ল। · কর্তা–কর্ম–ক্রিয়া
+
+নীলা প্রবন্ধটি পড়ল। · কর্তা–কর্ম–ক্রিয়া
+
+অজয় নিবন্ধটি পড়ল। · কর্তা–কর্ম–ক্রিয়া
+
+নীলা প্রতিবেদনটি পড়ল। · কর্তা–কর্ম–ক্রিয়া
+
+ছাত্রীটি প্রবন্ধটি পড়ল। · কর্তা–কর্ম–ক্রিয়া
+
+রিনা কবিতাটি পড়ল। · কর্তা–কর্ম–ক্রিয়া
+
+রিনা গল্পটি পড়ল। · কর্তা–কর্ম–ক্রিয়া
+COMPARISON PASS
+EXPORT BUTTONS ['Suggest notation correction', 'Suggest λ correction', 'Suggest λ correction', 'Suggest λ correction', 'Suggest notation correction', 'Suggest λ correction', 'Suggest notation correction', 'Suggest λ correction', 'Suggest notation correction', 'Suggest gloss correction', 'Suggest gloss correction', 'Suggest gloss correction', 'Suggest gloss correction', 'Suggest correction', 'Suggest correction', 'Suggest correction', 'Suggest correction', 'Suggest correction', 'Suggest correction', 'Suggest correction', 'Suggest λ correction', 'Research export · DOCX', 'Research export · LaTeX (expex)', 'Research export · JSON', 'Suggest correction', 'Suggest correction', 'Suggest correction', 'Suggest correction', 'Suggest correction', 'Suggest correction']
+BODHI PASS
+NAVIGATION PASS
+FINAL ERRORS [] MISSING []
+RESULT IDS ['posResults', 'nominalResults', 'results', 'frameResults', 'karakResults', 'compoundResults', 'derivationResults', 'deriveResults', 'sandhiResults', 'sandhiJoinV35', 'sandhiJoinResults', 'phraseResults', 'sentenceResults', 'syntaxResultsV34', 'inventoryResultsV34', 'semanticParserResults', 'labResults', 'labGenResults']

@@ -1,0 +1,50 @@
+WORD বইটা NOUN NN টা Singular টা বই + টা
+WORD বইটি NOUN NN টি Singular টি বই + টি
+WORD দুটো NUM CD টো Plural টো দু + টো
+WORD দুটোকে NUM CD টো Plural টো দু + টো + কে
+WORD বইগুলো NOUN NNS গুলো Plural গুলো বই + গুলো
+WORD বইগুলি NOUN NNS গুলি Plural গুলি বই + গুলি
+WORD বইখানা NOUN NN খানা Singular খানা বই + খানা
+WORD বইখানি NOUN NN খানি Singular খানি বই + খানি
+WORD বইটাকে NOUN NN টা Singular টা বই + টা + কে
+WORD বইগুলোর NOUN NNS গুলো Plural গুলো বই + গুলো + র
+WORD জুতো NOUN NN undefined Unspecified ∅ undefined
+WORD খাতা NOUN NN undefined Unspecified ∅ undefined
+WORD কাটা VERB VBI undefined Unspecified ∅ কাট + আ
+WORD তো PART RP undefined Unspecified ∅ undefined
+WORD জানি VERB VFIN undefined Unspecified ∅ জান + ি
+WORD মানি VERB VFIN undefined Unspecified ∅ মান + ই
+WORD শুনি VERB VFIN undefined Unspecified ∅ undefined
+WORD পড়ি VERB VFIN undefined Unspecified ∅ undefined
+WORD পড়ছিলাম VERB VBD undefined Unspecified ∅ undefined
+WORD পড়েছিলাম VERB VBD undefined Unspecified ∅ undefined
+WORD আসেনি VERB VBD undefined Unspecified ∅ undefined
+WORD খেয়েছি VERB VFIN undefined Unspecified ∅ undefined
+WORD চায় VERB VFIN undefined Unspecified ∅ চা + য়
+WORD বন্ধুত্ব NOUN NN undefined Unspecified ∅ বন্ধু + ত্ব
+SENT রাম দুটো বই পড়ল। candidate ∃X [N*⟦বই⟧(X) ∧ CARD_2(X) ∧ ∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦রাম⟧) ∧ Theme(e, X) ∧ Past(e, w₀)]] রাম=Ram দু-টো=two-CLF বই=book পড়-ল=read-PST.3 {"issues":[],"status":"consistent for checked features"}
+SENT রাম বই দুটো পড়ল। candidate ∃X [N*⟦বই⟧(X) ∧ CARD_2(X) ∧ ContextIdentified(X) ∧ ∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦রাম⟧) ∧ Theme(e, X) ∧ Past(e, w₀)]] রাম=Ram বই=book দু-টো=two-CLF পড়-ল=read-PST.3 {"issues":[],"status":"consistent for checked features"}
+SENT রাম দুটো পড়ল। candidate ∃X [ContextualDomain(X) ∧ CARD_2(X) ∧ ∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦রাম⟧) ∧ Theme(e, X) ∧ Past(e, w₀)]] রাম=Ram দু-টো=two-CLF পড়-ল=read-PST.3 {"issues":[],"status":"consistent for checked features"}
+SENT রাম বইগুলো পড়ল। candidate ∃X [N*⟦বই⟧(X) ∧ NON_ATOMIC(X) ∧ ContextIdentified(X) ∧ ∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦রাম⟧) ∧ Theme(e, X) ∧ Past(e, w₀)]] রাম=Ram বই-গুলো=book-CLF.PL পড়-ল=read-PST.3 {"issues":[],"status":"consistent for checked features"}
+SENT রাম দুটো বই পড়ছিল। candidate PST_PROG(w₀, λw:s. ∃X [N*⟦বই⟧(X) ∧ CARD_2(X) ∧ ∃e [READ(e) ∧ InWorld(e, w) ∧ Agent(e, ⟦রাম⟧) ∧ Theme(e, X)]]) রাম=Ram দু-টো=two-CLF বই=book পড়-ছি-ল=read-PROG-PST.3 {"issues":[],"status":"consistent for checked features"}
+SENT সে যেতে চায় না। candidate ¬[∃e [WANT(e) ∧ InWorld(e, w₀) ∧ Experiencer(e, ⟦সে⟧) ∧ Content(e, λw:s. ∃e′ [GO(e′) ∧ InWorld(e′, w) ∧ Agent(e′, ⟦সে⟧)]) ∧ Present(e, w₀)]] সে=3 যে-তে=go-INF চা-য়=want-PRS.3 না=NEG {"issues":[],"status":"consistent for checked features"}
+SENT সে না যেতে চায়। candidate ∃e [WANT(e) ∧ InWorld(e, w₀) ∧ Experiencer(e, ⟦সে⟧) ∧ Content(e, λw:s. ¬[∃e′ [GO(e′) ∧ InWorld(e′, w) ∧ Agent(e′, ⟦সে⟧)]]) ∧ Present(e, w₀)] সে=3 না=NEG যে-তে=go-INF চা-য়=want-PRS.3 {"issues":[],"status":"consistent for checked features"}
+SENT আমি তো আজ যাব। candidate FUT(w₀, λw:s. ∃e [GO(e) ∧ InWorld(e, w) ∧ Agent(e, ⟦আমি⟧) ∧ Time⟦আজ⟧(e)]) আমি=1SG তো=PRT আজ=today যা-ব=go-FUT.1 {"issues":[],"status":"consistent for checked features"}
+SENT আমি বই পড়ছিলাম। candidate PST_PROG(w₀, λw:s. ∃u [N⟦বই⟧(u) ∧ ∃e [READ(e) ∧ InWorld(e, w) ∧ Agent(e, ⟦আমি⟧) ∧ Theme(e, u)]]) আমি=1SG বই=book পড়-ছি-ল-আম=read-PROG-PST-1 {"issues":[],"status":"consistent for checked features"}
+SENT আমি বই পড়েছিলাম। candidate PST_PERF(w₀, λw:s. ∃u [N⟦বই⟧(u) ∧ ∃e [READ(e) ∧ InWorld(e, w) ∧ Agent(e, ⟦আমি⟧) ∧ Theme(e, u)]]) আমি=1SG বই=book পড়-এছি-ল-আম=read-PRF-PST-1 {"issues":[],"status":"consistent for checked features"}
+SENT সে আসেনি। candidate ¬[PERF(w₀, λw:s. ∃e [COME(e) ∧ InWorld(e, w) ∧ Agent(e, ⟦সে⟧)])] সে=3 আস-এ-নি=come-3-NEG.PRF {"issues":[],"status":"consistent for checked features"}
+SENT সে না খেয়ে চলে গেল। candidate ∃e [LEAVE(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦সে⟧) ∧ Past(e, w₀) ∧ ¬[∃e₁ [EAT(e₁) ∧ InWorld(e₁, w₀) ∧ Agent(e₁, ⟦সে⟧) ∧ Before(e₁, e)]]] সে=3 না=NEG খেয়-এ=eat-CVB চল-এ=move-CVB গে-ল=go-PST.3 {"issues":[],"status":"consistent for checked features"}
+SENT তুমি না একটু শোনো। unresolved Adjunct interpretation unresolved: একটু তুমি=2 না=PRT একটু=a_little শোন-ও=hear-PRS.2 {"issues":[],"status":"consistent for checked features"}
+SENT আমার মনে হয় সে আসবে না। candidate ∃e [SEEM(e) ∧ InWorld(e, w₀) ∧ Experiencer(e, ⟦আমি⟧) ∧ Content(e, λw:s. ¬[FUT(w, λw′:s. ∃e′ [COME(e′) ∧ InWorld(e′, w′) ∧ Agent(e′, ⟦সে⟧)])]) ∧ Present(e, w₀)] আমা-র=1SG-GEN মনে=mind.LOC হ-য়=become-PRS.3 সে=3 আস-ব-এ=come-FUT-3 না=NEG {"issues":[],"status":"consistent for checked features"}
+SENT আমার মনে হয় না সে আসবে। candidate ¬[∃e [SEEM(e) ∧ InWorld(e, w₀) ∧ Experiencer(e, ⟦আমি⟧) ∧ Content(e, λw:s. FUT(w, λw′:s. ∃e′ [COME(e′) ∧ InWorld(e′, w′) ∧ Agent(e′, ⟦সে⟧)])) ∧ Present(e, w₀)]] আমা-র=1SG-GEN মনে=mind.LOC হ-য়=become-PRS.3 না=NEG সে=3 আস-ব-এ=come-FUT-3 {"issues":[],"status":"consistent for checked features"}
+SENT রাম ভাত খেয়ে ফেলল। candidate ∃u [N⟦ভাত⟧(u) ∧ ∃e [EAT(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦রাম⟧) ∧ Theme(e, u) ∧ Past(e, w₀) ∧ CULMINATED(e)]] রাম=Ram ভাত=rice খেয়-এ=eat-CVB ফেল-ল=VEC-PST.3 {"issues":[],"status":"consistent for checked features"}
+SENT রাম ভাত খেয়ে ঘুমাল। candidate ∃u [N⟦ভাত⟧(u) ∧ ∃e₁ [∃e [EAT(e₁) ∧ InWorld(e₁, w₀) ∧ Agent(e₁, ⟦রাম⟧) ∧ Theme(e₁, u) ∧ SLEEP(e) ∧ InWorld(e, w₀) ∧ Experiencer(e, ⟦রাম⟧) ∧ Past(e, w₀) ∧ Before(e₁, e)]]] রাম=Ram ভাত=rice খেয়-এ=eat-CVB ঘুমা-ল=sleep-PST.3 {"issues":[],"status":"consistent for checked features"}
+SENT ঘরে কেউ নেই। candidate ¬[∃u [PERSON(u) ∧ At(u, ⟦ঘরে⟧)]] ঘর-এ=room-LOC কেউ=someone নেই=NEG.EXIST {"issues":[],"status":"consistent for checked features"}
+SENT সে শিক্ষক নয়। candidate ¬[N⟦শিক্ষক⟧(⟦সে⟧)] সে=3 শিক্ষক=teacher নয়=NEG.COP {"issues":[],"status":"consistent for checked features"}
+SENT রাম বইটিকে পড়ল। candidate ∃u [N⟦বই⟧(u) ∧ CARD_1(u) ∧ ContextIdentified(u) ∧ ∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦রাম⟧) ∧ Theme(e, u) ∧ Past(e, w₀)]] রাম=Ram বই-টি-কে=book-CLF-OBJ পড়-ল=read-PST.3 {"issues":[],"status":"consistent for checked features"}
+SENT আমি তিনটে বই পড়লাম। candidate ∃X [N*⟦বই⟧(X) ∧ CARD_3(X) ∧ ∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦আমি⟧) ∧ Theme(e, X) ∧ Past(e, w₀)]] আমি=1SG তিন-টে=three-CLF বই=book পড়-ল-আম=read-PST-1 {"issues":[],"status":"consistent for checked features"}
+SENT আমি পাঁচখানা বই কিনলাম। candidate ∃X [N*⟦বই⟧(X) ∧ CARD_5(X) ∧ ∃e [BUY(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦আমি⟧) ∧ Theme(e, X) ∧ Past(e, w₀)]] আমি=1SG পাঁচ-খানা=5-CLF বই=book কিন-ল-আম=buy-PST-1 {"issues":[],"status":"consistent for checked features"}
+SENT সে জানি। unresolved Subject unresolved সে=3 জান-ই=know-PRS.1 {"issues":[],"status":"consistent for checked features"}
+SENT আমি জানি। candidate ∃e [KNOW(e) ∧ InWorld(e, w₀) ∧ Experiencer(e, ⟦আমি⟧) ∧ Present(e, w₀)] আমি=1SG জান-ই=know-PRS.1 {"issues":[],"status":"consistent for checked features"}
+SENT সে আসবে, না? unresolved Non-declarative force requires a separate question/imperative semantics. সে=3 আস-ব-এ=come-FUT-3 না=PRT {"issues":[],"status":"consistent for checked features"}
+BATCH {"inputs":299,"withCandidate":148,"unresolved":151,"errors":[],"issues":[]}

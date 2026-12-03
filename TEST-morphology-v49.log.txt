@@ -1,0 +1,2 @@
+WORD INVENTORY TYPE 10000 {"word":"অক্ষম","readings":[{"pos":"ADJ","sem":"property"}],"status":"existing_unreviewed","source":"BodhSutra v33 curated seed"}
+MORPH BATCH {"inputs":10000,"nonempty":3227,"empty":6773,"circular":[],"errors":[]}

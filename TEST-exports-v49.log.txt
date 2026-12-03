@@ -1,0 +1,10 @@
+CORE {'core': True, 'sem': True, 'ready': 'complete'}
+errors [] missing []
+EXPORT .docx PASS
+EXPORT .tex PASS
+EXPORT .json PASS
+FORMULA FEEDBACK captured
+FEEDBACK export PASS
+MOBILE home viewport {'w': 390, 'doc': 390}
+MOBILE category PASS
+EXTRA ERRORS []
