@@ -1,2 +1,2 @@
-BodhChokro v60 counter configuration hotfix
-Replace index.html in the repository root. Retain analytics-v60.js and analytics-v60.css. The previous analytics-config-v60.js can remain but is no longer loaded. Wait for GitHub Pages deployment to complete, then Ctrl+F5 and select Show public counts. This does not verify the live Apps Script endpoint or change consent settings. If the direct /exec URL asks for login, check web app deployment access: Anyone.
+BodhChokro v61 — Linguistic refinement
+Requires the existing cumulative v60 installation. Upload ONLY the 10 runtime files in this ZIP to the repository root. Add linguistic-v61.js; replace the other nine. Preserve all existing databases and analytics configuration files. The embedded public configuration is retained. Do not upload the separate audit dataset. See TEST-v61.md for measured results and remaining limitations. Live site is not deployed by this package.
