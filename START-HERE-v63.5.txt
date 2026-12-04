@@ -1,0 +1,16 @@
+BodhChokro v63.5 — Focused Verb Glossing and Visarga Retention
+
+Prerequisite: installed v63.4, including all prior lexical resources.
+Replace these five runtime files in the root of your existing GitHub Pages repository:
+  index.html
+  app-semantics-v44.js
+  verb-focus-v635.js
+  verb-focus-v635.css
+  sandhi-v634.js
+Keep all other existing data and engine files. Do not replace lexicon.js, verbs.csv, or the lexical repository.
+Commit, allow GitHub Pages to finish deploying, then refresh with Ctrl+F5.
+
+Verb Analyzer: enter পড়লাম or করছি and select Analyse. Default output presents form, lemma, available TAM/person and aligned gloss. Advanced options, data availability, full lexical analysis and VerbNet remain accessible in collapsed details.
+Sandhi: enter নিঃশ্বাস in split mode, or নিঃ and শ্বাস in join mode. The rule supports retained visarga and the reviewed lexicalized variant নিশ্বাস. Candidate splits require reviewed constituent pairs; this is not exhaustive Sanskrit or Bengali coverage.
+
+Local tests: 86/86 targeted assertions; regression statuses unchanged (922 pass, 46 unresolved, 12 mismatch, 20 fixture-limited), zero captured browser exceptions. Full live deployment and the expanded 30,000-assertion test are not verified. Glosses remain candidate analyses, with lexical gaps and ambiguity explicitly indicated. See TEST-v63.5.md and separate audit ZIP.

@@ -16,10 +16,13 @@ const vm={অ:'',আ:'া',ই:'ি',ঈ:'ী',উ:'ু',ঊ:'ূ',ঋ:'ৃ',এ
 rule('V634-H03',H,'ইঃ/উঃ + ঘোষ ব্যঞ্জন বা স্বর → র্/র',iuStem,right,(a,b)=>voiced.test(b)&&!b.startsWith('র')?a.slice(0,-1)+'র্'+b:vowel.test(b)?a.slice(0,-1)+'র'+vm[b[0]]+b.slice(1):null);
 rule('V634-H04',H,'নিঃ/দুঃ + ক/খ/প/ফ → ষ্; চ/ছ → শ্; ত/থ → স্',set('নিঃ দুঃ'),right,(a,b)=>{const z=/^[কখপফ]/.test(b)?'ষ্':/^[চছ]/.test(b)?'শ্':/^[তথ]/.test(b)?'স্':null;return z?a.slice(0,-1)+z+b:null;});
 rule('V634-V01',V,'ই/ঈ + ই/ঈ → ঈ',set('গিরি পরি অভি অতি অধি প্রতি মুনি কবি হরি'),set('ঈশ ঈক্ষা ইন্দ্র ইষ্ট ঈশ্বর'),(a,b)=>/[িী]$/u.test(a)&&/^[ইঈ]/u.test(b)?a.slice(0,-1)+'ী'+b.slice(1):null);
-const exact=[['সম্','কার','সংস্কার','ব্যঞ্জনসন্ধি','বিশেষ রূপ: স্-আগম'],['সম্','কৃত','সংস্কৃত','ব্যঞ্জনসন্ধি','বিশেষ রূপ: স্-আগম']];
+// v63.5: orthographic visarga retention in established formations. A valid split need not change spelling.
+const retained={'নিঃ':'শ্বাস শব্দ শঙ্ক শর্ত শেষ সংশয় সংকোচ সঙ্গ সন্তান সন্দেহ স্ব স্পৃহ ফল','দুঃ':'সহ সাধ্য সাহস সময় স্বপ্ন স্থ শাসন খ','প্রাতঃ':'কাল স্নান স্মরণ','অন্তঃ':'স্থ পুর','বহিঃ':'স্থ প্রকাশ','চতুঃ':'সীমা সূত্র'};
+for(const [a,bs] of Object.entries(retained))rule('V635-H05',H,'বিসর্গ বজায় থাকে (reviewed lexical environment)',set(a),set(bs),(a,b)=>a+b);
+const exact=[['নিঃ','শ্বাস','নিশ্বাস','বিসর্গসন্ধি','প্রচলিত বিকল্প রূপ: নিশ্বাস'],['সম্','কার','সংস্কার','ব্যঞ্জনসন্ধি','বিশেষ রূপ: স্-আগম'],['সম্','কৃত','সংস্কৃত','ব্যঞ্জনসন্ধি','বিশেষ রূপ: স্-আগম']];
 function record(a,b,w,r){return {word:N(w),parts:[a,b],split:a+' + '+b,type:r.type,rule:r.id+' · '+r.desc,change:r.desc,method:'Reviewed constituent classes + reversible boundary rule; candidate, not corpus attestation',roundTrip:true,score:19,evidence:[3,3]};}
 const byWord=new Map(),byPair=new Map();function push(r){const w=r.word,p=r.parts.join('|');if(!byWord.has(w))byWord.set(w,[]);if(!byPair.has(p))byPair.set(p,[]);byWord.get(w).push(r);byPair.get(p).push(r);}
-for(const r of rules)for(const a of r.lefts)for(const b of r.rights){const w=r.fn(a,b);if(w&&N(w)!==N(a+b))push(record(a,b,w,r));}
+for(const r of rules)for(const a of r.lefts)for(const b of r.rights){const w=r.fn(a,b);if(w&&(r.id==='V635-H05'||N(w)!==N(a+b)))push(record(a,b,w,r));}
 for(const [a,b,w,type,desc] of exact)push(record(N(a),N(b),w,{type,id:'V634-X',desc}));
 function merge(a,b){const map=new Map();for(const r of [...a,...b]){const k=r.parts?.map(N).join('|')+'|'+N(r.word);if(!map.has(k))map.set(k,r);}return [...map.values()];}
 A.sandhi=w=>merge(old(w)||[],byWord.get(N(w))||[]);A.joinSandhi=(a,b)=>merge(join(a,b)||[],byPair.get([N(a),N(b)].join('|'))||[]);

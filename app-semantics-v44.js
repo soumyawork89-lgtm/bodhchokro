@@ -246,7 +246,8 @@ function showMultiwordConjugation(parent,r,isSequence,hits=[]){
  section.append(el('p','The lexical event graph does not automatically assert the tense, polarity, modality or truth of an inflected sentence.','muted'));parent.append(section);
 }
 
-function analyze(input){const q=norm(input);if(!q)return;lastQuery=q;const out=$('results');out.replaceChildren();const mode=$('constructionMode')?.value||'auto';
+function analyze(input){try{return analyzeLegacy(input);}finally{if(norm(input))window.BodhVerbFocusV635?.render($('results'),norm(input));}}
+function analyzeLegacy(input){const q=norm(input);if(!q)return;lastQuery=q;const out=$('results');out.replaceChildren();const mode=$('constructionMode')?.value||'auto';
 if(mode!=='auto'&&q.includes(' ')){
  if(morphState==='loading'){out.append(el('p','Morphology is loading.'));return;}
  if(showProductiveMultiword(out,q,mode)){suggest(out,q);return;}
