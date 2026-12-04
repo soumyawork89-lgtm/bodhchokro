@@ -1,0 +1,39 @@
+BodhChokro v54 — local functional verification
+Base: recovered v50 + v51 + v52 + v53 runtime updates. No live GitHub files changed. All 14 tool routes checked for single active page, compact navigation and closed help notes. Browser harness used actual HTML and script order as data URLs, with available local data and an empty lexical-sense fixture for inaccessible live lexicon.js; not a live deployment. No fixtures are included in this patch.
+Name inventory: 992 distinct curated Bengali given-name spellings (including variants and homographs), 153 distinct surname spellings. These are project-curated illustrative forms, not a corpus of verified individuals, official register or statistically representative dataset. Existing v50 gazetteer preserved. New names can use surname, explicit naming or honorific evidence; homographs may remain ambiguous. Arbitrary previously unseen standalone forms cannot reliably be classified without context. Surname/shape rules can still generate false positives, and common-word overlap is not exhaustively marked. No claim of accuracy on a gold benchmark. Multi-token NER candidates are annotations; complete semantic integration of full names remains outside this revision.
+32 targeted NER assertions passed: 16 positive person cases, 9 negative/non-PER cases, 7 span-preservation cases (including dates, time, money, quantity and percentages). No unrestricted generalization claim.
+Browser tests: 22 desktop/responsive and 6 simulated touch/keyboard checks passed, no captured JavaScript page errors. All tool routes inspected for navigation and page state, not exhaustive form submission/output validation for each tool. The dedicated syntax and NER forms were exercised. Reduced-motion CSS provided, actual mobile device and screen-reader testing not performed. Successful load notices are suppressed by a limited text rule; warnings remain visible, methodological notes accessible under Help & research notes. Actual microphone recognition and deployment not retested.
+startup [] object object
+object
+PASS pos route & menu
+PASS nominal route & menu
+PASS analyzer route & menu
+PASS compound route & menu
+PASS derivation route & menu
+PASS sandhi route & menu
+PASS ner route & menu
+PASS karak route & menu
+PASS phrase route & menu
+PASS sentence route & menu
+PASS syntax-v34 route & menu
+PASS semantic-parser route & menu
+PASS semantic-lab route & menu
+PASS lab route & menu
+PASS 4 main domains
+PASS desktop hover opens submenu
+PASS direct tool navigation
+PASS syntax result
+PASS compact advanced views
+PASS NER UI
+PASS NER evidence retained
+PASS mobile no document overflow
+page errors []
+startup [] object object
+object
+PASS touch main menu opens
+PASS touch third-level tasks
+PASS direct generation task
+PASS menu closed on selection
+PASS keyboard opens menu
+PASS Escape closes menu
+page errors []

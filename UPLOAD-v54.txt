@@ -1,0 +1,8 @@
+BodhChokro v54 — Smart Workspace & Name Recognition Update
+Prerequisite: v53 installed (including all previous v50–v52 updates). Back up the existing repository first.
+Upload these SIX runtime files at the existing repository root:
+REPLACE: index.html, interface-v51.js, ner-v50.js, ner-ui-v50.js
+ADD: smart-v54.js, smart-v54.css
+Optional documentation: NAME-FORMS-v54.tsv (curated name forms; not a person registry), TEST-v54.txt, UPLOAD-v54.txt.
+Keep all earlier engine scripts, verb data, lexical data, rule validation, v51/v53 CSS, voice and Bodhi files. Do not upload any testing fixture. The existing NER inventory remains supported; the added name forms are embedded in ner-v50.js and the TSV is for documentation.
+Commit the six files together, refresh the GitHub Pages deployment and hard-refresh the page.
