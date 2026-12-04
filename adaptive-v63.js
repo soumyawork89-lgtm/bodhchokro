@@ -46,3 +46,5 @@ g.BodhRepositoryV63={lookup,audit,auditRange,infer,expand,scan,propose,approveLo
 // Bounded autonomous exploration, only public lexical seeds; never trains on visitor text.
 if(typeof document!=='undefined'&&typeof requestIdleCallback==='function'){let rounds=0;const work=deadline=>{if(rounds++>=8||(cursor>=seeds.length&&scanCursor>=scanKeys.length))return;if(deadline.timeRemaining()>4){expand(3);scan(3);}requestIdleCallback(work,{timeout:3000});};requestIdleCallback(work,{timeout:3000});}
 })(globalThis);
+
+ globalThis.BodhProbabilityV63?.install();

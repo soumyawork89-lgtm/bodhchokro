@@ -1,0 +1,14 @@
+BodhChokro v63.1 (requires installed v63). Upload these files to the existing website repository root; do not delete earlier runtime or database files.
+
+index.html
+workbook-data-v63.js
+probability-v63.js
+adaptive-v63.js
+core-v50.js
+modifiers-v62.js
+lexical-ui-v62.js
+help-v50-bodhi.js
+adaptive-ui-v63.js
+REPOSITORY-SOURCES-v63.txt
+
+The first 9 files are runtime files; source credit file should also be published. Existing analytics configuration and URL references are preserved from the recovered v63 index; if your live repository differs, compare before replacing index.html. Before publishing the compiled workbook content, verify redistribution rights. Do not upload the audit archive. No new server or API key is needed. After deployment, Ctrl+F5, open POS and test ভীষণ ঠান্ডা and ঝুম্বকতা. In nominal mode select Modifiers & nominal phrase. In any tool expand Lexical evidence.

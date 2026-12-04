@@ -1,0 +1,16 @@
+{
+  "rows": 6195,
+  "by_sheet": {
+    "POS_Tagged_Words": 500,
+    "Closed_Class_Expressions": 195,
+    "500_Grammar_Wordlist": 500,
+    "5000 words": 5000
+  },
+  "distinct_expressions": 5683,
+  "single_words": 5661,
+  "additional_repository_forms": 417,
+  "union_forms": 73056,
+  "tagged_training_forms": 5613,
+  "conflicting_or_multitag_forms": 291,
+  "supplementary_sheets": 4
+}

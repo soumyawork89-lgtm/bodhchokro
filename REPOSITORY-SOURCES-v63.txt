@@ -14,3 +14,10 @@ Total union: 72,639 distinct normalized forms; 2,330 rows with one or more exist
 The v62 optional Kaikki/Wiktionary importer remains supported. Credits in LEXICON-CREDITS-v62.txt must remain in the website. No Kaikki full dataset was available in this environment. No entries from the uploaded West Bengal Bangla Akademi 430-page PDF have been included: its text extraction is garbled, and rights for republication are unconfirmed. An owner can add a verified Unicode wordlist via the optional extra-lexical-v63.js workflow, after checking redistribution permission and recording the exact source.
 
 Retain all original project and third-party notices. Do not apply one blanket licence to this composite data. The original project copyright policy remains unchanged. The separate repository is a maintenance bundle for the owner; check all applicable permissions before publishing it publicly.
+
+
+v63.1 additional lexical sources (owner supplied, 4 Dec 2026)
+- bengali_pos_tagged_500.xlsx: POS_Tagged_Words, 500 records; original tag and gloss preserved.
+- Bangla_Closed_Class_and_500_Grammar_Wordlist_Batch1(1).xlsx: 195 closed-class records and 500 grammar records.
+- BodhChokro_5000_Bengali_Word_Database_Annotated(1).xlsx: 5,000 records, draft annotations retained, including review flags.
+Four supplementary worksheets retained in the compiled data. Source annotations are not independently validated; original labels, meanings, fields, source row numbers and source checksums are preserved. Source workbook rights and third-party source terms remain applicable; verify permission before public redistribution. No Kaikki or Bangla Akademi PDF imported in this revision.
