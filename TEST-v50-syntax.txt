@@ -1,0 +1,11 @@
+BodhChokro v50: syntactic review verification
+
+Local test fixture: assembled v50 NER package + name fix + alignment + acknowledgement, original verbs.csv, empty lexical-sense fixture. Chromium loaded actual HTML script ordering using data URLs; fetch served the original verb CSV; missing datasets were not substituted into the release. Live deployment and complete approved data were not tested.
+
+21/21 targeted candidate checks passed in final run; 2 explicitly tested embedded-object attachments, and the door question and sequential reading retained OPEN and Before respectively. First run caught a regression on পড়তে পড়তে; adjustment preserved the existing reduplication reading and final test passed. Syntax form requestSubmit and X-bar selection showed T′ and Cl⁰ in the rendered tree. No page errors printed in this run. This is a limited functional test, not accuracy evaluation. Both labs and export buttons were not independently retested in this revision.
+
+Targeted cases: তুমি কি দরজাটা খুলতে পারবে?; আমি বই পড়ে ঘুমালাম।; রাম দুটো বই পড়ল।; রাম বই পড়বে না।; সে না খেয়ে চলে গেল।; সে যেতে চায় না।; সে না যেতে চায়।; আমি তো আজ যাব।; আমি জানি যে সে আসবে।; সে ইচ্ছে করে বই পড়ল।; আমার যেতে ইচ্ছে করে।; হরি বই পড়ল।; কেউ আসেনি।; আমি বই পড়তে গেলাম।; রাম ভাত খেয়ে ফেলল।; বাতি জ্বলছে।; সে বাতি জ্বালাল।; তুমি দরজাটা খুলতে পারবে না।; আমার না যেতে ইচ্ছে করে।; শোনো গো।; সে বই পড়তে পড়তে ঘুমাল।
+
+Known unresolved: না এলে জানিও। yields a structural candidate but not a complete semantic analysis. A surface-oriented projection does not prove head movement, vP structure, binding, or LF scope; older diagnostics are separate and remain provisional. Local host marking is compatible with existing one-nonfinite argument composition; broader nesting still needs validation. No claim of comprehensive textbook-correct syntactic structures.
+
+Installation: upload the code and source note files in the ZIP over the existing v50 installation. Retain previous scripts, lexical files, NER data, copyright, SEO verification, and inventories.
