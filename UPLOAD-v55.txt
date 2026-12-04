@@ -1,0 +1,15 @@
+BodhChokro v55 – Living Language Edition
+Prerequisite: the existing website with the v54 update and its previous dependencies installed.
+
+Upload these FOUR runtime files to the root of your existing bodhsutra GitHub repository:
+  index.html             REPLACE
+  help-v50-bodhi.js      REPLACE (existing filename retained for compatibility)
+  living-v55.css         ADD
+  living-v55.js          ADD
+Commit the changes. After GitHub Pages deploys, refresh the website. Retain all other existing JS, CSS, lexical files and licence notices. Do not upload the test fixture or replace your real lexicon.js. TEST-v55.txt is an optional local record.
+
+Homepage: the four duplicated category cards were removed only from Home. All four top-right menus, nested task menus, category pages and individual analysis tools remain. Animated vector letters, orbit, tree and original Bodhi character use browser CSS/SVG, no new network dependencies. The tree is illustrative, not a parser result. Bengali fonts are chosen from locally available font families; appearance may vary. Motion can be paused and follows the system reduced-motion setting.
+
+Bodhi: existing concept/reference knowledge retained. Follow-up analysis across POS, NER, morphology, rules, syntax, roles, semantic form, gloss, approximate IPA and pragmatics uses the local shared engines. Two quoted examples can be compared. Comparison is not a proof of semantic equivalence, entailment or contradiction. Unknown or unsupported forms remain candidates or unresolved. Language selection and context are held only during the current page session; New chat clears them. English technical labels and formulas may still appear in Bengali replies. No external generative AI, internet retrieval, persistent memory, or new lexical data.
+
+Copyright: the existing attribution policy remains; project-original materials and third-party licences retain their respective terms.
