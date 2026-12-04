@@ -1,0 +1,56 @@
+BodhChokro v62 targeted local Chromium verification
+
+startup [] [True, True, True]
+সুন্দর ফুল adjective True ফুল ['adjective']
+লাল গোলাপ colour True গোলাপ ['colour']
+লম্বা রাস্তা dimension True রাস্তা ['dimension']
+সামাজিক সমস্যা relational True সমস্যা ['relational']
+কাঠের চেয়ার material True চেয়ার ['material']
+ওই বাড়ি demonstrative True বাড়ি ['demonstrative']
+আমার বই possessive True বই ['possessive']
+রামের কলম genitive True কলম ['genitive']
+তিনটি বই classifier True বই ['classifier']
+দ্বিতীয় অধ্যায় ordinal True অধ্যায় ['ordinal']
+অর্ধেক রুটি fraction True রুটি ['fraction']
+সব মানুষ universal True মানুষ ['universal']
+কিছু মানুষ existential True মানুষ ['existential']
+প্রত্যেক ছাত্র distributive True ছাত্র ['distributive']
+কোন বই interrogative True বই ['interrogative']
+কোনো বই indefinite True বই ['indefinite']
+খুব সুন্দর ফুল degree True ফুল ['degree', 'adjective']
+রামের চেয়ে লম্বা ছেলে comparative True ছেলে ['comparative', 'dimension']
+সবচেয়ে বড় বাড়ি superlative True বাড়ি ['superlative', 'dimension']
+ছোট ছোট পাখি reduplication True পাখি ['reduplication']
+লেখা চিঠি participle True চিঠি ['participle']
+যে বইটি তুমি পড়েছ relative True বই ['relative']
+স্কুল শিক্ষক associative True শিক্ষক ['associative']
+দুটো বই classifier True বই ['classifier']
+দুই কেজি চাল measure True চাল ['cardinal', 'measure']
+শ্রদ্ধেয় শিক্ষক honorific True শিক্ষক ['honorific']
+বই দুটো classifier True বই ['classifier']
+আমার এই তিনটি লাল বই possessive True বই ['possessive', 'demonstrative', 'classifier', 'colour']
+আমার এই তিনটি লাল বই demonstrative True বই ['possessive', 'demonstrative', 'classifier', 'colour']
+আমার এই তিনটি লাল বই classifier True বই ['possessive', 'demonstrative', 'classifier', 'colour']
+আমার এই তিনটি লাল বই colour True বই ['possessive', 'demonstrative', 'classifier', 'colour']
+দুই কেজি চাল cardinal True চাল ['cardinal', 'measure']
+ঝুম্বক বই unresolved True বই ['unresolved']
+UI Nominal head: বইLexical noun candidate · CandidateExpressionModifier / functionEvidence / noteআমারPossessive determinerConstruction or lexical candidateএইDemonstrativeConstruction or lexical candidateতিনটিNumeral/classifier or nominal classifierPrenominal numeral/classifierলালColour adjectiveConstruction or lexical candidateScope and limitationsThese are construction candidates, not a complete DP 
+legacy [['বিদ্যালয়', 'candidate', 'candidate', 'no-supported-analysis'], ['দাদুদিদা', 'no-supported-analysis', 'candidate', 'no-supported-analysis'], ['মিষ্টতা', 'no-supported-analysis', 'no-supported-analysis', 'candidate'], ['জুতো', 'no-supported-analysis', 'no-supported-analysis', 'no-supported-analysis']]
+errors []
+fixture {'before': 0, 'status': {'records': 8, 'words': 7, 'typed': 8, 'rejectedTyped': 0, 'source': 'English Wiktionary contributors via Kaikki / Wiktextract (CC BY-SA 4.0)', 'sourceFile': 'SYNTHETIC FIXTURE ONLY', 'sha256': None}, 'after': [['কুন্দল', 'তা']], 'audit': {'words': 7, 'sandhi': {'candidate': 0, 'no-supported-analysis': 7, 'error': 0}, 'samas': {'candidate': 1, 'no-supported-analysis': 6, 'error': 0}, 'prottoy': {'candidate': 1, 'no-supported-analysis': 6, 'error': 0}}, 'compound': [[['কুন্দল', 'ফুল'], 'কর্মধারয়']], 'joins': [['ঝুম্বকালোক', [['ঝুম্বক', 'আলোক'], ['ঝুম্বকা', 'আলোক']]]], 'lexical': ['noun', 'adj']}
+errors after []
+
+Additional browser and converter checks:
+lookup panel sections ['pos', 'ner', 'nominal', 'analyzer', 'karak', 'compound', 'derivation', 'sandhi', 'phrase', 'sentence', 'syntax-v34', 'semantic-parser', 'lab']
+Bodhi শুভ দুপুর! ভাষার জগতে আপনাকে স্বাগত।modifiers: আমার এই তিনটি লাল বইNominal head candidate: বই; আমার — Possessive determiner; এই — Demonstrative; তিনটি — Numeral/classifier or nominal classifier; লাল — Colour adjective; CandidateOpen Noun & Adjective
+errors []
+converter kaikki-data-v62.js {
+  "sourceRecords": 3,
+  "distinctWords": 1,
+  "wordPosPairs": 2,
+  "excludedNonBengaliRecords": 1,
+  "sha256": null
+}
+Downloaded. Replace only the empty data file in GitHub.
+
+The lexical fixture was synthetic and used solely for testing; it is not included in the production data file. Actual Kaikki source download, full source-word audit, live deployment, exhaustive regression and complete lexical-sense database were not verified. Browser harness used reconstructed v61 scripts, recovered verbs.csv and complex_predicates.csv, and an empty fixture for the missing lexicon.js. No accuracy percentage inferred.

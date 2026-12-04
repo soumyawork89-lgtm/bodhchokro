@@ -10,7 +10,7 @@ const legacy={...A}, legacyMorph=M.analyze, legacyClassifier=C.analyze;
 const legacyReferenceWords=new Set(['দয়ালু','অংশগ্রহণকারী','সহযোগী','সহযোগিতা','মানবিকতা','সামাজিকতা','দায়িত্বশীল','কর্মশীল','শিক্ষার্থী','পাঠযোগ্য','বন্ধুত্বপূর্ণ','শিক্ষকতা','বাঙালিয়ানা','আনন্দময়','দুঃখময়'].map(N));
 const recorded=w=>legacyReferenceWords.has(w)?legacyMorph(w).rows.filter(r=>r.word===w&&/v44 hand-specified/.test(r.method||'')):[];
 const blocked=new Set(['জুতো','খাতা','কাটা','পাতা','মাথা','ছাতা','লতা','কথা','ব্যথা','জুতা','চাকা','টাকা','পাখা','রাতা'].map(N));
-const cat=w=>{const e=A.lexicalEvidence(w);return new Set(e&&!e.provisional?(e.readings||[]).filter(x=>x.sem!=='unspecified').map(x=>x.pos):[]);};
+const cat=w=>{const e=A.lexicalEvidence(w);return new Set(e?(e.readings||[]).filter(x=>x.sem!=='unspecified'&&(!e.provisional||x.sem==='lexical-category-only')).map(x=>x.pos):[]);};
 const typed=(w,allowed)=>[...cat(w)].some(x=>allowed.includes(x));
 const rules=[
  ['D01','তা',['ADJ'],'N','ভাব/গুণ'],['D02','ত্ব',['N','ADJ'],'N','ভাব/অবস্থা'],
