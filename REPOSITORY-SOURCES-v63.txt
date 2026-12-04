@@ -1,0 +1,16 @@
+BodhChokro v63 — lexical repository provenance and reuse
+
+The index is a deduplicated Unicode union of EXISTING BodhChokro resources, with 40 project-curated lexical-category additions/confirmations. It is not a new gold POS dictionary. Index rows preserve the source codes below; multiple source codes may occur on one word. Some forms are inflections rather than dictionary headwords. Spelling evidence alone does not license a grammatical category.
+
+T — existing sourceListed Bengali Tesseract spelling inventory, from lexicon-v36.js (40,484 normalized indexed forms). Credit: Tesseract OCR contributors, https://github.com/tesseract-ocr/langdata . Existing project notices attribute this wordlist under Apache-2.0; preserve the original attribution, LICENSE and NOTICE-v36.txt if present. Apache licence text accompanies the separate repository bundle. The exact original upstream snapshot was not available for re-verification.
+I — existing BodhChokro v36 evaluation word inventory (10,000 indexed forms).
+G — existing BodhChokro v36 grammar inventory (5,500 indexed forms); provisional_nominal and unspecified categories are NOT imported as confirmed tags.
+V — existing project verbs.csv surface forms (34,063 normalized forms). The source CSV is not replaced. Keep its original BengaliAI/bengaliAnalyzer attribution and all original licence notices; see COPYRIGHT-v44.txt and the existing project notices. Upstream provenance of every row has not been independently verified.
+L — existing project verbs.csv lemmas (737 normalized forms).
+P — 40 project-curated category candidates for frequent modifiers and nominal bases, including ভীষণ ADJ/ADV. These are project annotations, not a claim of external corpus annotation.
+
+Total union: 72,639 distinct normalized forms; 2,330 rows with one or more existing category candidates. Sources overlap. The remaining rows are not automatically labelled nouns. The live verb analyser retains its separate morphology table and category analysis. New rule-generated forms are analytical hypotheses, not lexical attestations. User corrections are proposed categories, not corpus attestations.
+
+The v62 optional Kaikki/Wiktionary importer remains supported. Credits in LEXICON-CREDITS-v62.txt must remain in the website. No Kaikki full dataset was available in this environment. No entries from the uploaded West Bengal Bangla Akademi 430-page PDF have been included: its text extraction is garbled, and rights for republication are unconfirmed. An owner can add a verified Unicode wordlist via the optional extra-lexical-v63.js workflow, after checking redistribution permission and recording the exact source.
+
+Retain all original project and third-party notices. Do not apply one blanket licence to this composite data. The original project copyright policy remains unchanged. The separate repository is a maintenance bundle for the owner; check all applicable permissions before publishing it publicly.

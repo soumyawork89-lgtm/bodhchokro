@@ -1,0 +1,50 @@
+BodhChokro v63 — adaptive lexical repository checks
+
+Original 1,000-case regression set, final runtime: {'PASS': 922, 'MISMATCH': 12, 'FIXTURE_LIMIT': 20, 'UNRESOLVED': 46}
+Previously passing cases regressed: 0; newly passing: 0
+
+Tab | Cases | Pass
+POS | 80 | 80
+NER | 80 | 79
+Nominal | 80 | 80
+Verb | 80 | 57
+Compound | 50 | 29
+Derivation | 60 | 57
+Sandhi | 60 | 51
+Karak | 60 | 58
+Phrase | 60 | 60
+Sentence | 60 | 58
+Syntax | 80 | 76
+Semantic parser | 80 | 68
+Semantic lab | 60 | 60
+Pragmatics | 60 | 60
+Bodhi | 50 | 49
+
+Additional targeted checks: 25/25
+PASS Unique repository index
+PASS Typed source entries
+PASS ভীষণ source and lexical candidates
+PASS POS ভীষণ
+PASS POS ভীষণ ঝড়
+PASS POS ভীষণ সুন্দর ফুল
+PASS POS সে ভীষণ হাসল।
+PASS POS সে ভীষণ কষ্ট পেল।
+PASS Modifier ভীষণ ঝড়
+PASS Modifier ভীষণ সুন্দর ফুল
+PASS Composed derivation and round-trip
+PASS Unattested invented test word initially untyped
+PASS Feedback remains pending before approval
+PASS Explicit local approval serializes correction
+PASS Approved category reaches shared tagger
+PASS Feedback enables new rule derivation
+PASS Correction is not attestation
+PASS Export proposal requires owner review
+PASS Invalid Latin input rejected
+PASS Rule exploration advances and persists bounded progress
+PASS Autonomous Sandhi/Samas/Prottoy scan
+PASS 100 repository records batch-audited
+PASS Collapsed repository panel exists
+PASS Public rule export does not include invented feedback base
+PASS Captured browser exceptions
+
+Test environment: locally reconstructed v62 application and final v63 files, Chromium; data-URL script loading; original verbs and complex-predicate fixtures, missing live lexical-sense fixture replaced with empty arrays. Browser storage serialization tested with a mock; actual cross-session persistence and live GitHub hosting unverified. A sample of 100 indexed forms was audited across three engines, not all 72,639. The previous 30,000 expanded assertions have not been rerun. No independent linguistic accuracy claim. No external corpus or PDF ingested.

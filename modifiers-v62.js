@@ -12,7 +12,7 @@ if(w[0]==='যে'&&w.length>2){const nh=w.findIndex((x,i)=>i>0&&(noun(nounHead(
 for(let i=0;i<w.length;i++){if(i===h)continue;const x=w[i],next=w[i+1],a=cl(x);if(i<h&&next&&next===x&&adj(x,i)){add(x+' '+next,'reduplication',i);i++;continue;}
 if(i<h&&next&&['চেয়ে','থেকে','অপেক্ষা'].includes(next)&&i+2<h){add(x+' '+next,'comparative',i,{note:'Comparative standard; scope depends on adjective'});i++;continue;}
 if(a?.hostPOS==='NUM'){add(x,'classifier',i,{note:i>h?'Postnominal numeral/classifier':'Prenominal numeral/classifier'});continue;}
-let k=Object.keys(lex).find(key=>lex[key].has(x));if(k){add(x,k,i,{note:k==='degree'||k==='superlative'?'Modifies a property expression rather than directly modifying the noun':undefined});continue;}if(/^[০-৯0-9]+$/.test(x)){add(x,'cardinal',i);continue;}
+let k=Object.keys(lex).find(key=>lex[key].has(x));if(k){if(k==='degree'&&rows[i]?.pos==='ADJ'&&noun(next,i+1)&&!adj(next,i+1))k='adjective';add(x,k,i,{note:k==='degree'||k==='superlative'?'Modifies a property expression rather than directly modifying the noun':undefined});continue;}if(/^[০-৯0-9]+$/.test(x)){add(x,'cardinal',i);continue;}
 if(/(?:ের|র)$/.test(x)){const b=x.replace(/(?:ের|র)$/,'');if(material.has(b)){add(x,'material',i);continue;}if(noun(b,i)||rows[i]?.pos==='NOUN'||rows[i]?.pos==='PROPN'){add(x,'genitive',i,{note:'Genitive relation candidate'});continue;}}
 if(['লেখা','লিখিত','ভাঙা','পড়া','রান্না','তৈরি'].map(N).includes(x)){add(x,'participle',i,{note:'Participial reading; lexicalized alternative possible'});continue;}
 if(adj(x,i)){add(x,/(?:িক|ীয|ীয়|গত|মূলক)$/.test(x)?'relational':'adjective',i);continue;}if(noun(x,i)){add(x,'associative',i);continue;}add(x,'unresolved',i);}

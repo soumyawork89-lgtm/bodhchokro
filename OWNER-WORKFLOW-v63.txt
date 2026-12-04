@@ -1,0 +1,16 @@
+BodhChokro v63 — owner workflow
+
+UPLOAD: Install v62 first, keeping all existing production code and lexical data. Upload/replace the nine runtime files in the update archive plus REPOSITORY-SOURCES-v63.txt. Do not overwrite a populated approved-lexical-v63.js or extra-lexical-v63.js on subsequent deployments. Keep kaikki-data-v62.js if populated. No GA4 or homepage design change is intended.
+
+Separate lexical repository: Create a new private GitHub repository named bodhchokro-lexicon, and upload the contents of the separate repository ZIP. The website uses its same-origin compiled JS copy, so you can maintain/review CSV separately and copy the JS into the website repository when publishing changes. No new remote GitHub repository has been created by ChatGPT. Do not make the repository public until original source licensing has been confirmed.
+
+Feedback: In Bengali lexical repository & learning, propose a word/category and explicitly apply as a candidate on this device. It then participates in local shared category analysis and productive derivation. It does not affect other users. Export proposals as JSON. The owner reviews each proposal, creates an approved JSON containing ONLY reviewed entries, and runs the supplied owner-lexicon.py approve command. Upload the resulting approved-lexical-v63.js into the site repository. There is no automatic acceptance or central write-back from visitor browsers.
+
+Rules: While a browser is open and idle, bounded batches generate new derivation hypotheses and scan source-listed forms with existing Sandhi, Samas, and Prottoy rules. Progress is stored locally if browser storage is available. Derived candidates are not automatically inserted as attested words, and the cache is invalidated when lexical sources change. The optional Explore next rule batch button advances the process explicitly. The existing rule inventory is not rewritten from its own outputs.
+
+Owner audit in browser Developer Tools (Console):
+await BodhRepositoryV63.auditRange(0,1000) // next page: 1000, then 2000, etc.; maximum 1000 rows per call
+BodhRepositoryV63.status()
+BodhRepositoryV63.exportPublicRules() // bounded cache of generated candidates, not full dataset
+
+Additional wordlists: Obtain a reliable, Unicode, rights-cleared word list with one Bengali spelling per line; preserve its citation. Use owner-lexicon.py words to create extra-lexical-v63.js. These entries are spelling evidence only. A source annotation or compatible rule must still license a category. The existing v62 Kaikki importer handles externally labelled entries separately.
