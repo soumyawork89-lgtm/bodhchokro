@@ -1,0 +1,9 @@
+BodhChokro v56 — Language in motion
+Apply AFTER v55. Back up the existing repository, extract the ZIP and replace these four runtime files at the same paths in the existing GitHub Pages repository:
+index.html
+help-v50-bodhi.js
+living-v55.css
+living-v55.js
+Keep all other engine files, resources, and databases intact. The v55 filenames are intentional; the new HTML references version 56 cache keys. The TEST-v56.txt and test log are documentation only, not necessary for deployment.
+
+Changes: remove automatic initial Bodhi greeting and reset message; retain animated Bodhi, chat suggestions and all analysis functions. Replace the homepage Meet Bodhi button with three interactive Bengali linguistic questions and a direct syntax link. Remove the decorative caption from the animated tree and add a simplified, bound VP lambda expression underneath. This displayed example is illustrative, not a new engine-generated analysis. Preserve navigation, motion controls, copyright and attribution.
