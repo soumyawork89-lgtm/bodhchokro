@@ -1,0 +1,3 @@
+BodhChokro v58 — Explore the World of Bangla
+Apply on top of v57. Replace only index.html in the existing repository root. Retain all scripts, styles and databases. The homepage entrance and domain chooser wording now explicitly identify Bangla. Bodhi greetings and animation are unchanged.
+Verification: static checks passed: entrance link, four domain links, DOM IDs, script and stylesheet references, version metadata. Live deployment and full browser regression not tested.
