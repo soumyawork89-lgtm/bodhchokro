@@ -1,0 +1,14 @@
+BodhChokro v63.2 — Nominal and Adjective Analysis Hotfix
+Requires the installed v63.1 probabilistic lexical update.
+
+Replace the four runtime files in the website repository root:
+index.html
+grammar-v25.js
+modifiers-v62.js
+lexical-ui-v62.js
+
+Retain every other runtime and lexical database file. No changes to the analytics configuration. If you made custom edits to index.html after v63.1, merge those edits before replacing it. The changed script URLs use v=632 to reduce stale caching. Commit, wait for the GitHub Pages deployment status to report success, and use Ctrl+F5. Open Noun & Adjective Analyzer and enter ভীষণ ঠান্ডা in the default Automatic noun / adjective analysis mode. Click Analyse. Expected: Adjective phrase head: ঠান্ডা; Phrase type: AdjP; ভীষণ — Degree modifier.
+
+Root cause: earlier UI dispatch sent default mode to nominalAnalyze and the explicit adjective mode to a legacy degree list missing ভীষণ. Only the separate modifier mode exercised the shared phrase classifier. The patch uses the shared modifier analyzer for supported multiword adjective phrases and for supported NP fallback cases, preserves supported legacy nominal analyses, and extends the legacy degree list. It also distinguishes unresolved property targets.
+
+Verification: 54/54 local supplementary checks passed (including 39 mode/expression combinations, 80/80 original nominal regression assertions as one check, and zero captured JS errors). Browser loaded reconstructed v63.1 files and local fixtures via data URLs; the live lexicon.js was unavailable and replaced by the prior empty fixture in the harness only. No live deployment, full 1000-case or 30000-case regression rerun. Romanized Bengali input is not implemented. The alternate ঠাণ্ডা reading is narrowly supported in this modifier construction. Candidate classifications are not complete expert validation. TEST-results.json contains exact local results. Do not upload it or this readme as runtime files.
