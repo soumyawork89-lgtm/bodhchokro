@@ -4,7 +4,7 @@ const previous=global.BodhPOS;
 if(!previous?.tag||previous.version===33){return;}
 const norm=global.BodhGrammar?.norm || (s=>String(s??'').normalize('NFC').replace(/[\u200c\u200d\ufeff]/g,'').trim());
 const baseTag=previous.tag;
-const fineNames={...previous.fineNames};
+const fineNames={...previous.fineNames,"V?":"Possible verb; finiteness unknown"};
 Object.assign(fineNames, {
   VCOND: 'Conditional converb / participle',
   VGER: 'Verbal noun / nominalised verb',
@@ -213,13 +213,13 @@ const el=(name,value,cls)=>{const node=document.createElement(name);if(value!==u
 function render(input){
   const target=$('posResults');if(!target)return;
   const rows=global.BodhPOS.tag(input);target.replaceChildren();if(!rows.length)return;
-  target.append(el('h3','v50 · Part-of-speech analysis / পদ বিশ্লেষণ'));
+  target.append(el('h3','v63.4 · Part-of-speech analysis / পদ বিশ্লেষণ'));
   if(global.BodhVerbLookup?.state==='loading'||global.BodhVerbLookup?.lookup?.('করা')?.state==='loading')target.append(el('p','Verbal morphology is still loading. Tag again when ready.','muted'));
   const wrap=el('div',undefined,'phase2-table-wrap'),table=el('table',undefined,'phase2-table'),head=el('thead'),header=el('tr'),body=el('tbody');
   for(const s of ['Token','Fine-grained POS','Broad POS','NER (BIO)','Morphological POS','Finiteness','Syntactic / semantic function','Base / lemma','Morpheme tags','Grammatical features / alternatives'])header.append(el('th',s));head.append(header);table.append(head);
   for(const r of rows){const tr=el('tr'),cs=r.candidates||[],relevant=r.pos==='AMBIG'?cs:cs.filter(c=>c.pos===r.pos),tags=r.fineCandidates||[],selected=r.pos==='AMBIG'?'Ambiguous: '+[...new Set(cs.map(c=>c.pos))].join(' / '):r.pos+' · '+(previous.names?.[r.pos]||'');const bases=r.lemma||[...new Set(relevant.map(c=>c.lemma))].join(' / ');const other=cs.filter(c=>c.pos!==r.pos);const features=[...relevant.map(c=>c.pos+(c.features?': '+c.features:'')),r.reason&&'Selection: '+r.reason,other.length&&r.pos!=='AMBIG'?'Other candidates: '+other.map(c=>c.pos+' '+c.lemma).join(' / '):'',r.nonfiniteAlternatives?.length?'Other verbal readings: '+r.nonfiniteAlternatives.join(' / '):''].filter(Boolean).join(' | ');
     const fin=r.finiteness||(/^(VBN|VBG|VINF|VCOND|VGER)$/.test(r.finePOS||'')?'Non-finite':/^(VBD|VBP|VBZ|VBF|VBI|VFIN|VBD-HAB|VBD-LV|AUX-COP|AUX-PASS|MD)$/.test(r.finePOS||'')?'Finite':'—');
-    for(const val of [r.token,tags.map(t=>t+' · '+(fineNames[t]||'')).join(' / '),selected,(r.namedEntity?.type==='AMBIG'?'O · ambiguous':r.nerTag||'O'),r.morphPOS||r.finePOS||'—',fin,r.operator||r.syntacticFunction||'—',bases||'—',r.morphemes?.map(m=>m.surface+' / '+m.tag).join(' + ')||'—',features||'—'])tr.append(el('td',val));body.append(tr);
+    for(const val of [r.token,tags.map(t=>t+' · '+(fineNames[t]||'')).join(' / ')+(r.probabilistic&&r.pos!=='AMBIG'&&r.pos!=='X'?' (provisional)':''),selected,(r.namedEntity?.type==='AMBIG'?'O · ambiguous':r.nerTag||'O'),r.morphPOS||r.finePOS||'—',fin,r.operator||r.syntacticFunction||'—',bases||'—',r.morphemes?.map(m=>m.surface+' / '+m.tag).join(' + ')||'—',features||'—'])tr.append(el('td',val));body.append(tr);
   }table.append(body);wrap.append(table);target.append(wrap);global.BodhNERUIV50?.summary(target,global.BodhCoreV50?.ner(input));
   target.append(el('p','VBN: perfective converb; VINF: infinitive; VBG: imperfective / simultaneous participle; VCOND: conditional converb; VGER: verbal noun; VBD-HAB: habitual past. Contextual readings are rule-based candidates, not guaranteed classifications.','muted'));
   const b=el('button','Download POS analysis (JSON)','phase2-export');b.type='button';b.onclick=()=>{const u=URL.createObjectURL(new Blob([JSON.stringify({schema:'bodhchokro.pos.v50',input,rows,ner:global.BodhCoreV50?.ner(input)},null,2)],{type:'application/json'}));const a=el('a');a.href=u;a.download='BodhChokro-POS-v50.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000);};target.append(b);

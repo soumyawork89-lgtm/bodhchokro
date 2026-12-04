@@ -1,0 +1,1001 @@
+﻿id,tab,before,after,reason
+T0001,POS,PASS,PASS,Specified assertion matched
+T0002,POS,PASS,PASS,Specified assertion matched
+T0003,POS,PASS,PASS,Specified assertion matched
+T0004,POS,PASS,PASS,Specified assertion matched
+T0005,POS,PASS,PASS,Specified assertion matched
+T0006,POS,PASS,PASS,Specified assertion matched
+T0007,POS,PASS,PASS,Specified assertion matched
+T0008,POS,PASS,PASS,Specified assertion matched
+T0009,POS,PASS,PASS,Specified assertion matched
+T0010,POS,PASS,PASS,Specified assertion matched
+T0011,POS,PASS,PASS,Specified assertion matched
+T0012,POS,PASS,PASS,Specified assertion matched
+T0013,POS,PASS,PASS,Specified assertion matched
+T0014,POS,PASS,PASS,Specified assertion matched
+T0015,POS,PASS,PASS,Specified assertion matched
+T0016,POS,PASS,PASS,Specified assertion matched
+T0017,POS,PASS,PASS,Specified assertion matched
+T0018,POS,PASS,PASS,Specified assertion matched
+T0019,POS,PASS,PASS,Specified assertion matched
+T0020,POS,PASS,PASS,Specified assertion matched
+T0021,POS,PASS,PASS,Specified assertion matched
+T0022,POS,PASS,PASS,Specified assertion matched
+T0023,POS,PASS,PASS,Specified assertion matched
+T0024,POS,PASS,PASS,Specified assertion matched
+T0025,POS,PASS,PASS,Specified assertion matched
+T0026,POS,PASS,PASS,Specified assertion matched
+T0027,POS,PASS,PASS,Specified assertion matched
+T0028,POS,PASS,PASS,Specified assertion matched
+T0029,POS,PASS,PASS,Specified assertion matched
+T0030,POS,PASS,PASS,Specified assertion matched
+T0031,POS,PASS,PASS,Specified assertion matched
+T0032,POS,PASS,PASS,Specified assertion matched
+T0033,POS,PASS,PASS,Specified assertion matched
+T0034,POS,PASS,PASS,Specified assertion matched
+T0035,POS,PASS,PASS,Specified assertion matched
+T0036,POS,PASS,PASS,Specified assertion matched
+T0037,POS,PASS,PASS,Specified assertion matched
+T0038,POS,PASS,PASS,Specified assertion matched
+T0039,POS,PASS,PASS,Specified assertion matched
+T0040,POS,PASS,PASS,Specified assertion matched
+T0041,POS,PASS,PASS,Specified assertion matched
+T0042,POS,PASS,PASS,Specified assertion matched
+T0043,POS,PASS,PASS,Specified assertion matched
+T0044,POS,PASS,PASS,Specified assertion matched
+T0045,POS,PASS,PASS,Specified assertion matched
+T0046,POS,PASS,PASS,Specified assertion matched
+T0047,POS,PASS,PASS,Specified assertion matched
+T0048,POS,PASS,PASS,Specified assertion matched
+T0049,POS,PASS,PASS,Specified assertion matched
+T0050,POS,PASS,PASS,Specified assertion matched
+T0051,POS,PASS,PASS,Specified assertion matched
+T0052,POS,PASS,PASS,Specified assertion matched
+T0053,POS,PASS,PASS,Specified assertion matched
+T0054,POS,PASS,PASS,Specified assertion matched
+T0055,POS,PASS,PASS,Specified assertion matched
+T0056,POS,PASS,PASS,Specified assertion matched
+T0057,POS,PASS,PASS,Specified assertion matched
+T0058,POS,PASS,PASS,Specified assertion matched
+T0059,POS,PASS,PASS,Specified assertion matched
+T0060,POS,PASS,PASS,Specified assertion matched
+T0061,POS,PASS,PASS,Specified assertion matched
+T0062,POS,PASS,PASS,Specified assertion matched
+T0063,POS,PASS,PASS,Specified assertion matched
+T0064,POS,PASS,PASS,Specified assertion matched
+T0065,POS,PASS,PASS,Specified assertion matched
+T0066,POS,PASS,PASS,Specified assertion matched
+T0067,POS,PASS,PASS,Specified assertion matched
+T0068,POS,PASS,PASS,Specified assertion matched
+T0069,POS,PASS,PASS,Specified assertion matched
+T0070,POS,PASS,PASS,Specified assertion matched
+T0071,POS,PASS,PASS,Specified assertion matched
+T0072,POS,PASS,PASS,Specified assertion matched
+T0073,POS,PASS,PASS,Specified assertion matched
+T0074,POS,PASS,PASS,Specified assertion matched
+T0075,POS,PASS,PASS,Specified assertion matched
+T0076,POS,PASS,PASS,Specified assertion matched
+T0077,POS,PASS,PASS,Specified assertion matched
+T0078,POS,PASS,PASS,Specified assertion matched
+T0079,POS,PASS,PASS,Specified assertion matched
+T0080,POS,PASS,PASS,Specified assertion matched
+T0081,NER,PASS,PASS,Specified assertion matched
+T0082,NER,PASS,PASS,Specified assertion matched
+T0083,NER,PASS,PASS,Specified assertion matched
+T0084,NER,PASS,PASS,Specified assertion matched
+T0085,NER,PASS,PASS,Specified assertion matched
+T0086,NER,PASS,PASS,Specified assertion matched
+T0087,NER,PASS,PASS,Specified assertion matched
+T0088,NER,PASS,PASS,Specified assertion matched
+T0089,NER,PASS,PASS,Specified assertion matched
+T0090,NER,PASS,PASS,Specified assertion matched
+T0091,NER,PASS,PASS,Specified assertion matched
+T0092,NER,PASS,PASS,Specified assertion matched
+T0093,NER,PASS,PASS,Specified assertion matched
+T0094,NER,PASS,PASS,Specified assertion matched
+T0095,NER,PASS,PASS,Specified assertion matched
+T0096,NER,PASS,PASS,Specified assertion matched
+T0097,NER,PASS,PASS,Specified assertion matched
+T0098,NER,PASS,PASS,Specified assertion matched
+T0099,NER,PASS,PASS,Specified assertion matched
+T0100,NER,PASS,PASS,Specified assertion matched
+T0101,NER,PASS,PASS,Specified assertion matched
+T0102,NER,PASS,PASS,Specified assertion matched
+T0103,NER,PASS,PASS,Specified assertion matched
+T0104,NER,PASS,PASS,Specified assertion matched
+T0105,NER,PASS,PASS,Specified assertion matched
+T0106,NER,PASS,PASS,Specified assertion matched
+T0107,NER,PASS,PASS,Specified assertion matched
+T0108,NER,PASS,PASS,Specified assertion matched
+T0109,NER,PASS,PASS,Specified assertion matched
+T0110,NER,PASS,PASS,Specified assertion matched
+T0111,NER,PASS,PASS,Specified assertion matched
+T0112,NER,PASS,PASS,Specified assertion matched
+T0113,NER,PASS,PASS,Specified assertion matched
+T0114,NER,PASS,PASS,Specified assertion matched
+T0115,NER,PASS,PASS,Specified assertion matched
+T0116,NER,PASS,PASS,Specified assertion matched
+T0117,NER,PASS,PASS,Specified assertion matched
+T0118,NER,PASS,PASS,Specified assertion matched
+T0119,NER,PASS,PASS,Specified assertion matched
+T0120,NER,PASS,PASS,Specified assertion matched
+T0121,NER,MISMATCH,MISMATCH,Expected assertion not located in fresh output
+T0122,NER,PASS,PASS,Specified assertion matched
+T0123,NER,PASS,PASS,Specified assertion matched
+T0124,NER,PASS,PASS,Specified assertion matched
+T0125,NER,PASS,PASS,Specified assertion matched
+T0126,NER,PASS,PASS,Specified assertion matched
+T0127,NER,PASS,PASS,Specified assertion matched
+T0128,NER,PASS,PASS,Specified assertion matched
+T0129,NER,PASS,PASS,Specified assertion matched
+T0130,NER,PASS,PASS,Specified assertion matched
+T0131,NER,PASS,PASS,Specified assertion matched
+T0132,NER,PASS,PASS,Specified assertion matched
+T0133,NER,PASS,PASS,Specified assertion matched
+T0134,NER,PASS,PASS,Specified assertion matched
+T0135,NER,PASS,PASS,Specified assertion matched
+T0136,NER,PASS,PASS,Specified assertion matched
+T0137,NER,PASS,PASS,Specified assertion matched
+T0138,NER,PASS,PASS,Specified assertion matched
+T0139,NER,PASS,PASS,Specified assertion matched
+T0140,NER,PASS,PASS,Specified assertion matched
+T0141,NER,PASS,PASS,Specified assertion matched
+T0142,NER,PASS,PASS,Specified assertion matched
+T0143,NER,PASS,PASS,Specified assertion matched
+T0144,NER,PASS,PASS,Specified assertion matched
+T0145,NER,PASS,PASS,Specified assertion matched
+T0146,NER,PASS,PASS,Specified assertion matched
+T0147,NER,PASS,PASS,Specified assertion matched
+T0148,NER,PASS,PASS,Specified assertion matched
+T0149,NER,PASS,PASS,Specified assertion matched
+T0150,NER,PASS,PASS,Specified assertion matched
+T0151,NER,PASS,PASS,Specified assertion matched
+T0152,NER,PASS,PASS,Specified assertion matched
+T0153,NER,PASS,PASS,Specified assertion matched
+T0154,NER,PASS,PASS,Specified assertion matched
+T0155,NER,PASS,PASS,Specified assertion matched
+T0156,NER,PASS,PASS,Specified assertion matched
+T0157,NER,PASS,PASS,Specified assertion matched
+T0158,NER,PASS,PASS,Specified assertion matched
+T0159,NER,PASS,PASS,Specified assertion matched
+T0160,NER,PASS,PASS,Specified assertion matched
+T0161,Nominal,PASS,PASS,Specified assertion matched
+T0162,Nominal,PASS,PASS,Specified assertion matched
+T0163,Nominal,PASS,PASS,Specified assertion matched
+T0164,Nominal,PASS,PASS,Specified assertion matched
+T0165,Nominal,PASS,PASS,Specified assertion matched
+T0166,Nominal,PASS,PASS,Specified assertion matched
+T0167,Nominal,PASS,PASS,Specified assertion matched
+T0168,Nominal,PASS,PASS,Specified assertion matched
+T0169,Nominal,PASS,PASS,Specified assertion matched
+T0170,Nominal,PASS,PASS,Specified assertion matched
+T0171,Nominal,PASS,PASS,Specified assertion matched
+T0172,Nominal,PASS,PASS,Specified assertion matched
+T0173,Nominal,PASS,PASS,Specified assertion matched
+T0174,Nominal,PASS,PASS,Specified assertion matched
+T0175,Nominal,PASS,PASS,Specified assertion matched
+T0176,Nominal,PASS,PASS,Specified assertion matched
+T0177,Nominal,PASS,PASS,Specified assertion matched
+T0178,Nominal,PASS,PASS,Specified assertion matched
+T0179,Nominal,PASS,PASS,Specified assertion matched
+T0180,Nominal,PASS,PASS,Specified assertion matched
+T0181,Nominal,PASS,PASS,Specified assertion matched
+T0182,Nominal,PASS,PASS,Specified assertion matched
+T0183,Nominal,PASS,PASS,Specified assertion matched
+T0184,Nominal,PASS,PASS,Specified assertion matched
+T0185,Nominal,PASS,PASS,Specified assertion matched
+T0186,Nominal,PASS,PASS,Specified assertion matched
+T0187,Nominal,PASS,PASS,Specified assertion matched
+T0188,Nominal,PASS,PASS,Specified assertion matched
+T0189,Nominal,PASS,PASS,Specified assertion matched
+T0190,Nominal,PASS,PASS,Specified assertion matched
+T0191,Nominal,PASS,PASS,Specified assertion matched
+T0192,Nominal,PASS,PASS,Specified assertion matched
+T0193,Nominal,PASS,PASS,Specified assertion matched
+T0194,Nominal,PASS,PASS,Specified assertion matched
+T0195,Nominal,PASS,PASS,Specified assertion matched
+T0196,Nominal,PASS,PASS,Specified assertion matched
+T0197,Nominal,PASS,PASS,Specified assertion matched
+T0198,Nominal,PASS,PASS,Specified assertion matched
+T0199,Nominal,PASS,PASS,Specified assertion matched
+T0200,Nominal,PASS,PASS,Specified assertion matched
+T0201,Nominal,PASS,PASS,Specified assertion matched
+T0202,Nominal,PASS,PASS,Specified assertion matched
+T0203,Nominal,PASS,PASS,Specified assertion matched
+T0204,Nominal,PASS,PASS,Specified assertion matched
+T0205,Nominal,PASS,PASS,Specified assertion matched
+T0206,Nominal,PASS,PASS,Specified assertion matched
+T0207,Nominal,PASS,PASS,Specified assertion matched
+T0208,Nominal,PASS,PASS,Specified assertion matched
+T0209,Nominal,PASS,PASS,Specified assertion matched
+T0210,Nominal,PASS,PASS,Specified assertion matched
+T0211,Nominal,PASS,PASS,Specified assertion matched
+T0212,Nominal,PASS,PASS,Specified assertion matched
+T0213,Nominal,PASS,PASS,Specified assertion matched
+T0214,Nominal,PASS,PASS,Specified assertion matched
+T0215,Nominal,PASS,PASS,Specified assertion matched
+T0216,Nominal,PASS,PASS,Specified assertion matched
+T0217,Nominal,PASS,PASS,Specified assertion matched
+T0218,Nominal,PASS,PASS,Specified assertion matched
+T0219,Nominal,PASS,PASS,Specified assertion matched
+T0220,Nominal,PASS,PASS,Specified assertion matched
+T0221,Nominal,PASS,PASS,Specified assertion matched
+T0222,Nominal,PASS,PASS,Specified assertion matched
+T0223,Nominal,PASS,PASS,Specified assertion matched
+T0224,Nominal,PASS,PASS,Specified assertion matched
+T0225,Nominal,PASS,PASS,Specified assertion matched
+T0226,Nominal,PASS,PASS,Specified assertion matched
+T0227,Nominal,PASS,PASS,Specified assertion matched
+T0228,Nominal,PASS,PASS,Specified assertion matched
+T0229,Nominal,PASS,PASS,Specified assertion matched
+T0230,Nominal,PASS,PASS,Specified assertion matched
+T0231,Nominal,PASS,PASS,Specified assertion matched
+T0232,Nominal,PASS,PASS,Specified assertion matched
+T0233,Nominal,PASS,PASS,Specified assertion matched
+T0234,Nominal,PASS,PASS,Specified assertion matched
+T0235,Nominal,PASS,PASS,Specified assertion matched
+T0236,Nominal,PASS,PASS,Specified assertion matched
+T0237,Nominal,PASS,PASS,Specified assertion matched
+T0238,Nominal,PASS,PASS,Specified assertion matched
+T0239,Nominal,PASS,PASS,Specified assertion matched
+T0240,Nominal,PASS,PASS,Specified assertion matched
+T0241,Verb,PASS,PASS,Specified assertion matched
+T0242,Verb,PASS,PASS,Specified assertion matched
+T0243,Verb,PASS,PASS,Specified assertion matched
+T0244,Verb,PASS,PASS,Specified assertion matched
+T0245,Verb,PASS,PASS,Specified assertion matched
+T0246,Verb,PASS,PASS,Specified assertion matched
+T0247,Verb,PASS,PASS,Specified assertion matched
+T0248,Verb,PASS,PASS,Specified assertion matched
+T0249,Verb,PASS,PASS,Specified assertion matched
+T0250,Verb,PASS,PASS,Specified assertion matched
+T0251,Verb,PASS,PASS,Specified assertion matched
+T0252,Verb,PASS,PASS,Specified assertion matched
+T0253,Verb,PASS,PASS,Specified assertion matched
+T0254,Verb,PASS,PASS,Specified assertion matched
+T0255,Verb,PASS,PASS,Specified assertion matched
+T0256,Verb,PASS,PASS,Specified assertion matched
+T0257,Verb,PASS,PASS,Specified assertion matched
+T0258,Verb,PASS,PASS,Specified assertion matched
+T0259,Verb,PASS,PASS,Specified assertion matched
+T0260,Verb,PASS,PASS,Specified assertion matched
+T0261,Verb,PASS,PASS,Specified assertion matched
+T0262,Verb,PASS,PASS,Specified assertion matched
+T0263,Verb,PASS,PASS,Specified assertion matched
+T0264,Verb,PASS,PASS,Specified assertion matched
+T0265,Verb,PASS,PASS,Specified assertion matched
+T0266,Verb,PASS,PASS,Specified assertion matched
+T0267,Verb,PASS,PASS,Specified assertion matched
+T0268,Verb,PASS,PASS,Specified assertion matched
+T0269,Verb,PASS,PASS,Specified assertion matched
+T0270,Verb,PASS,PASS,Specified assertion matched
+T0271,Verb,PASS,PASS,Specified assertion matched
+T0272,Verb,PASS,PASS,Specified assertion matched
+T0273,Verb,PASS,PASS,Specified assertion matched
+T0274,Verb,PASS,PASS,Specified assertion matched
+T0275,Verb,PASS,PASS,Specified assertion matched
+T0276,Verb,PASS,PASS,Specified assertion matched
+T0277,Verb,PASS,PASS,Specified assertion matched
+T0278,Verb,PASS,PASS,Specified assertion matched
+T0279,Verb,PASS,PASS,Specified assertion matched
+T0280,Verb,PASS,PASS,Specified assertion matched
+T0281,Verb,PASS,PASS,Specified assertion matched
+T0282,Verb,PASS,PASS,Specified assertion matched
+T0283,Verb,PASS,PASS,Specified assertion matched
+T0284,Verb,PASS,PASS,Specified assertion matched
+T0285,Verb,PASS,PASS,Specified assertion matched
+T0286,Verb,PASS,PASS,Specified assertion matched
+T0287,Verb,PASS,PASS,Specified assertion matched
+T0288,Verb,PASS,PASS,Specified assertion matched
+T0289,Verb,MISMATCH,MISMATCH,Returned lemma differs from expected lemma
+T0290,Verb,PASS,PASS,Specified assertion matched
+T0291,Verb,PASS,PASS,Specified assertion matched
+T0292,Verb,PASS,PASS,Specified assertion matched
+T0293,Verb,MISMATCH,MISMATCH,Returned lemma differs from expected lemma
+T0294,Verb,MISMATCH,MISMATCH,Returned lemma differs from expected lemma
+T0295,Verb,PASS,PASS,Specified assertion matched
+T0296,Verb,PASS,PASS,Specified assertion matched
+T0297,Verb,PASS,PASS,Specified assertion matched
+T0298,Verb,PASS,PASS,Specified assertion matched
+T0299,Verb,PASS,PASS,Specified assertion matched
+T0300,Verb,PASS,PASS,Specified assertion matched
+T0301,Verb,FIXTURE_LIMIT,FIXTURE_LIMIT,Expected lexical frame not shown; full sense data unavailable
+T0302,Verb,FIXTURE_LIMIT,FIXTURE_LIMIT,Expected lexical frame not shown; full sense data unavailable
+T0303,Verb,FIXTURE_LIMIT,FIXTURE_LIMIT,Expected lexical frame not shown; full sense data unavailable
+T0304,Verb,FIXTURE_LIMIT,FIXTURE_LIMIT,Expected lexical frame not shown; full sense data unavailable
+T0305,Verb,FIXTURE_LIMIT,FIXTURE_LIMIT,Expected lexical frame not shown; full sense data unavailable
+T0306,Verb,FIXTURE_LIMIT,FIXTURE_LIMIT,Expected lexical frame not shown; full sense data unavailable
+T0307,Verb,FIXTURE_LIMIT,FIXTURE_LIMIT,Expected lexical frame not shown; full sense data unavailable
+T0308,Verb,FIXTURE_LIMIT,FIXTURE_LIMIT,Expected lexical frame not shown; full sense data unavailable
+T0309,Verb,FIXTURE_LIMIT,FIXTURE_LIMIT,Expected lexical frame not shown; full sense data unavailable
+T0310,Verb,FIXTURE_LIMIT,FIXTURE_LIMIT,Expected lexical frame not shown; full sense data unavailable
+T0311,Verb,FIXTURE_LIMIT,FIXTURE_LIMIT,Expected lexical frame not shown; full sense data unavailable
+T0312,Verb,FIXTURE_LIMIT,FIXTURE_LIMIT,Expected lexical frame not shown; full sense data unavailable
+T0313,Verb,FIXTURE_LIMIT,FIXTURE_LIMIT,Expected lexical frame not shown; full sense data unavailable
+T0314,Verb,FIXTURE_LIMIT,FIXTURE_LIMIT,Expected lexical frame not shown; full sense data unavailable
+T0315,Verb,FIXTURE_LIMIT,FIXTURE_LIMIT,Expected lexical frame not shown; full sense data unavailable
+T0316,Verb,FIXTURE_LIMIT,FIXTURE_LIMIT,Expected lexical frame not shown; full sense data unavailable
+T0317,Verb,FIXTURE_LIMIT,FIXTURE_LIMIT,Expected lexical frame not shown; full sense data unavailable
+T0318,Verb,FIXTURE_LIMIT,FIXTURE_LIMIT,Expected lexical frame not shown; full sense data unavailable
+T0319,Verb,FIXTURE_LIMIT,FIXTURE_LIMIT,Expected lexical frame not shown; full sense data unavailable
+T0320,Verb,FIXTURE_LIMIT,FIXTURE_LIMIT,Expected lexical frame not shown; full sense data unavailable
+T0321,Compound,PASS,PASS,Specified assertion matched
+T0322,Compound,PASS,PASS,Specified assertion matched
+T0323,Compound,PASS,PASS,Specified assertion matched
+T0324,Compound,PASS,PASS,Specified assertion matched
+T0325,Compound,PASS,PASS,Specified assertion matched
+T0326,Compound,PASS,PASS,Specified assertion matched
+T0327,Compound,PASS,PASS,Specified assertion matched
+T0328,Compound,PASS,PASS,Specified assertion matched
+T0329,Compound,PASS,PASS,Specified assertion matched
+T0330,Compound,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0331,Compound,PASS,PASS,Specified assertion matched
+T0332,Compound,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0333,Compound,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0334,Compound,PASS,PASS,Specified assertion matched
+T0335,Compound,PASS,PASS,Specified assertion matched
+T0336,Compound,PASS,PASS,Specified assertion matched
+T0337,Compound,PASS,PASS,Specified assertion matched
+T0338,Compound,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0339,Compound,PASS,PASS,Specified assertion matched
+T0340,Compound,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0341,Compound,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0342,Compound,PASS,PASS,Specified assertion matched
+T0343,Compound,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0344,Compound,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0345,Compound,PASS,PASS,Specified assertion matched
+T0346,Compound,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0347,Compound,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0348,Compound,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0349,Compound,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0350,Compound,PASS,PASS,Specified assertion matched
+T0351,Compound,PASS,PASS,Specified assertion matched
+T0352,Compound,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0353,Compound,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0354,Compound,PASS,PASS,Specified assertion matched
+T0355,Compound,PASS,PASS,Specified assertion matched
+T0356,Compound,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0357,Compound,PASS,PASS,Specified assertion matched
+T0358,Compound,PASS,PASS,Specified assertion matched
+T0359,Compound,PASS,PASS,Specified assertion matched
+T0360,Compound,PASS,PASS,Specified assertion matched
+T0361,Compound,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0362,Compound,PASS,PASS,Specified assertion matched
+T0363,Compound,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0364,Compound,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0365,Compound,PASS,PASS,Specified assertion matched
+T0366,Compound,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0367,Compound,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0368,Compound,PASS,PASS,Specified assertion matched
+T0369,Compound,PASS,PASS,Specified assertion matched
+T0370,Compound,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0371,Derivation,PASS,PASS,Specified assertion matched
+T0372,Derivation,PASS,PASS,Specified assertion matched
+T0373,Derivation,PASS,PASS,Specified assertion matched
+T0374,Derivation,PASS,PASS,Specified assertion matched
+T0375,Derivation,PASS,PASS,Specified assertion matched
+T0376,Derivation,PASS,PASS,Specified assertion matched
+T0377,Derivation,PASS,PASS,Specified assertion matched
+T0378,Derivation,PASS,PASS,Specified assertion matched
+T0379,Derivation,PASS,PASS,Specified assertion matched
+T0380,Derivation,PASS,PASS,Specified assertion matched
+T0381,Derivation,PASS,PASS,Specified assertion matched
+T0382,Derivation,PASS,PASS,Specified assertion matched
+T0383,Derivation,PASS,PASS,Specified assertion matched
+T0384,Derivation,PASS,PASS,Specified assertion matched
+T0385,Derivation,PASS,PASS,Specified assertion matched
+T0386,Derivation,PASS,PASS,Specified assertion matched
+T0387,Derivation,PASS,PASS,Specified assertion matched
+T0388,Derivation,PASS,PASS,Specified assertion matched
+T0389,Derivation,PASS,PASS,Specified assertion matched
+T0390,Derivation,PASS,PASS,Specified assertion matched
+T0391,Derivation,PASS,PASS,Specified assertion matched
+T0392,Derivation,PASS,PASS,Specified assertion matched
+T0393,Derivation,PASS,PASS,Specified assertion matched
+T0394,Derivation,PASS,PASS,Specified assertion matched
+T0395,Derivation,PASS,PASS,Specified assertion matched
+T0396,Derivation,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0397,Derivation,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0398,Derivation,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0399,Derivation,PASS,PASS,Specified assertion matched
+T0400,Derivation,PASS,PASS,Specified assertion matched
+T0401,Derivation,PASS,PASS,Specified assertion matched
+T0402,Derivation,PASS,PASS,Specified assertion matched
+T0403,Derivation,PASS,PASS,Specified assertion matched
+T0404,Derivation,PASS,PASS,Specified assertion matched
+T0405,Derivation,PASS,PASS,Specified assertion matched
+T0406,Derivation,PASS,PASS,Specified assertion matched
+T0407,Derivation,PASS,PASS,Specified assertion matched
+T0408,Derivation,PASS,PASS,Specified assertion matched
+T0409,Derivation,PASS,PASS,Specified assertion matched
+T0410,Derivation,PASS,PASS,Specified assertion matched
+T0411,Derivation,PASS,PASS,Specified assertion matched
+T0412,Derivation,PASS,PASS,Specified assertion matched
+T0413,Derivation,PASS,PASS,Specified assertion matched
+T0414,Derivation,PASS,PASS,Specified assertion matched
+T0415,Derivation,PASS,PASS,Specified assertion matched
+T0416,Derivation,PASS,PASS,Specified assertion matched
+T0417,Derivation,PASS,PASS,Specified assertion matched
+T0418,Derivation,PASS,PASS,Specified assertion matched
+T0419,Derivation,PASS,PASS,Specified assertion matched
+T0420,Derivation,PASS,PASS,Specified assertion matched
+T0421,Derivation,PASS,PASS,Specified assertion matched
+T0422,Derivation,PASS,PASS,Specified assertion matched
+T0423,Derivation,PASS,PASS,Specified assertion matched
+T0424,Derivation,PASS,PASS,Specified assertion matched
+T0425,Derivation,PASS,PASS,Specified assertion matched
+T0426,Derivation,PASS,PASS,Specified assertion matched
+T0427,Derivation,PASS,PASS,Specified assertion matched
+T0428,Derivation,PASS,PASS,Specified assertion matched
+T0429,Derivation,PASS,PASS,Specified assertion matched
+T0430,Derivation,PASS,PASS,Specified assertion matched
+T0431,Sandhi,PASS,PASS,Specified assertion matched
+T0432,Sandhi,PASS,PASS,Specified assertion matched
+T0433,Sandhi,PASS,PASS,Specified assertion matched
+T0434,Sandhi,PASS,PASS,Specified assertion matched
+T0435,Sandhi,PASS,PASS,Specified assertion matched
+T0436,Sandhi,PASS,PASS,Specified assertion matched
+T0437,Sandhi,PASS,PASS,Specified assertion matched
+T0438,Sandhi,PASS,PASS,Specified assertion matched
+T0439,Sandhi,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0440,Sandhi,PASS,PASS,Specified assertion matched
+T0441,Sandhi,PASS,PASS,Specified assertion matched
+T0442,Sandhi,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0443,Sandhi,PASS,PASS,Specified assertion matched
+T0444,Sandhi,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0445,Sandhi,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0446,Sandhi,PASS,PASS,Specified assertion matched
+T0447,Sandhi,PASS,PASS,Specified assertion matched
+T0448,Sandhi,PASS,PASS,Specified assertion matched
+T0449,Sandhi,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0450,Sandhi,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0451,Sandhi,PASS,PASS,Specified assertion matched
+T0452,Sandhi,PASS,PASS,Specified assertion matched
+T0453,Sandhi,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0454,Sandhi,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0455,Sandhi,PASS,PASS,Specified assertion matched
+T0456,Sandhi,PASS,PASS,Specified assertion matched
+T0457,Sandhi,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0458,Sandhi,PASS,PASS,Specified assertion matched
+T0459,Sandhi,PASS,PASS,Specified assertion matched
+T0460,Sandhi,PASS,PASS,Specified assertion matched
+T0461,Sandhi,PASS,PASS,Specified assertion matched
+T0462,Sandhi,PASS,PASS,Specified assertion matched
+T0463,Sandhi,PASS,PASS,Specified assertion matched
+T0464,Sandhi,PASS,PASS,Specified assertion matched
+T0465,Sandhi,PASS,PASS,Specified assertion matched
+T0466,Sandhi,PASS,PASS,Specified assertion matched
+T0467,Sandhi,PASS,PASS,Specified assertion matched
+T0468,Sandhi,PASS,PASS,Specified assertion matched
+T0469,Sandhi,PASS,PASS,Specified assertion matched
+T0470,Sandhi,PASS,PASS,Specified assertion matched
+T0471,Sandhi,PASS,PASS,Specified assertion matched
+T0472,Sandhi,PASS,PASS,Specified assertion matched
+T0473,Sandhi,PASS,PASS,Specified assertion matched
+T0474,Sandhi,PASS,PASS,Specified assertion matched
+T0475,Sandhi,PASS,PASS,Specified assertion matched
+T0476,Sandhi,PASS,PASS,Specified assertion matched
+T0477,Sandhi,PASS,PASS,Specified assertion matched
+T0478,Sandhi,PASS,PASS,Specified assertion matched
+T0479,Sandhi,PASS,PASS,Specified assertion matched
+T0480,Sandhi,PASS,PASS,Specified assertion matched
+T0481,Sandhi,PASS,PASS,Specified assertion matched
+T0482,Sandhi,PASS,PASS,Specified assertion matched
+T0483,Sandhi,PASS,PASS,Specified assertion matched
+T0484,Sandhi,PASS,PASS,Specified assertion matched
+T0485,Sandhi,PASS,PASS,Specified assertion matched
+T0486,Sandhi,PASS,PASS,Specified assertion matched
+T0487,Sandhi,PASS,PASS,Specified assertion matched
+T0488,Sandhi,PASS,PASS,Specified assertion matched
+T0489,Sandhi,PASS,PASS,Specified assertion matched
+T0490,Sandhi,PASS,PASS,Specified assertion matched
+T0491,Karak,PASS,PASS,Specified assertion matched
+T0492,Karak,PASS,PASS,Specified assertion matched
+T0493,Karak,PASS,PASS,Specified assertion matched
+T0494,Karak,PASS,PASS,Specified assertion matched
+T0495,Karak,PASS,PASS,Specified assertion matched
+T0496,Karak,PASS,PASS,Specified assertion matched
+T0497,Karak,PASS,PASS,Specified assertion matched
+T0498,Karak,PASS,PASS,Specified assertion matched
+T0499,Karak,PASS,PASS,Specified assertion matched
+T0500,Karak,PASS,PASS,Specified assertion matched
+T0501,Karak,PASS,PASS,Specified assertion matched
+T0502,Karak,PASS,PASS,Specified assertion matched
+T0503,Karak,PASS,PASS,Specified assertion matched
+T0504,Karak,PASS,PASS,Specified assertion matched
+T0505,Karak,PASS,PASS,Specified assertion matched
+T0506,Karak,PASS,PASS,Specified assertion matched
+T0507,Karak,PASS,PASS,Specified assertion matched
+T0508,Karak,PASS,PASS,Specified assertion matched
+T0509,Karak,PASS,PASS,Specified assertion matched
+T0510,Karak,PASS,PASS,Specified assertion matched
+T0511,Karak,PASS,PASS,Specified assertion matched
+T0512,Karak,PASS,PASS,Specified assertion matched
+T0513,Karak,PASS,PASS,Specified assertion matched
+T0514,Karak,PASS,PASS,Specified assertion matched
+T0515,Karak,PASS,PASS,Specified assertion matched
+T0516,Karak,PASS,PASS,Specified assertion matched
+T0517,Karak,PASS,PASS,Specified assertion matched
+T0518,Karak,PASS,PASS,Specified assertion matched
+T0519,Karak,PASS,PASS,Specified assertion matched
+T0520,Karak,PASS,PASS,Specified assertion matched
+T0521,Karak,PASS,PASS,Specified assertion matched
+T0522,Karak,PASS,PASS,Specified assertion matched
+T0523,Karak,PASS,PASS,Specified assertion matched
+T0524,Karak,PASS,PASS,Specified assertion matched
+T0525,Karak,PASS,PASS,Specified assertion matched
+T0526,Karak,PASS,PASS,Specified assertion matched
+T0527,Karak,PASS,PASS,Specified assertion matched
+T0528,Karak,PASS,PASS,Specified assertion matched
+T0529,Karak,PASS,PASS,Specified assertion matched
+T0530,Karak,PASS,PASS,Specified assertion matched
+T0531,Karak,PASS,PASS,Specified assertion matched
+T0532,Karak,PASS,PASS,Specified assertion matched
+T0533,Karak,PASS,PASS,Specified assertion matched
+T0534,Karak,PASS,PASS,Specified assertion matched
+T0535,Karak,PASS,PASS,Specified assertion matched
+T0536,Karak,PASS,PASS,Specified assertion matched
+T0537,Karak,PASS,PASS,Specified assertion matched
+T0538,Karak,PASS,PASS,Specified assertion matched
+T0539,Karak,MISMATCH,MISMATCH,Expected assertion not located in fresh output
+T0540,Karak,PASS,PASS,Specified assertion matched
+T0541,Karak,PASS,PASS,Specified assertion matched
+T0542,Karak,PASS,PASS,Specified assertion matched
+T0543,Karak,PASS,PASS,Specified assertion matched
+T0544,Karak,PASS,PASS,Specified assertion matched
+T0545,Karak,PASS,PASS,Specified assertion matched
+T0546,Karak,PASS,PASS,Specified assertion matched
+T0547,Karak,PASS,PASS,Specified assertion matched
+T0548,Karak,PASS,PASS,Specified assertion matched
+T0549,Karak,MISMATCH,MISMATCH,Expected assertion not located in fresh output
+T0550,Karak,PASS,PASS,Specified assertion matched
+T0551,Phrase,PASS,PASS,Specified assertion matched
+T0552,Phrase,PASS,PASS,Specified assertion matched
+T0553,Phrase,PASS,PASS,Specified assertion matched
+T0554,Phrase,PASS,PASS,Specified assertion matched
+T0555,Phrase,PASS,PASS,Specified assertion matched
+T0556,Phrase,PASS,PASS,Specified assertion matched
+T0557,Phrase,PASS,PASS,Specified assertion matched
+T0558,Phrase,PASS,PASS,Specified assertion matched
+T0559,Phrase,PASS,PASS,Specified assertion matched
+T0560,Phrase,PASS,PASS,Specified assertion matched
+T0561,Phrase,PASS,PASS,Specified assertion matched
+T0562,Phrase,PASS,PASS,Specified assertion matched
+T0563,Phrase,PASS,PASS,Specified assertion matched
+T0564,Phrase,PASS,PASS,Specified assertion matched
+T0565,Phrase,PASS,PASS,Specified assertion matched
+T0566,Phrase,PASS,PASS,Specified assertion matched
+T0567,Phrase,PASS,PASS,Specified assertion matched
+T0568,Phrase,PASS,PASS,Specified assertion matched
+T0569,Phrase,PASS,PASS,Specified assertion matched
+T0570,Phrase,PASS,PASS,Specified assertion matched
+T0571,Phrase,PASS,PASS,Specified assertion matched
+T0572,Phrase,PASS,PASS,Specified assertion matched
+T0573,Phrase,PASS,PASS,Specified assertion matched
+T0574,Phrase,PASS,PASS,Specified assertion matched
+T0575,Phrase,PASS,PASS,Specified assertion matched
+T0576,Phrase,PASS,PASS,Specified assertion matched
+T0577,Phrase,PASS,PASS,Specified assertion matched
+T0578,Phrase,PASS,PASS,Specified assertion matched
+T0579,Phrase,PASS,PASS,Specified assertion matched
+T0580,Phrase,PASS,PASS,Specified assertion matched
+T0581,Phrase,PASS,PASS,Specified assertion matched
+T0582,Phrase,PASS,PASS,Specified assertion matched
+T0583,Phrase,PASS,PASS,Specified assertion matched
+T0584,Phrase,PASS,PASS,Specified assertion matched
+T0585,Phrase,PASS,PASS,Specified assertion matched
+T0586,Phrase,PASS,PASS,Specified assertion matched
+T0587,Phrase,PASS,PASS,Specified assertion matched
+T0588,Phrase,PASS,PASS,Specified assertion matched
+T0589,Phrase,PASS,PASS,Specified assertion matched
+T0590,Phrase,PASS,PASS,Specified assertion matched
+T0591,Phrase,PASS,PASS,Specified assertion matched
+T0592,Phrase,PASS,PASS,Specified assertion matched
+T0593,Phrase,PASS,PASS,Specified assertion matched
+T0594,Phrase,PASS,PASS,Specified assertion matched
+T0595,Phrase,PASS,PASS,Specified assertion matched
+T0596,Phrase,PASS,PASS,Specified assertion matched
+T0597,Phrase,PASS,PASS,Specified assertion matched
+T0598,Phrase,PASS,PASS,Specified assertion matched
+T0599,Phrase,PASS,PASS,Specified assertion matched
+T0600,Phrase,PASS,PASS,Specified assertion matched
+T0601,Phrase,PASS,PASS,Specified assertion matched
+T0602,Phrase,PASS,PASS,Specified assertion matched
+T0603,Phrase,PASS,PASS,Specified assertion matched
+T0604,Phrase,PASS,PASS,Specified assertion matched
+T0605,Phrase,PASS,PASS,Specified assertion matched
+T0606,Phrase,PASS,PASS,Specified assertion matched
+T0607,Phrase,PASS,PASS,Specified assertion matched
+T0608,Phrase,PASS,PASS,Specified assertion matched
+T0609,Phrase,PASS,PASS,Specified assertion matched
+T0610,Phrase,PASS,PASS,Specified assertion matched
+T0611,Sentence,PASS,PASS,Specified assertion matched
+T0612,Sentence,PASS,PASS,Specified assertion matched
+T0613,Sentence,PASS,PASS,Specified assertion matched
+T0614,Sentence,PASS,PASS,Specified assertion matched
+T0615,Sentence,PASS,PASS,Specified assertion matched
+T0616,Sentence,PASS,PASS,Specified assertion matched
+T0617,Sentence,PASS,PASS,Specified assertion matched
+T0618,Sentence,PASS,PASS,Specified assertion matched
+T0619,Sentence,PASS,PASS,Specified assertion matched
+T0620,Sentence,PASS,PASS,Specified assertion matched
+T0621,Sentence,PASS,PASS,Specified assertion matched
+T0622,Sentence,PASS,PASS,Specified assertion matched
+T0623,Sentence,PASS,PASS,Specified assertion matched
+T0624,Sentence,PASS,PASS,Specified assertion matched
+T0625,Sentence,PASS,PASS,Specified assertion matched
+T0626,Sentence,PASS,PASS,Specified assertion matched
+T0627,Sentence,PASS,PASS,Specified assertion matched
+T0628,Sentence,PASS,PASS,Specified assertion matched
+T0629,Sentence,PASS,PASS,Specified assertion matched
+T0630,Sentence,PASS,PASS,Specified assertion matched
+T0631,Sentence,PASS,PASS,Specified assertion matched
+T0632,Sentence,PASS,PASS,Specified assertion matched
+T0633,Sentence,PASS,PASS,Specified assertion matched
+T0634,Sentence,PASS,PASS,Specified assertion matched
+T0635,Sentence,PASS,PASS,Specified assertion matched
+T0636,Sentence,PASS,PASS,Specified assertion matched
+T0637,Sentence,PASS,PASS,Specified assertion matched
+T0638,Sentence,PASS,PASS,Specified assertion matched
+T0639,Sentence,PASS,PASS,Specified assertion matched
+T0640,Sentence,PASS,PASS,Specified assertion matched
+T0641,Sentence,PASS,PASS,Specified assertion matched
+T0642,Sentence,PASS,PASS,Specified assertion matched
+T0643,Sentence,PASS,PASS,Specified assertion matched
+T0644,Sentence,PASS,PASS,Specified assertion matched
+T0645,Sentence,PASS,PASS,Specified assertion matched
+T0646,Sentence,PASS,PASS,Specified assertion matched
+T0647,Sentence,PASS,PASS,Specified assertion matched
+T0648,Sentence,PASS,PASS,Specified assertion matched
+T0649,Sentence,PASS,PASS,Specified assertion matched
+T0650,Sentence,PASS,PASS,Specified assertion matched
+T0651,Sentence,PASS,PASS,Specified assertion matched
+T0652,Sentence,PASS,PASS,Specified assertion matched
+T0653,Sentence,PASS,PASS,Specified assertion matched
+T0654,Sentence,PASS,PASS,Specified assertion matched
+T0655,Sentence,PASS,PASS,Specified assertion matched
+T0656,Sentence,PASS,PASS,Specified assertion matched
+T0657,Sentence,PASS,PASS,Specified assertion matched
+T0658,Sentence,PASS,PASS,Specified assertion matched
+T0659,Sentence,MISMATCH,MISMATCH,Expected assertion not located in fresh output
+T0660,Sentence,PASS,PASS,Specified assertion matched
+T0661,Sentence,PASS,PASS,Specified assertion matched
+T0662,Sentence,PASS,PASS,Specified assertion matched
+T0663,Sentence,PASS,PASS,Specified assertion matched
+T0664,Sentence,PASS,PASS,Specified assertion matched
+T0665,Sentence,PASS,PASS,Specified assertion matched
+T0666,Sentence,PASS,PASS,Specified assertion matched
+T0667,Sentence,PASS,PASS,Specified assertion matched
+T0668,Sentence,PASS,PASS,Specified assertion matched
+T0669,Sentence,MISMATCH,MISMATCH,Expected assertion not located in fresh output
+T0670,Sentence,PASS,PASS,Specified assertion matched
+T0671,Syntax,PASS,PASS,Specified assertion matched
+T0672,Syntax,PASS,PASS,Specified assertion matched
+T0673,Syntax,PASS,PASS,Specified assertion matched
+T0674,Syntax,PASS,PASS,Specified assertion matched
+T0675,Syntax,PASS,PASS,Specified assertion matched
+T0676,Syntax,PASS,PASS,Specified assertion matched
+T0677,Syntax,PASS,PASS,Specified assertion matched
+T0678,Syntax,PASS,PASS,Specified assertion matched
+T0679,Syntax,PASS,PASS,Specified assertion matched
+T0680,Syntax,PASS,PASS,Specified assertion matched
+T0681,Syntax,PASS,PASS,Specified assertion matched
+T0682,Syntax,PASS,PASS,Specified assertion matched
+T0683,Syntax,PASS,PASS,Specified assertion matched
+T0684,Syntax,PASS,PASS,Specified assertion matched
+T0685,Syntax,PASS,PASS,Specified assertion matched
+T0686,Syntax,PASS,PASS,Specified assertion matched
+T0687,Syntax,PASS,PASS,Specified assertion matched
+T0688,Syntax,PASS,PASS,Specified assertion matched
+T0689,Syntax,PASS,PASS,Specified assertion matched
+T0690,Syntax,PASS,PASS,Specified assertion matched
+T0691,Syntax,PASS,PASS,Specified assertion matched
+T0692,Syntax,PASS,PASS,Specified assertion matched
+T0693,Syntax,PASS,PASS,Specified assertion matched
+T0694,Syntax,PASS,PASS,Specified assertion matched
+T0695,Syntax,PASS,PASS,Specified assertion matched
+T0696,Syntax,PASS,PASS,Specified assertion matched
+T0697,Syntax,PASS,PASS,Specified assertion matched
+T0698,Syntax,PASS,PASS,Specified assertion matched
+T0699,Syntax,PASS,PASS,Specified assertion matched
+T0700,Syntax,PASS,PASS,Specified assertion matched
+T0701,Syntax,PASS,PASS,Specified assertion matched
+T0702,Syntax,PASS,PASS,Specified assertion matched
+T0703,Syntax,PASS,PASS,Specified assertion matched
+T0704,Syntax,PASS,PASS,Specified assertion matched
+T0705,Syntax,PASS,PASS,Specified assertion matched
+T0706,Syntax,PASS,PASS,Specified assertion matched
+T0707,Syntax,PASS,PASS,Specified assertion matched
+T0708,Syntax,PASS,PASS,Specified assertion matched
+T0709,Syntax,PASS,PASS,Specified assertion matched
+T0710,Syntax,PASS,PASS,Specified assertion matched
+T0711,Syntax,PASS,PASS,Specified assertion matched
+T0712,Syntax,PASS,PASS,Specified assertion matched
+T0713,Syntax,PASS,PASS,Specified assertion matched
+T0714,Syntax,PASS,PASS,Specified assertion matched
+T0715,Syntax,PASS,PASS,Specified assertion matched
+T0716,Syntax,PASS,PASS,Specified assertion matched
+T0717,Syntax,PASS,PASS,Specified assertion matched
+T0718,Syntax,PASS,PASS,Specified assertion matched
+T0719,Syntax,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0720,Syntax,PASS,PASS,Specified assertion matched
+T0721,Syntax,PASS,PASS,Specified assertion matched
+T0722,Syntax,PASS,PASS,Specified assertion matched
+T0723,Syntax,PASS,PASS,Specified assertion matched
+T0724,Syntax,PASS,PASS,Specified assertion matched
+T0725,Syntax,PASS,PASS,Specified assertion matched
+T0726,Syntax,PASS,PASS,Specified assertion matched
+T0727,Syntax,PASS,PASS,Specified assertion matched
+T0728,Syntax,PASS,PASS,Specified assertion matched
+T0729,Syntax,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0730,Syntax,PASS,PASS,Specified assertion matched
+T0731,Syntax,PASS,PASS,Specified assertion matched
+T0732,Syntax,PASS,PASS,Specified assertion matched
+T0733,Syntax,PASS,PASS,Specified assertion matched
+T0734,Syntax,PASS,PASS,Specified assertion matched
+T0735,Syntax,PASS,PASS,Specified assertion matched
+T0736,Syntax,PASS,PASS,Specified assertion matched
+T0737,Syntax,PASS,PASS,Specified assertion matched
+T0738,Syntax,PASS,PASS,Specified assertion matched
+T0739,Syntax,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0740,Syntax,PASS,PASS,Specified assertion matched
+T0741,Syntax,PASS,PASS,Specified assertion matched
+T0742,Syntax,PASS,PASS,Specified assertion matched
+T0743,Syntax,PASS,PASS,Specified assertion matched
+T0744,Syntax,PASS,PASS,Specified assertion matched
+T0745,Syntax,PASS,PASS,Specified assertion matched
+T0746,Syntax,PASS,PASS,Specified assertion matched
+T0747,Syntax,PASS,PASS,Specified assertion matched
+T0748,Syntax,PASS,PASS,Specified assertion matched
+T0749,Syntax,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0750,Syntax,PASS,PASS,Specified assertion matched
+T0751,Semantic parser,PASS,PASS,Specified assertion matched
+T0752,Semantic parser,PASS,PASS,Specified assertion matched
+T0753,Semantic parser,PASS,PASS,Specified assertion matched
+T0754,Semantic parser,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0755,Semantic parser,PASS,PASS,Specified assertion matched
+T0756,Semantic parser,PASS,PASS,Specified assertion matched
+T0757,Semantic parser,PASS,PASS,Specified assertion matched
+T0758,Semantic parser,PASS,PASS,Specified assertion matched
+T0759,Semantic parser,PASS,PASS,Specified assertion matched
+T0760,Semantic parser,PASS,PASS,Specified assertion matched
+T0761,Semantic parser,PASS,PASS,Specified assertion matched
+T0762,Semantic parser,PASS,PASS,Specified assertion matched
+T0763,Semantic parser,PASS,PASS,Specified assertion matched
+T0764,Semantic parser,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0765,Semantic parser,PASS,PASS,Specified assertion matched
+T0766,Semantic parser,PASS,PASS,Specified assertion matched
+T0767,Semantic parser,PASS,PASS,Specified assertion matched
+T0768,Semantic parser,PASS,PASS,Specified assertion matched
+T0769,Semantic parser,PASS,PASS,Specified assertion matched
+T0770,Semantic parser,PASS,PASS,Specified assertion matched
+T0771,Semantic parser,PASS,PASS,Specified assertion matched
+T0772,Semantic parser,PASS,PASS,Specified assertion matched
+T0773,Semantic parser,PASS,PASS,Specified assertion matched
+T0774,Semantic parser,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0775,Semantic parser,PASS,PASS,Specified assertion matched
+T0776,Semantic parser,PASS,PASS,Specified assertion matched
+T0777,Semantic parser,PASS,PASS,Specified assertion matched
+T0778,Semantic parser,PASS,PASS,Specified assertion matched
+T0779,Semantic parser,PASS,PASS,Specified assertion matched
+T0780,Semantic parser,PASS,PASS,Specified assertion matched
+T0781,Semantic parser,PASS,PASS,Specified assertion matched
+T0782,Semantic parser,PASS,PASS,Specified assertion matched
+T0783,Semantic parser,PASS,PASS,Specified assertion matched
+T0784,Semantic parser,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0785,Semantic parser,PASS,PASS,Specified assertion matched
+T0786,Semantic parser,PASS,PASS,Specified assertion matched
+T0787,Semantic parser,PASS,PASS,Specified assertion matched
+T0788,Semantic parser,PASS,PASS,Specified assertion matched
+T0789,Semantic parser,PASS,PASS,Specified assertion matched
+T0790,Semantic parser,PASS,PASS,Specified assertion matched
+T0791,Semantic parser,PASS,PASS,Specified assertion matched
+T0792,Semantic parser,PASS,PASS,Specified assertion matched
+T0793,Semantic parser,PASS,PASS,Specified assertion matched
+T0794,Semantic parser,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0795,Semantic parser,PASS,PASS,Specified assertion matched
+T0796,Semantic parser,PASS,PASS,Specified assertion matched
+T0797,Semantic parser,PASS,PASS,Specified assertion matched
+T0798,Semantic parser,PASS,PASS,Specified assertion matched
+T0799,Semantic parser,MISMATCH,MISMATCH,Expected assertion not located in fresh output
+T0800,Semantic parser,PASS,PASS,Specified assertion matched
+T0801,Semantic parser,PASS,PASS,Specified assertion matched
+T0802,Semantic parser,PASS,PASS,Specified assertion matched
+T0803,Semantic parser,PASS,PASS,Specified assertion matched
+T0804,Semantic parser,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0805,Semantic parser,PASS,PASS,Specified assertion matched
+T0806,Semantic parser,PASS,PASS,Specified assertion matched
+T0807,Semantic parser,PASS,PASS,Specified assertion matched
+T0808,Semantic parser,PASS,PASS,Specified assertion matched
+T0809,Semantic parser,MISMATCH,MISMATCH,Expected assertion not located in fresh output
+T0810,Semantic parser,PASS,PASS,Specified assertion matched
+T0811,Semantic parser,PASS,PASS,Specified assertion matched
+T0812,Semantic parser,PASS,PASS,Specified assertion matched
+T0813,Semantic parser,PASS,PASS,Specified assertion matched
+T0814,Semantic parser,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0815,Semantic parser,PASS,PASS,Specified assertion matched
+T0816,Semantic parser,PASS,PASS,Specified assertion matched
+T0817,Semantic parser,PASS,PASS,Specified assertion matched
+T0818,Semantic parser,PASS,PASS,Specified assertion matched
+T0819,Semantic parser,MISMATCH,MISMATCH,Expected assertion not located in fresh output
+T0820,Semantic parser,PASS,PASS,Specified assertion matched
+T0821,Semantic parser,PASS,PASS,Specified assertion matched
+T0822,Semantic parser,PASS,PASS,Specified assertion matched
+T0823,Semantic parser,PASS,PASS,Specified assertion matched
+T0824,Semantic parser,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0825,Semantic parser,PASS,PASS,Specified assertion matched
+T0826,Semantic parser,PASS,PASS,Specified assertion matched
+T0827,Semantic parser,PASS,PASS,Specified assertion matched
+T0828,Semantic parser,PASS,PASS,Specified assertion matched
+T0829,Semantic parser,MISMATCH,MISMATCH,Expected assertion not located in fresh output
+T0830,Semantic parser,PASS,PASS,Specified assertion matched
+T0831,Semantic lab,PASS,PASS,Specified assertion matched
+T0832,Semantic lab,PASS,PASS,Specified assertion matched
+T0833,Semantic lab,PASS,PASS,Specified assertion matched
+T0834,Semantic lab,PASS,PASS,Specified assertion matched
+T0835,Semantic lab,PASS,PASS,Specified assertion matched
+T0836,Semantic lab,PASS,PASS,Specified assertion matched
+T0837,Semantic lab,PASS,PASS,Specified assertion matched
+T0838,Semantic lab,PASS,PASS,Specified assertion matched
+T0839,Semantic lab,PASS,PASS,Specified assertion matched
+T0840,Semantic lab,PASS,PASS,Specified assertion matched
+T0841,Semantic lab,PASS,PASS,Specified assertion matched
+T0842,Semantic lab,PASS,PASS,Specified assertion matched
+T0843,Semantic lab,PASS,PASS,Specified assertion matched
+T0844,Semantic lab,PASS,PASS,Specified assertion matched
+T0845,Semantic lab,PASS,PASS,Specified assertion matched
+T0846,Semantic lab,PASS,PASS,Specified assertion matched
+T0847,Semantic lab,PASS,PASS,Specified assertion matched
+T0848,Semantic lab,PASS,PASS,Specified assertion matched
+T0849,Semantic lab,PASS,PASS,Specified assertion matched
+T0850,Semantic lab,PASS,PASS,Specified assertion matched
+T0851,Semantic lab,PASS,PASS,Specified assertion matched
+T0852,Semantic lab,PASS,PASS,Specified assertion matched
+T0853,Semantic lab,PASS,PASS,Specified assertion matched
+T0854,Semantic lab,PASS,PASS,Specified assertion matched
+T0855,Semantic lab,PASS,PASS,Specified assertion matched
+T0856,Semantic lab,PASS,PASS,Specified assertion matched
+T0857,Semantic lab,PASS,PASS,Specified assertion matched
+T0858,Semantic lab,PASS,PASS,Specified assertion matched
+T0859,Semantic lab,PASS,PASS,Specified assertion matched
+T0860,Semantic lab,PASS,PASS,Specified assertion matched
+T0861,Semantic lab,PASS,PASS,Specified assertion matched
+T0862,Semantic lab,PASS,PASS,Specified assertion matched
+T0863,Semantic lab,PASS,PASS,Specified assertion matched
+T0864,Semantic lab,PASS,PASS,Specified assertion matched
+T0865,Semantic lab,PASS,PASS,Specified assertion matched
+T0866,Semantic lab,PASS,PASS,Specified assertion matched
+T0867,Semantic lab,PASS,PASS,Specified assertion matched
+T0868,Semantic lab,PASS,PASS,Specified assertion matched
+T0869,Semantic lab,PASS,PASS,Specified assertion matched
+T0870,Semantic lab,PASS,PASS,Specified assertion matched
+T0871,Semantic lab,PASS,PASS,Specified assertion matched
+T0872,Semantic lab,PASS,PASS,Specified assertion matched
+T0873,Semantic lab,PASS,PASS,Specified assertion matched
+T0874,Semantic lab,PASS,PASS,Specified assertion matched
+T0875,Semantic lab,PASS,PASS,Specified assertion matched
+T0876,Semantic lab,PASS,PASS,Specified assertion matched
+T0877,Semantic lab,PASS,PASS,Specified assertion matched
+T0878,Semantic lab,PASS,PASS,Specified assertion matched
+T0879,Semantic lab,PASS,PASS,Specified assertion matched
+T0880,Semantic lab,PASS,PASS,Specified assertion matched
+T0881,Semantic lab,PASS,PASS,Specified assertion matched
+T0882,Semantic lab,PASS,PASS,Specified assertion matched
+T0883,Semantic lab,PASS,PASS,Specified assertion matched
+T0884,Semantic lab,PASS,PASS,Specified assertion matched
+T0885,Semantic lab,PASS,PASS,Specified assertion matched
+T0886,Semantic lab,PASS,PASS,Specified assertion matched
+T0887,Semantic lab,PASS,PASS,Specified assertion matched
+T0888,Semantic lab,PASS,PASS,Specified assertion matched
+T0889,Semantic lab,PASS,PASS,Specified assertion matched
+T0890,Semantic lab,PASS,PASS,Specified assertion matched
+T0891,Pragmatics,PASS,PASS,Specified assertion matched
+T0892,Pragmatics,PASS,PASS,Specified assertion matched
+T0893,Pragmatics,PASS,PASS,Specified assertion matched
+T0894,Pragmatics,PASS,PASS,Specified assertion matched
+T0895,Pragmatics,PASS,PASS,Specified assertion matched
+T0896,Pragmatics,PASS,PASS,Specified assertion matched
+T0897,Pragmatics,PASS,PASS,Specified assertion matched
+T0898,Pragmatics,PASS,PASS,Specified assertion matched
+T0899,Pragmatics,PASS,PASS,Specified assertion matched
+T0900,Pragmatics,PASS,PASS,Specified assertion matched
+T0901,Pragmatics,PASS,PASS,Specified assertion matched
+T0902,Pragmatics,PASS,PASS,Specified assertion matched
+T0903,Pragmatics,PASS,PASS,Specified assertion matched
+T0904,Pragmatics,PASS,PASS,Specified assertion matched
+T0905,Pragmatics,PASS,PASS,Specified assertion matched
+T0906,Pragmatics,PASS,PASS,Specified assertion matched
+T0907,Pragmatics,PASS,PASS,Specified assertion matched
+T0908,Pragmatics,PASS,PASS,Specified assertion matched
+T0909,Pragmatics,PASS,PASS,Specified assertion matched
+T0910,Pragmatics,PASS,PASS,Specified assertion matched
+T0911,Pragmatics,PASS,PASS,Specified assertion matched
+T0912,Pragmatics,PASS,PASS,Specified assertion matched
+T0913,Pragmatics,PASS,PASS,Specified assertion matched
+T0914,Pragmatics,PASS,PASS,Specified assertion matched
+T0915,Pragmatics,PASS,PASS,Specified assertion matched
+T0916,Pragmatics,PASS,PASS,Specified assertion matched
+T0917,Pragmatics,PASS,PASS,Specified assertion matched
+T0918,Pragmatics,PASS,PASS,Specified assertion matched
+T0919,Pragmatics,PASS,PASS,Specified assertion matched
+T0920,Pragmatics,PASS,PASS,Specified assertion matched
+T0921,Pragmatics,PASS,PASS,Specified assertion matched
+T0922,Pragmatics,PASS,PASS,Specified assertion matched
+T0923,Pragmatics,PASS,PASS,Specified assertion matched
+T0924,Pragmatics,PASS,PASS,Specified assertion matched
+T0925,Pragmatics,PASS,PASS,Specified assertion matched
+T0926,Pragmatics,PASS,PASS,Specified assertion matched
+T0927,Pragmatics,PASS,PASS,Specified assertion matched
+T0928,Pragmatics,PASS,PASS,Specified assertion matched
+T0929,Pragmatics,PASS,PASS,Specified assertion matched
+T0930,Pragmatics,PASS,PASS,Specified assertion matched
+T0931,Pragmatics,PASS,PASS,Specified assertion matched
+T0932,Pragmatics,PASS,PASS,Specified assertion matched
+T0933,Pragmatics,PASS,PASS,Specified assertion matched
+T0934,Pragmatics,PASS,PASS,Specified assertion matched
+T0935,Pragmatics,PASS,PASS,Specified assertion matched
+T0936,Pragmatics,PASS,PASS,Specified assertion matched
+T0937,Pragmatics,PASS,PASS,Specified assertion matched
+T0938,Pragmatics,PASS,PASS,Specified assertion matched
+T0939,Pragmatics,PASS,PASS,Specified assertion matched
+T0940,Pragmatics,PASS,PASS,Specified assertion matched
+T0941,Pragmatics,PASS,PASS,Specified assertion matched
+T0942,Pragmatics,PASS,PASS,Specified assertion matched
+T0943,Pragmatics,PASS,PASS,Specified assertion matched
+T0944,Pragmatics,PASS,PASS,Specified assertion matched
+T0945,Pragmatics,PASS,PASS,Specified assertion matched
+T0946,Pragmatics,PASS,PASS,Specified assertion matched
+T0947,Pragmatics,PASS,PASS,Specified assertion matched
+T0948,Pragmatics,PASS,PASS,Specified assertion matched
+T0949,Pragmatics,PASS,PASS,Specified assertion matched
+T0950,Pragmatics,PASS,PASS,Specified assertion matched
+T0951,Bodhi,PASS,PASS,Specified assertion matched
+T0952,Bodhi,PASS,PASS,Specified assertion matched
+T0953,Bodhi,PASS,PASS,Specified assertion matched
+T0954,Bodhi,PASS,PASS,Specified assertion matched
+T0955,Bodhi,PASS,PASS,Specified assertion matched
+T0956,Bodhi,PASS,PASS,Specified assertion matched
+T0957,Bodhi,PASS,PASS,Specified assertion matched
+T0958,Bodhi,PASS,PASS,Specified assertion matched
+T0959,Bodhi,PASS,PASS,Specified assertion matched
+T0960,Bodhi,PASS,PASS,Specified assertion matched
+T0961,Bodhi,PASS,PASS,Specified assertion matched
+T0962,Bodhi,PASS,PASS,Specified assertion matched
+T0963,Bodhi,PASS,PASS,Specified assertion matched
+T0964,Bodhi,PASS,PASS,Specified assertion matched
+T0965,Bodhi,PASS,PASS,Specified assertion matched
+T0966,Bodhi,PASS,PASS,Specified assertion matched
+T0967,Bodhi,PASS,PASS,Specified assertion matched
+T0968,Bodhi,UNRESOLVED,UNRESOLVED,Assertion absent; output includes uncertainty/no-match notice (may also contain partial results)
+T0969,Bodhi,PASS,PASS,Specified assertion matched
+T0970,Bodhi,PASS,PASS,Specified assertion matched
+T0971,Bodhi,PASS,PASS,Specified assertion matched
+T0972,Bodhi,PASS,PASS,Specified assertion matched
+T0973,Bodhi,PASS,PASS,Specified assertion matched
+T0974,Bodhi,PASS,PASS,Specified assertion matched
+T0975,Bodhi,PASS,PASS,Specified assertion matched
+T0976,Bodhi,PASS,PASS,Specified assertion matched
+T0977,Bodhi,PASS,PASS,Specified assertion matched
+T0978,Bodhi,PASS,PASS,Specified assertion matched
+T0979,Bodhi,PASS,PASS,Specified assertion matched
+T0980,Bodhi,PASS,PASS,Specified assertion matched
+T0981,Bodhi,PASS,PASS,Specified assertion matched
+T0982,Bodhi,PASS,PASS,Specified assertion matched
+T0983,Bodhi,PASS,PASS,Specified assertion matched
+T0984,Bodhi,PASS,PASS,Specified assertion matched
+T0985,Bodhi,PASS,PASS,Specified assertion matched
+T0986,Bodhi,PASS,PASS,Specified assertion matched
+T0987,Bodhi,PASS,PASS,Specified assertion matched
+T0988,Bodhi,PASS,PASS,Specified assertion matched
+T0989,Bodhi,PASS,PASS,Specified assertion matched
+T0990,Bodhi,PASS,PASS,Specified assertion matched
+T0991,Bodhi,PASS,PASS,Specified assertion matched
+T0992,Bodhi,PASS,PASS,Specified assertion matched
+T0993,Bodhi,PASS,PASS,Specified assertion matched
+T0994,Bodhi,PASS,PASS,Specified assertion matched
+T0995,Bodhi,PASS,PASS,Specified assertion matched
+T0996,Bodhi,PASS,PASS,Specified assertion matched
+T0997,Bodhi,PASS,PASS,Specified assertion matched
+T0998,Bodhi,PASS,PASS,Specified assertion matched
+T0999,Bodhi,PASS,PASS,Specified assertion matched
+T1000,Bodhi,PASS,PASS,Specified assertion matched

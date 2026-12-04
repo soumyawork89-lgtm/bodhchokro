@@ -1,754 +1,746 @@
 [
   {
-    "name": "Default mode",
+    "name": "POS এবং",
     "passed": true,
-    "observed": "noun"
+    "observed": "CCONJ"
   },
   {
-    "name": "noun ভীষণ ঠান্ডা",
+    "name": "Constrained rank এবং",
+    "passed": true,
+    "observed": "CCONJ"
+  },
+  {
+    "name": "No nominal analysis এবং",
+    "passed": true,
+    "observed": "nominal/adjective APIs and generation"
+  },
+  {
+    "name": "noun UI এবং",
+    "passed": true,
+    "observed": "Head: —\n\nCoordinating conjunction / সমন্বয়ী যোজক · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "adjective UI এবং",
+    "passed": true,
+    "observed": "Head: —\n\nCoordinating conjunction / সমন্বয়ী যোজক · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "modifiers-v62 UI এবং",
+    "passed": true,
+    "observed": "Head: —\n\nCoordinating conjunction / সমন্বয়ী যোজক · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "POS কিন্তু",
+    "passed": true,
+    "observed": "CCONJ"
+  },
+  {
+    "name": "Constrained rank কিন্তু",
+    "passed": true,
+    "observed": "CCONJ"
+  },
+  {
+    "name": "No nominal analysis কিন্তু",
+    "passed": true,
+    "observed": "nominal/adjective APIs and generation"
+  },
+  {
+    "name": "noun UI কিন্তু",
+    "passed": true,
+    "observed": "Head: —\n\nCoordinating conjunction / সমন্বয়ী যোজক · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "adjective UI কিন্তু",
+    "passed": true,
+    "observed": "Head: —\n\nCoordinating conjunction / সমন্বয়ী যোজক · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "modifiers-v62 UI কিন্তু",
+    "passed": true,
+    "observed": "Head: —\n\nCoordinating conjunction / সমন্বয়ী যোজক · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "POS অথবা",
+    "passed": true,
+    "observed": "CCONJ"
+  },
+  {
+    "name": "Constrained rank অথবা",
+    "passed": true,
+    "observed": "CCONJ"
+  },
+  {
+    "name": "No nominal analysis অথবা",
+    "passed": true,
+    "observed": "nominal/adjective APIs and generation"
+  },
+  {
+    "name": "noun UI অথবা",
+    "passed": true,
+    "observed": "Head: —\n\nCoordinating conjunction / সমন্বয়ী যোজক · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "adjective UI অথবা",
+    "passed": true,
+    "observed": "Head: —\n\nCoordinating conjunction / সমন্বয়ী যোজক · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "modifiers-v62 UI অথবা",
+    "passed": true,
+    "observed": "Head: —\n\nCoordinating conjunction / সমন্বয়ী যোজক · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "POS কিংবা",
+    "passed": true,
+    "observed": "CCONJ"
+  },
+  {
+    "name": "Constrained rank কিংবা",
+    "passed": true,
+    "observed": "CCONJ"
+  },
+  {
+    "name": "No nominal analysis কিংবা",
+    "passed": true,
+    "observed": "nominal/adjective APIs and generation"
+  },
+  {
+    "name": "noun UI কিংবা",
+    "passed": true,
+    "observed": "Head: —\n\nCoordinating conjunction / সমন্বয়ী যোজক · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "adjective UI কিংবা",
+    "passed": true,
+    "observed": "Head: —\n\nCoordinating conjunction / সমন্বয়ী যোজক · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "modifiers-v62 UI কিংবা",
+    "passed": true,
+    "observed": "Head: —\n\nCoordinating conjunction / সমন্বয়ী যোজক · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "POS তথা",
+    "passed": true,
+    "observed": "CCONJ"
+  },
+  {
+    "name": "Constrained rank তথা",
+    "passed": true,
+    "observed": "CCONJ"
+  },
+  {
+    "name": "No nominal analysis তথা",
+    "passed": true,
+    "observed": "nominal/adjective APIs and generation"
+  },
+  {
+    "name": "noun UI তথা",
+    "passed": true,
+    "observed": "Head: —\n\nCoordinating conjunction / সমন্বয়ী যোজক · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "adjective UI তথা",
+    "passed": true,
+    "observed": "Head: —\n\nCoordinating conjunction / সমন্বয়ী যোজক · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "modifiers-v62 UI তথা",
+    "passed": true,
+    "observed": "Head: —\n\nCoordinating conjunction / সমন্বয়ী যোজক · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "POS অথচ",
+    "passed": true,
+    "observed": "CCONJ"
+  },
+  {
+    "name": "Constrained rank অথচ",
+    "passed": true,
+    "observed": "CCONJ"
+  },
+  {
+    "name": "No nominal analysis অথচ",
+    "passed": true,
+    "observed": "nominal/adjective APIs and generation"
+  },
+  {
+    "name": "noun UI অথচ",
+    "passed": true,
+    "observed": "Head: —\n\nCoordinating conjunction / সমন্বয়ী যোজক · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "adjective UI অথচ",
+    "passed": true,
+    "observed": "Head: —\n\nCoordinating conjunction / সমন্বয়ী যোজক · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "modifiers-v62 UI অথচ",
+    "passed": true,
+    "observed": "Head: —\n\nCoordinating conjunction / সমন্বয়ী যোজক · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "POS পরন্তু",
+    "passed": true,
+    "observed": "CCONJ"
+  },
+  {
+    "name": "Constrained rank পরন্তু",
+    "passed": true,
+    "observed": "CCONJ"
+  },
+  {
+    "name": "No nominal analysis পরন্তু",
+    "passed": true,
+    "observed": "nominal/adjective APIs and generation"
+  },
+  {
+    "name": "noun UI পরন্তু",
+    "passed": true,
+    "observed": "Head: —\n\nCoordinating conjunction / সমন্বয়ী যোজক · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "adjective UI পরন্তু",
+    "passed": true,
+    "observed": "Head: —\n\nCoordinating conjunction / সমন্বয়ী যোজক · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "modifiers-v62 UI পরন্তু",
+    "passed": true,
+    "observed": "Head: —\n\nCoordinating conjunction / সমন্বয়ী যোজক · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "POS যদি",
+    "passed": true,
+    "observed": "SCONJ"
+  },
+  {
+    "name": "Constrained rank যদি",
+    "passed": true,
+    "observed": "SCONJ"
+  },
+  {
+    "name": "No nominal analysis যদি",
+    "passed": true,
+    "observed": "nominal/adjective APIs and generation"
+  },
+  {
+    "name": "noun UI যদি",
+    "passed": true,
+    "observed": "Head: —\n\nSubordinating conjunction / অধীনতাসূচক যোজক · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "adjective UI যদি",
+    "passed": true,
+    "observed": "Head: —\n\nSubordinating conjunction / অধীনতাসূচক যোজক · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "modifiers-v62 UI যদি",
+    "passed": true,
+    "observed": "Head: —\n\nSubordinating conjunction / অধীনতাসূচক যোজক · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "POS যদিও",
+    "passed": true,
+    "observed": "SCONJ"
+  },
+  {
+    "name": "Constrained rank যদিও",
+    "passed": true,
+    "observed": "SCONJ"
+  },
+  {
+    "name": "No nominal analysis যদিও",
+    "passed": true,
+    "observed": "nominal/adjective APIs and generation"
+  },
+  {
+    "name": "noun UI যদিও",
+    "passed": true,
+    "observed": "Head: —\n\nSubordinating conjunction / অধীনতাসূচক যোজক · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "adjective UI যদিও",
+    "passed": true,
+    "observed": "Head: —\n\nSubordinating conjunction / অধীনতাসূচক যোজক · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "modifiers-v62 UI যদিও",
+    "passed": true,
+    "observed": "Head: —\n\nSubordinating conjunction / অধীনতাসূচক যোজক · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "POS যেহেতু",
+    "passed": true,
+    "observed": "SCONJ"
+  },
+  {
+    "name": "Constrained rank যেহেতু",
+    "passed": true,
+    "observed": "SCONJ"
+  },
+  {
+    "name": "No nominal analysis যেহেতু",
+    "passed": true,
+    "observed": "nominal/adjective APIs and generation"
+  },
+  {
+    "name": "noun UI যেহেতু",
+    "passed": true,
+    "observed": "Head: —\n\nSubordinating conjunction / অধীনতাসূচক যোজক · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "adjective UI যেহেতু",
+    "passed": true,
+    "observed": "Head: —\n\nSubordinating conjunction / অধীনতাসূচক যোজক · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "modifiers-v62 UI যেহেতু",
+    "passed": true,
+    "observed": "Head: —\n\nSubordinating conjunction / অধীনতাসূচক যোজক · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "POS যদিবা",
+    "passed": true,
+    "observed": "SCONJ"
+  },
+  {
+    "name": "Constrained rank যদিবা",
+    "passed": true,
+    "observed": "SCONJ"
+  },
+  {
+    "name": "No nominal analysis যদিবা",
+    "passed": true,
+    "observed": "nominal/adjective APIs and generation"
+  },
+  {
+    "name": "noun UI যদিবা",
+    "passed": true,
+    "observed": "Head: —\n\nSubordinating conjunction / অধীনতাসূচক যোজক · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "adjective UI যদিবা",
+    "passed": true,
+    "observed": "Head: —\n\nSubordinating conjunction / অধীনতাসূচক যোজক · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "modifiers-v62 UI যদিবা",
+    "passed": true,
+    "observed": "Head: —\n\nSubordinating conjunction / অধীনতাসূচক যোজক · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "POS প্রভৃতি",
+    "passed": true,
+    "observed": "PART"
+  },
+  {
+    "name": "Constrained rank প্রভৃতি",
+    "passed": true,
+    "observed": "PART"
+  },
+  {
+    "name": "No nominal analysis প্রভৃতি",
+    "passed": true,
+    "observed": "nominal/adjective APIs and generation"
+  },
+  {
+    "name": "noun UI প্রভৃতি",
+    "passed": true,
+    "observed": "Head: —\n\nEnumerative particle / তালিকা-সম্প্রসারণসূচক অব্যয় · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "adjective UI প্রভৃতি",
+    "passed": true,
+    "observed": "Head: —\n\nEnumerative particle / তালিকা-সম্প্রসারণসূচক অব্যয় · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "modifiers-v62 UI প্রভৃতি",
+    "passed": true,
+    "observed": "Head: —\n\nEnumerative particle / তালিকা-সম্প্রসারণসূচক অব্যয় · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "POS ইত্যাদি",
+    "passed": true,
+    "observed": "PART"
+  },
+  {
+    "name": "Constrained rank ইত্যাদি",
+    "passed": true,
+    "observed": "PART"
+  },
+  {
+    "name": "No nominal analysis ইত্যাদি",
+    "passed": true,
+    "observed": "nominal/adjective APIs and generation"
+  },
+  {
+    "name": "noun UI ইত্যাদি",
+    "passed": true,
+    "observed": "Head: —\n\nEnumerative particle / তালিকা-সম্প্রসারণসূচক অব্যয় · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "adjective UI ইত্যাদি",
+    "passed": true,
+    "observed": "Head: —\n\nEnumerative particle / তালিকা-সম্প্রসারণসূচক অব্যয় · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "modifiers-v62 UI ইত্যাদি",
+    "passed": true,
+    "observed": "Head: —\n\nEnumerative particle / তালিকা-সম্প্রসারণসূচক অব্যয় · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "POS খুব",
+    "passed": true,
+    "observed": "ADV"
+  },
+  {
+    "name": "Constrained rank খুব",
+    "passed": true,
+    "observed": "ADV"
+  },
+  {
+    "name": "No nominal analysis খুব",
+    "passed": true,
+    "observed": "nominal/adjective APIs and generation"
+  },
+  {
+    "name": "noun UI খুব",
+    "passed": true,
+    "observed": "Head: —\n\nDegree / focus adverb / ক্রিয়াবিশেষণ · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "adjective UI খুব",
+    "passed": true,
+    "observed": "Head: —\n\nDegree / focus adverb / ক্রিয়াবিশেষণ · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "modifiers-v62 UI খুব",
+    "passed": true,
+    "observed": "Head: —\n\nDegree / focus adverb / ক্রিয়াবিশেষণ · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "POS অত্যন্ত",
+    "passed": true,
+    "observed": "ADV"
+  },
+  {
+    "name": "Constrained rank অত্যন্ত",
+    "passed": true,
+    "observed": "ADV"
+  },
+  {
+    "name": "No nominal analysis অত্যন্ত",
+    "passed": true,
+    "observed": "nominal/adjective APIs and generation"
+  },
+  {
+    "name": "noun UI অত্যন্ত",
+    "passed": true,
+    "observed": "Head: —\n\nDegree / focus adverb / ক্রিয়াবিশেষণ · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "adjective UI অত্যন্ত",
+    "passed": true,
+    "observed": "Head: —\n\nDegree / focus adverb / ক্রিয়াবিশেষণ · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "modifiers-v62 UI অত্যন্ত",
+    "passed": true,
+    "observed": "Head: —\n\nDegree / focus adverb / ক্রিয়াবিশেষণ · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "POS কেবল",
+    "passed": true,
+    "observed": "ADV"
+  },
+  {
+    "name": "Constrained rank কেবল",
+    "passed": true,
+    "observed": "ADV"
+  },
+  {
+    "name": "No nominal analysis কেবল",
+    "passed": true,
+    "observed": "nominal/adjective APIs and generation"
+  },
+  {
+    "name": "noun UI কেবল",
+    "passed": true,
+    "observed": "Head: —\n\nDegree / focus adverb / ক্রিয়াবিশেষণ · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "adjective UI কেবল",
+    "passed": true,
+    "observed": "Head: —\n\nDegree / focus adverb / ক্রিয়াবিশেষণ · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "modifiers-v62 UI কেবল",
+    "passed": true,
+    "observed": "Head: —\n\nDegree / focus adverb / ক্রিয়াবিশেষণ · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "POS আহা",
+    "passed": true,
+    "observed": "INTJ"
+  },
+  {
+    "name": "Constrained rank আহা",
+    "passed": true,
+    "observed": "INTJ"
+  },
+  {
+    "name": "No nominal analysis আহা",
+    "passed": true,
+    "observed": "nominal/adjective APIs and generation"
+  },
+  {
+    "name": "noun UI আহা",
+    "passed": true,
+    "observed": "Head: —\n\nInterjection / আবেগসূচক অব্যয় · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "adjective UI আহা",
+    "passed": true,
+    "observed": "Head: —\n\nInterjection / আবেগসূচক অব্যয় · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "modifiers-v62 UI আহা",
+    "passed": true,
+    "observed": "Head: —\n\nInterjection / আবেগসূচক অব্যয় · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "POS উফ",
+    "passed": true,
+    "observed": "INTJ"
+  },
+  {
+    "name": "Constrained rank উফ",
+    "passed": true,
+    "observed": "INTJ"
+  },
+  {
+    "name": "No nominal analysis উফ",
+    "passed": true,
+    "observed": "nominal/adjective APIs and generation"
+  },
+  {
+    "name": "noun UI উফ",
+    "passed": true,
+    "observed": "Head: —\n\nInterjection / আবেগসূচক অব্যয় · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "adjective UI উফ",
+    "passed": true,
+    "observed": "Head: —\n\nInterjection / আবেগসূচক অব্যয় · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "modifiers-v62 UI উফ",
+    "passed": true,
+    "observed": "Head: —\n\nInterjection / আবেগসূচক অব্যয় · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "POS ছিঃ",
+    "passed": true,
+    "observed": "INTJ"
+  },
+  {
+    "name": "Constrained rank ছিঃ",
+    "passed": true,
+    "observed": "INTJ"
+  },
+  {
+    "name": "No nominal analysis ছিঃ",
+    "passed": true,
+    "observed": "nominal/adjective APIs and generation"
+  },
+  {
+    "name": "noun UI ছিঃ",
+    "passed": true,
+    "observed": "Head: —\n\nInterjection / আবেগসূচক অব্যয় · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "adjective UI ছিঃ",
+    "passed": true,
+    "observed": "Head: —\n\nInterjection / আবেগসূচক অব্যয় · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "modifiers-v62 UI ছিঃ",
+    "passed": true,
+    "observed": "Head: —\n\nInterjection / আবেগসূচক অব্যয় · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "POS বাহ",
+    "passed": true,
+    "observed": "INTJ"
+  },
+  {
+    "name": "Constrained rank বাহ",
+    "passed": true,
+    "observed": "INTJ"
+  },
+  {
+    "name": "No nominal analysis বাহ",
+    "passed": true,
+    "observed": "nominal/adjective APIs and generation"
+  },
+  {
+    "name": "noun UI বাহ",
+    "passed": true,
+    "observed": "Head: —\n\nInterjection / আবেগসূচক অব্যয় · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "adjective UI বাহ",
+    "passed": true,
+    "observed": "Head: —\n\nInterjection / আবেগসূচক অব্যয় · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "modifiers-v62 UI বাহ",
+    "passed": true,
+    "observed": "Head: —\n\nInterjection / আবেগসূচক অব্যয় · Rule-constrained category\n\nPhrase type: Not a noun/adjective phrase\n\nNo separate modifier identified.\n\nScope and limitations"
+  },
+  {
+    "name": "Enumeration বই খাতা প্রভৃতি",
+    "passed": true,
+    "observed": "Head: —\n\nOpen-ended enumeration; no single nominal head assigned · Candidate\n\nPhrase type: Enumeration\n\nExpression\tModifier / function\tEvidence / note\nপ্রভৃতি\tEnumerative particle / তালিকা-সম্প্রসারণসূচক অব্যয়\tExtends the preceding list; does not act as its noun head\nScope and limitations"
+  },
+  {
+    "name": "Enumeration বই, খাতা ইত্যাদি",
+    "passed": true,
+    "observed": "Head: —\n\nOpen-ended enumeration; no single nominal head assigned · Candidate\n\nPhrase type: Enumeration\n\nExpression\tModifier / function\tEvidence / note\nইত্যাদি\tEnumerative particle / তালিকা-সম্প্রসারণসূচক অব্যয়\tExtends the preceding list; does not act as its noun head\nScope and limitations"
+  },
+  {
+    "name": "Coordination UI",
+    "passed": true,
+    "observed": "Head: —\n\nCoordination requires constituent attachment; no single nominal head assigned · Partial\n\nPhrase type: Coordination candidate\n\nSome lexical categories or modifier relations remain uncertain. Add sentence context for further analysis.\n\nExpression\tModifier / function\tEvidence / note\nএবং\tCoordinating conjunction / সমন্বয়ী যোজক\tConnects constituents; not a noun or adjective modifier\nScope and limitations"
+  },
+  {
+    "name": "noun degree ভীষণ ঠান্ডা",
     "passed": true,
     "observed": "Adjective phrase head: ঠান্ডা\n\nAdjective head candidate · Candidate\n\nPhrase type: AdjP\n\nExpression\tModifier / function\tEvidence / note\nভীষণ\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
   },
   {
-    "name": "noun ভীষণ গরম",
+    "name": "noun degree ভীষণ গরম",
     "passed": true,
     "observed": "Adjective phrase head: গরম\n\nAdjective head candidate · Candidate\n\nPhrase type: AdjP\n\nExpression\tModifier / function\tEvidence / note\nভীষণ\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
   },
   {
-    "name": "noun খুব ঠান্ডা",
+    "name": "noun degree খুব ঠান্ডা",
     "passed": true,
     "observed": "Adjective phrase head: ঠান্ডা\n\nAdjective head candidate · Candidate\n\nPhrase type: AdjP\n\nExpression\tModifier / function\tEvidence / note\nখুব\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
   },
   {
-    "name": "noun অত্যন্ত গরম",
+    "name": "noun degree অত্যন্ত গরম",
     "passed": true,
     "observed": "Adjective phrase head: গরম\n\nAdjective head candidate · Candidate\n\nPhrase type: AdjP\n\nExpression\tModifier / function\tEvidence / note\nঅত্যন্ত\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
   },
   {
-    "name": "noun আরও ঠান্ডা",
-    "passed": true,
-    "observed": "Adjective phrase head: ঠান্ডা\n\nAdjective head candidate · Candidate\n\nPhrase type: AdjP\n\nExpression\tModifier / function\tEvidence / note\nআরও\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
-  },
-  {
-    "name": "noun বেশি গরম",
-    "passed": true,
-    "observed": "Adjective phrase head: গরম\n\nAdjective head candidate · Candidate\n\nPhrase type: AdjP\n\nExpression\tModifier / function\tEvidence / note\nবেশি\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
-  },
-  {
-    "name": "noun অতি কঠিন",
-    "passed": true,
-    "observed": "Adjective phrase head: কঠিন\n\nAdjective head candidate · Candidate\n\nPhrase type: AdjP\n\nExpression\tModifier / function\tEvidence / note\nঅতি\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
-  },
-  {
-    "name": "noun বেশ গরম",
-    "passed": true,
-    "observed": "Adjective phrase head: গরম\n\nAdjective head candidate · Candidate\n\nPhrase type: AdjP\n\nExpression\tModifier / function\tEvidence / note\nবেশ\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
-  },
-  {
-    "name": "noun একেবারে ঠান্ডা",
-    "passed": true,
-    "observed": "Adjective phrase head: ঠান্ডা\n\nAdjective head candidate · Candidate\n\nPhrase type: AdjP\n\nExpression\tModifier / function\tEvidence / note\nএকেবারে\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
-  },
-  {
-    "name": "noun ভীষণই ঠান্ডা",
-    "passed": true,
-    "observed": "Adjective phrase head: ঠান্ডা\n\nAdjective head candidate · Partial\n\nPhrase type: AdjP\n\nSome lexical categories or modifier relations remain uncertain. Add sentence context for further analysis.\n\nExpression\tModifier / function\tEvidence / note\nভীষণই\tDegree modifier\tDegree modifier + emphatic ই; Modifies a property expression rather than directly modifying the noun\nScope and limitations"
-  },
-  {
-    "name": "noun খুবই গরম",
-    "passed": true,
-    "observed": "Adjective phrase head: গরম\n\nAdjective head candidate · Partial\n\nPhrase type: AdjP\n\nSome lexical categories or modifier relations remain uncertain. Add sentence context for further analysis.\n\nExpression\tModifier / function\tEvidence / note\nখুবই\tDegree modifier\tDegree modifier + emphatic ই; Modifies a property expression rather than directly modifying the noun\nScope and limitations"
-  },
-  {
-    "name": "noun ভীষণ ঠাণ্ডা",
-    "passed": true,
-    "observed": "Adjective phrase head: ঠাণ্ডা\n\nAdjective head candidate · Partial\n\nPhrase type: AdjP\n\nSome lexical categories or modifier relations remain uncertain. Add sentence context for further analysis.\n\nExpression\tModifier / function\tEvidence / note\nভীষণ\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
-  },
-  {
-    "name": "noun অত্যন্ত সুন্দর",
-    "passed": true,
-    "observed": "Adjective phrase head: সুন্দর\n\nAdjective head candidate · Candidate\n\nPhrase type: AdjP\n\nExpression\tModifier / function\tEvidence / note\nঅত্যন্ত\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
-  },
-  {
-    "name": "adjective ভীষণ ঠান্ডা",
+    "name": "adjective degree ভীষণ ঠান্ডা",
     "passed": true,
     "observed": "Adjective phrase head: ঠান্ডা\n\nAdjective head candidate · Candidate\n\nPhrase type: AdjP\n\nExpression\tModifier / function\tEvidence / note\nভীষণ\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
   },
   {
-    "name": "adjective ভীষণ গরম",
+    "name": "adjective degree ভীষণ গরম",
     "passed": true,
     "observed": "Adjective phrase head: গরম\n\nAdjective head candidate · Candidate\n\nPhrase type: AdjP\n\nExpression\tModifier / function\tEvidence / note\nভীষণ\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
   },
   {
-    "name": "adjective খুব ঠান্ডা",
+    "name": "adjective degree খুব ঠান্ডা",
     "passed": true,
     "observed": "Adjective phrase head: ঠান্ডা\n\nAdjective head candidate · Candidate\n\nPhrase type: AdjP\n\nExpression\tModifier / function\tEvidence / note\nখুব\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
   },
   {
-    "name": "adjective অত্যন্ত গরম",
+    "name": "adjective degree অত্যন্ত গরম",
     "passed": true,
     "observed": "Adjective phrase head: গরম\n\nAdjective head candidate · Candidate\n\nPhrase type: AdjP\n\nExpression\tModifier / function\tEvidence / note\nঅত্যন্ত\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
   },
   {
-    "name": "adjective আরও ঠান্ডা",
-    "passed": true,
-    "observed": "Adjective phrase head: ঠান্ডা\n\nAdjective head candidate · Candidate\n\nPhrase type: AdjP\n\nExpression\tModifier / function\tEvidence / note\nআরও\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
-  },
-  {
-    "name": "adjective বেশি গরম",
-    "passed": true,
-    "observed": "Adjective phrase head: গরম\n\nAdjective head candidate · Candidate\n\nPhrase type: AdjP\n\nExpression\tModifier / function\tEvidence / note\nবেশি\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
-  },
-  {
-    "name": "adjective অতি কঠিন",
-    "passed": true,
-    "observed": "Adjective phrase head: কঠিন\n\nAdjective head candidate · Candidate\n\nPhrase type: AdjP\n\nExpression\tModifier / function\tEvidence / note\nঅতি\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
-  },
-  {
-    "name": "adjective বেশ গরম",
-    "passed": true,
-    "observed": "Adjective phrase head: গরম\n\nAdjective head candidate · Candidate\n\nPhrase type: AdjP\n\nExpression\tModifier / function\tEvidence / note\nবেশ\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
-  },
-  {
-    "name": "adjective একেবারে ঠান্ডা",
-    "passed": true,
-    "observed": "Adjective phrase head: ঠান্ডা\n\nAdjective head candidate · Candidate\n\nPhrase type: AdjP\n\nExpression\tModifier / function\tEvidence / note\nএকেবারে\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
-  },
-  {
-    "name": "adjective ভীষণই ঠান্ডা",
-    "passed": true,
-    "observed": "Adjective phrase head: ঠান্ডা\n\nAdjective head candidate · Partial\n\nPhrase type: AdjP\n\nSome lexical categories or modifier relations remain uncertain. Add sentence context for further analysis.\n\nExpression\tModifier / function\tEvidence / note\nভীষণই\tDegree modifier\tDegree modifier + emphatic ই; Modifies a property expression rather than directly modifying the noun\nScope and limitations"
-  },
-  {
-    "name": "adjective খুবই গরম",
-    "passed": true,
-    "observed": "Adjective phrase head: গরম\n\nAdjective head candidate · Partial\n\nPhrase type: AdjP\n\nSome lexical categories or modifier relations remain uncertain. Add sentence context for further analysis.\n\nExpression\tModifier / function\tEvidence / note\nখুবই\tDegree modifier\tDegree modifier + emphatic ই; Modifies a property expression rather than directly modifying the noun\nScope and limitations"
-  },
-  {
-    "name": "adjective ভীষণ ঠাণ্ডা",
-    "passed": true,
-    "observed": "Adjective phrase head: ঠাণ্ডা\n\nAdjective head candidate · Partial\n\nPhrase type: AdjP\n\nSome lexical categories or modifier relations remain uncertain. Add sentence context for further analysis.\n\nExpression\tModifier / function\tEvidence / note\nভীষণ\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
-  },
-  {
-    "name": "adjective অত্যন্ত সুন্দর",
-    "passed": true,
-    "observed": "Adjective phrase head: সুন্দর\n\nAdjective head candidate · Candidate\n\nPhrase type: AdjP\n\nExpression\tModifier / function\tEvidence / note\nঅত্যন্ত\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
-  },
-  {
-    "name": "modifiers-v62 ভীষণ ঠান্ডা",
+    "name": "modifiers-v62 degree ভীষণ ঠান্ডা",
     "passed": true,
     "observed": "Adjective phrase head: ঠান্ডা\n\nAdjective head candidate · Candidate\n\nPhrase type: AdjP\n\nExpression\tModifier / function\tEvidence / note\nভীষণ\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
   },
   {
-    "name": "modifiers-v62 ভীষণ গরম",
+    "name": "modifiers-v62 degree ভীষণ গরম",
     "passed": true,
     "observed": "Adjective phrase head: গরম\n\nAdjective head candidate · Candidate\n\nPhrase type: AdjP\n\nExpression\tModifier / function\tEvidence / note\nভীষণ\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
   },
   {
-    "name": "modifiers-v62 খুব ঠান্ডা",
+    "name": "modifiers-v62 degree খুব ঠান্ডা",
     "passed": true,
     "observed": "Adjective phrase head: ঠান্ডা\n\nAdjective head candidate · Candidate\n\nPhrase type: AdjP\n\nExpression\tModifier / function\tEvidence / note\nখুব\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
   },
   {
-    "name": "modifiers-v62 অত্যন্ত গরম",
+    "name": "modifiers-v62 degree অত্যন্ত গরম",
     "passed": true,
     "observed": "Adjective phrase head: গরম\n\nAdjective head candidate · Candidate\n\nPhrase type: AdjP\n\nExpression\tModifier / function\tEvidence / note\nঅত্যন্ত\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
   },
   {
-    "name": "modifiers-v62 আরও ঠান্ডা",
+    "name": "Sentence রাম এবং শ্যাম এল।",
     "passed": true,
-    "observed": "Adjective phrase head: ঠান্ডা\n\nAdjective head candidate · Candidate\n\nPhrase type: AdjP\n\nExpression\tModifier / function\tEvidence / note\nআরও\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
+    "observed": "CCONJ"
   },
   {
-    "name": "modifiers-v62 বেশি গরম",
+    "name": "Sentence বই, খাতা প্রভৃতি কিনলাম।",
     "passed": true,
-    "observed": "Adjective phrase head: গরম\n\nAdjective head candidate · Candidate\n\nPhrase type: AdjP\n\nExpression\tModifier / function\tEvidence / note\nবেশি\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
+    "observed": "PART"
   },
   {
-    "name": "modifiers-v62 অতি কঠিন",
+    "name": "Sentence বই, খাতা ইত্যাদি কিনলাম।",
     "passed": true,
-    "observed": "Adjective phrase head: কঠিন\n\nAdjective head candidate · Candidate\n\nPhrase type: AdjP\n\nExpression\tModifier / function\tEvidence / note\nঅতি\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
+    "observed": "PART"
   },
   {
-    "name": "modifiers-v62 বেশ গরম",
+    "name": "Sentence যদি বৃষ্টি হয় যাব না।",
     "passed": true,
-    "observed": "Adjective phrase head: গরম\n\nAdjective head candidate · Candidate\n\nPhrase type: AdjP\n\nExpression\tModifier / function\tEvidence / note\nবেশ\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
+    "observed": "SCONJ"
   },
   {
-    "name": "modifiers-v62 একেবারে ঠান্ডা",
+    "name": "আর and ও not locked",
     "passed": true,
-    "observed": "Adjective phrase head: ঠান্ডা\n\nAdjective head candidate · Candidate\n\nPhrase type: AdjP\n\nExpression\tModifier / function\tEvidence / note\nএকেবারে\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
+    "observed": [
+      [
+        "আর",
+        "AMBIG",
+        [
+          "CCONJ",
+          "PART",
+          "ADV",
+          "NOUN",
+          "PROPN",
+          "SCONJ"
+        ]
+      ],
+      [
+        "ও",
+        "PART",
+        [
+          "CCONJ",
+          "PART",
+          "PRON",
+          "DET"
+        ]
+      ]
+    ]
   },
   {
-    "name": "modifiers-v62 ভীষণই ঠান্ডা",
-    "passed": true,
-    "observed": "Adjective phrase head: ঠান্ডা\n\nAdjective head candidate · Partial\n\nPhrase type: AdjP\n\nSome lexical categories or modifier relations remain uncertain. Add sentence context for further analysis.\n\nExpression\tModifier / function\tEvidence / note\nভীষণই\tDegree modifier\tDegree modifier + emphatic ই; Modifies a property expression rather than directly modifying the noun\nScope and limitations"
-  },
-  {
-    "name": "modifiers-v62 খুবই গরম",
-    "passed": true,
-    "observed": "Adjective phrase head: গরম\n\nAdjective head candidate · Partial\n\nPhrase type: AdjP\n\nSome lexical categories or modifier relations remain uncertain. Add sentence context for further analysis.\n\nExpression\tModifier / function\tEvidence / note\nখুবই\tDegree modifier\tDegree modifier + emphatic ই; Modifies a property expression rather than directly modifying the noun\nScope and limitations"
-  },
-  {
-    "name": "modifiers-v62 ভীষণ ঠাণ্ডা",
-    "passed": true,
-    "observed": "Adjective phrase head: ঠাণ্ডা\n\nAdjective head candidate · Partial\n\nPhrase type: AdjP\n\nSome lexical categories or modifier relations remain uncertain. Add sentence context for further analysis.\n\nExpression\tModifier / function\tEvidence / note\nভীষণ\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
-  },
-  {
-    "name": "modifiers-v62 অত্যন্ত সুন্দর",
-    "passed": true,
-    "observed": "Adjective phrase head: সুন্দর\n\nAdjective head candidate · Candidate\n\nPhrase type: AdjP\n\nExpression\tModifier / function\tEvidence / note\nঅত্যন্ত\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
-  },
-  {
-    "name": "Auto ভীষণ ঝড়",
-    "passed": true,
-    "observed": "Head: ঝড়\n\nLexical noun candidate · Candidate\n\nPhrase type: NP\n\nExpression\tModifier / function\tEvidence / note\nভীষণ\tAdjective\tConstruction or lexical candidate\nScope and limitations"
-  },
-  {
-    "name": "Auto ভীষণ ঠান্ডা জল",
-    "passed": true,
-    "observed": "Head: জল\n\nLexical noun candidate · Candidate\n\nPhrase type: NP\n\nExpression\tModifier / function\tEvidence / note\nভীষণ\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nঠান্ডা\tAdjective\tConstruction or lexical candidate\nScope and limitations"
-  },
-  {
-    "name": "Auto ভীষণ গরম চা",
-    "passed": true,
-    "observed": "Head: চা\n\nLexical noun candidate · Candidate\n\nPhrase type: NP\n\nExpression\tModifier / function\tEvidence / note\nভীষণ\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nগরম\tAdjective\tConstruction or lexical candidate\nScope and limitations"
-  },
-  {
-    "name": "Auto আমার এই তিনটি লাল বই",
-    "passed": true,
-    "observed": "Head: বই\n\nLexical noun candidate · Candidate\n\nPhrase type: NP\n\nExpression\tModifier / function\tEvidence / note\nআমার\tPossessive determiner\tConstruction or lexical candidate\nএই\tDemonstrative\tConstruction or lexical candidate\nতিনটি\tNumeral/classifier or nominal classifier\tPrenominal numeral/classifier\nলাল\tColour adjective\tConstruction or lexical candidate\nScope and limitations"
-  },
-  {
-    "name": "Preserve nominal বইগুলোকে",
-    "passed": true,
-    "observed": "Candidate analyses are ranked by recorded base and marker evidence. Unknown roots and lexical ambiguities require confirmation.\n\nবই\nRecorded component / pronoun\nBase / মূলপদ\nবই\nCategory\nNominal candidate\nNominal structure\nN+CLF+CASE\nClassifier\nগুলো\nNumber marker\nগুলো\nMarker type\nplural classifier\nCompatibility\nShared classifier candidate; contextual interpretation\nNumber\nPlural\nSurface case possibilities\nAccusative / Dative\nকারক (case candidates; context required)\nকর্মকারক / সম্প্রদান কারক (contextual)\nবিভক্তি (case marker)\nকে\nReference\nContextually identified candidate\nHumanness\nNon-human\nAnimacy\nInanimate\nCountability\nCount\nNominal semantic constraint (not a resolved reference)\nλX[N*[বই](X) ∧ NON_ATOMIC(X) ∧ ContextIdentified(X)]\nNominal feature geometry\n\nCase does not determine thematic role independently of the verbal frame. Definiteness, specificity and quantifier scope depend on context.\n\nDownload analysis (JSON)"
-  },
-  {
-    "name": "Preserve nominal তিনজন শিক্ষক",
-    "passed": true,
-    "observed": "Candidate analyses are ranked by recorded base and marker evidence. Unknown roots and lexical ambiguities require confirmation.\n\nশিক্ষক\nRecorded component / pronoun\nBase / মূলপদ\nশিক্ষক\nCategory\nNominal candidate\nNominal structure\nNUM+CL+N\nNumeral / সংখ্যাবাচক মূলপদ\nতিন\nClassifier\nজন\nMarker type\nclassifier\nCompatibility\nShared classifier candidate; contextual interpretation\nNumber\nPlural\nCardinality\n3\nSurface case possibilities\nUnmarked\nকারক (case candidates; context required)\nকর্তৃকারক / কর্মকারক (contextual)\nবিভক্তি (case marker)\n∅\nReference\nIndefinite / scope candidate\nHumanness\nHuman\nAnimacy\nAnimate\nCountability\nCount\nNominal semantic constraint (not a resolved reference)\nλX[N*[শিক্ষক](X) ∧ CARD_3(X)]\nNominal feature geometry\n\nCase does not determine thematic role independently of the verbal frame. Definiteness, specificity and quantifier scope depend on context.\n\nDownload analysis (JSON)"
-  },
-  {
-    "name": "Uncertain খুব বই",
-    "passed": true,
-    "observed": "Head: বই\n\nLexical noun candidate · Partial\n\nPhrase type: NP\n\nSome lexical categories or modifier relations remain uncertain. Add sentence context for further analysis.\n\nExpression\tModifier / function\tEvidence / note\nখুব\tUnresolved modifier\tDegree reading requires a supported property target; a nominal quantity or other reading needs context.\nScope and limitations"
-  },
-  {
-    "name": "Uncertain খুব ঝুম্বক",
-    "passed": true,
-    "observed": "Head: ঝুম্বক\n\nHead not verified · Partial\n\nPhrase type: Unresolved\n\nSome lexical categories or modifier relations remain uncertain. Add sentence context for further analysis.\n\nExpression\tModifier / function\tEvidence / note\nখুব\tUnresolved modifier\tDegree reading requires a supported property target; a nominal quantity or other reading needs context.\nScope and limitations"
-  },
-  {
-    "name": "Single adjective preserved",
-    "passed": true,
-    "observed": "সুন্দর\nRecorded property feature\nProperty class\nproperty\nGradability\ncontext-dependent\nFormal property constraint\nλs[PROPERTY[সুন্দর](s)]\n\nProperty and degree readings are conditional on lexical sense and context.\n\nDownload analysis (JSON)"
-  },
-  {
-    "name": "Mode change refresh",
-    "passed": true,
-    "observed": "Adjective phrase head: গরম\n\nAdjective head candidate · Candidate\n\nPhrase type: AdjP\n\nExpression\tModifier / function\tEvidence / note\nভীষণ\tDegree modifier\tModifies a property expression rather than directly modifying the noun\nScope and limitations"
-  },
-  {
-    "name": "Result visible",
-    "passed": true,
-    "observed": 270.484375
-  },
-  {
-    "name": "Legacy adjective API",
-    "passed": true,
-    "observed": {
-      "base": "ঠান্ডা",
-      "known": true,
-      "kind": "scalar property",
-      "gradable": true,
-      "degree": "ভীষণ",
-      "formula": "λs[PROPERTY[ঠান্ডা](s) ∧ DEGREE_MODIFIER[ভীষণ](s)]"
-    }
-  },
-  {
-    "name": "Nominal regression status unchanged",
+    "name": "Unknown-word model preserved",
     "passed": true,
     "observed": [
       {
-        "id": "T0161",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
+        "pos": "NOUN",
+        "probability": 0.9681093430561187
       },
       {
-        "id": "T0162",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
+        "pos": "VERB",
+        "probability": 0.022427906688935947
       },
       {
-        "id": "T0163",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
+        "pos": "ADJ",
+        "probability": 0.009433689676178319
       },
       {
-        "id": "T0164",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0165",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0166",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0167",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0168",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0169",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0170",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0171",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0172",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0173",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0174",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0175",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0176",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0177",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0178",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0179",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0180",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0181",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0182",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0183",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0184",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0185",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0186",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0187",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0188",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0189",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0190",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0191",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0192",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0193",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0194",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0195",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0196",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0197",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0198",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0199",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0200",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0201",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0202",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0203",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0204",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0205",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0206",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0207",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0208",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0209",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0210",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0211",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0212",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0213",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0214",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0215",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0216",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0217",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0218",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0219",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0220",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0221",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0222",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0223",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0224",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0225",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0226",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0227",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0228",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0229",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0230",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0231",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0232",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0233",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0234",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0235",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0236",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0237",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0238",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0239",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
-      },
-      {
-        "id": "T0240",
-        "before": "PASS",
-        "after": "PASS",
-        "reason": "Specified assertion matched"
+        "pos": "ADV",
+        "probability": 2.9060578767020268e-05
       }
     ]
   },

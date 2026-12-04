@@ -1,0 +1,9 @@
+# v63.3 test and scope report
+
+- 20 reviewed ordinary-use closed-class entries: seven coordinators, four subordinators, two enumerative particles, three adverbs, four interjections.
+- Existing workbook source annotations retained; training view overrides contradictory labels for these protected entries. Rule-constrained rankings are not calibrated statistical confidence.
+- 141 targeted browser assertions and one no-captured-page-error check passed. Tested all three nominal modes, POS, nominal/adjective APIs and paradigm generation, list extenders, coordination, and degree phrases. Ambiguous আর and ও are not locked; their contextual behavior remains subject to existing rules.
+- 1,000 original fixture-backed regression assertions: 922 PASS, 46 UNRESOLVED, 12 MISMATCH, 20 FIXTURE_LIMIT. No status changed versus v63.1. Initial regression run accidentally retained modifier mode from targeted tests; reset to default noun mode and reran all cases. Final CSV reflects corrected run.
+- Local browser harness uses recovered runtime and CSV fixtures; unavailable lexicon.js supplied an empty sense fixture, as in previous audit. Live GitHub deployment and full sense-data integration not verified. Full expanded 30,000-case benchmark and statistical holdout not rerun.
+- This is not exhaustive closed-class coverage. Quoted/metalinguistic uses and rare lexical senses not covered by ordinary-use constraints. Enumeration and coordination are construction candidates, not complete parses. PART for প্রভৃতি/ইত্যাদি is an implementation convention; other tagsets may classify these differently. The existing contextual homograph problems (e.g. কারণ, সহ) are not addressed by this hotfix.
+- Background: traditional versus modern Bengali grammatical categories, https://bangla.gurukul.edu.bd/ক্রিয়াবিশেষণ-যোজক-শব্দ/ ; lexical synonymy https://en.wiktionary.org/wiki/ইত্যাদি . Rules are project-authored, not reproduced corpus annotations.

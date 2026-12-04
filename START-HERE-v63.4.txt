@@ -1,0 +1,8 @@
+Install on top of v63.3. Upload all seven runtime files to the repository root, replacing matching files. sandhi-v634.js is new. Keep previous lexical databases. After GitHub Pages deployment, Ctrl+F5. Do not upload tests or reports to public runtime.
+index.html
+pos-v50.js
+probability-v63.js
+modifiers-v62.js
+lexical-ui-v62.js
+sandhi-v634.js
+rules-ui-v44.js

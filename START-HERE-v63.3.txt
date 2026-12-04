@@ -1,0 +1,12 @@
+BodhChokro v63.3 — Closed-class constraints hotfix
+Prerequisite: v63.1 databases and v63.2 nominal update already installed.
+Replace these seven root runtime files in your existing GitHub Pages repository:
+index.html
+grammar-v25.js
+pos-v31.js
+probability-v63.js
+core-v50.js
+modifiers-v62.js
+lexical-ui-v62.js
+Commit, allow Pages deployment to complete, and hard refresh (Ctrl+F5). Do not remove or replace any existing databases. The test reports and test script are not website runtime files.
+Test: POS and Noun & Adjective Analyzer with এবং, প্রভৃতি, ইত্যাদি, বই খাতা প্রভৃতি, রাম এবং শ্যাম, ভীষণ ঠান্ডা.

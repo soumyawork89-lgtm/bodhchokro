@@ -73,6 +73,7 @@ function coarseTag(input,lookup=global.BodhVerbLookup?.lookup){const tokens=toke
   if(v?.forms?.length){const groups=new Map();for(const f of v.forms){const l=norm(f.lemma);if(!groups.has(l))groups.set(l,new Set());groups.get(l).add(f.tam);}for(const [lemma,tams] of groups){const k='VERB|'+lemma;if(cand.has(k)){const c=cand.get(k);c.features=[c.features,...tams].filter(Boolean).join('; ');c.evidence='Verb inventory / morphology';}else put('VERB',lemma,[...tams].join('; '),'Recorded inflection');}}
   // Prefer a compatible reading only when there is explicit local evidence. Otherwise keep candidates equally unresolved.
  }
+ const protectedClass=G.closedClass?.(w);if(protectedClass){cand.clear();put(protectedClass.pos,w,protectedClass.label,'Reviewed closed-class grammatical constraint');}
  const candidates=[...cand.values()];let preferred=null, preferredPOS=null, reason='';
  const choose=(pos,why)=>{const cs=candidates.filter(c=>c.pos===pos);if(!cs.length)return false;preferredPOS=pos;preferred=cs.length===1?cs[0]:null;reason=why;return true;};
  const has=(pos)=>candidates.some(c=>c.pos===pos);
