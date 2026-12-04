@@ -1,3 +1,8 @@
 #bc60-usage{max-width:100%;margin:0 0 14px;padding:12px 15px;border:1px solid #39636a;border-radius:12px;color:#c4dfd8;background:#143943;font-size:13px;line-height:1.5}#bc60-usage summary{cursor:pointer;font-weight:650;color:#f6d9a1}#bc60-usage p{margin:8px 0;color:inherit}#bc60-usage .bc60-actions{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}#bc60-usage button{font:inherit;padding:5px 10px;border:1px solid #79b5a8;border-radius:7px;color:#e7f4ef;background:#20535b;cursor:pointer;min-height:32px;width:auto}#bc60-usage button:disabled{opacity:.55;cursor:default}#bc60-usage a{color:#d6eee7;text-decoration:underline}#bc60-stats-frame{width:100%;height:225px;border:0;border-radius:8px;background:#f5faf7}@media(max-width:600px){#bc60-stats-frame{height:320px}}
 
 #bc60-usage h3{font-size:15px;color:#f6d9a1;margin:0 0 4px}#bc60-stat-status{font-size:12px;opacity:.85}#bc61-privacy{margin-top:8px}#bc61-privacy summary{font-size:12px;font-weight:400;text-decoration:underline}#bc60-stats-frame{height:215px}@media(max-width:600px){#bc60-stats-frame{height:310px}}
+/* v61 layout hotfix: statistics outside the homepage hero card. */
+#home[hidden] + #bc60-usage{display:none!important}
+#home + #bc60-usage{box-sizing:border-box;max-width:740px;margin:20px auto 0;padding:14px 18px;background:#fff;color:#35544f;border:1px solid #d6e3dd;border-radius:12px;box-shadow:none}
+#home + #bc60-usage h3{color:#174b4c}#home + #bc60-usage summary,#home + #bc60-usage a{color:#245d56}#home + #bc60-usage #bc60-stats-frame{background:#f5faf7}
+@media(max-width:600px){#home + #bc60-usage{margin:12px 0 0;padding:12px}}

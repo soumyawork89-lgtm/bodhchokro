@@ -1,2 +1,4 @@
-BodhChokro v61 — Linguistic refinement
-Requires the existing cumulative v60 installation. Upload ONLY the 10 runtime files in this ZIP to the repository root. Add linguistic-v61.js; replace the other nine. Preserve all existing databases and analytics configuration files. The embedded public configuration is retained. Do not upload the separate audit dataset. See TEST-v61.md for measured results and remaining limitations. Live site is not deployed by this package.
+BodhChokro v61 layout hotfix
+Replace index.html and analytics-v60.css in the existing v61 repository. Do not remove other files.
+Statistics moved below the homepage card; privacy settings remain collapsed. Stats hidden on analysis routes. Existing analytics configuration and tracking untouched. Homepage version label corrected to v61.
+Local Chromium: home placement, automatic iframe creation, five non-home routes, home return and collapsed privacy checked; no captured page errors. Live Google reports and deployment not verified.
