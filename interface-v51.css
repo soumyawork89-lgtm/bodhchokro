@@ -1,0 +1,13 @@
+/* v51 scoped, responsive task and result navigation */
+.bc51-bar{margin:12px 0 16px;padding:11px 12px;border:1px solid #d7e3e1;border-radius:14px;background:#f6faf9;min-width:0;max-width:100%;box-sizing:border-box;color:#173d3e}
+.bc51-caption{display:block;font-size:11px;font-weight:700;letter-spacing:.055em;text-transform:uppercase;color:#426561;margin:0 0 8px}
+.bc51-rail{display:flex;flex-wrap:wrap;align-items:center;gap:6px;min-width:0}
+.bc51-tab{font:inherit!important;font-size:13px!important;line-height:1.25!important;font-weight:600!important;min-height:40px;padding:8px 12px!important;margin:0!important;color:#214748!important;background:#fff!important;border:1px solid #c8dad6!important;border-radius:9px!important;box-shadow:none!important;white-space:normal;max-width:100%;text-align:left;cursor:pointer}
+.bc51-tab[aria-pressed="true"]{background:#145b57!important;color:white!important;border-color:#145b57!important}
+.bc51-tab:focus-visible{outline:3px solid #d49b32!important;outline-offset:2px}
+.bc51-off,.bc51-task-off,.bc51-column-off{display:none!important}
+.bc51-bar + .phase2-table-wrap{margin-top:4px}
+.bc51-bar + table{margin-top:4px}
+@media(max-width:600px){.bc51-bar{padding:9px;margin:10px 0 12px}.bc51-rail{display:flex;flex-wrap:wrap;gap:5px}.bc51-tab{font-size:12px!important;min-height:44px;padding:8px 10px!important}.bc51-caption{font-size:10px}.bc-cover-grid{gap:10px!important}.phase2-table-wrap,.bc45-aligned-wrap,.bs37-tree{max-width:100%;overflow-x:auto}.panel{min-width:0}}
+@media print{.bc51-bar{display:none!important}.bc51-off,.bc51-task-off{display:revert!important}.bc51-column-off{display:table-cell!important}}
+@media(max-width:600px){.bc51-many .bc51-rail{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#9fb9b4 transparent;padding:2px 2px 7px;scroll-snap-type:x proximity}.bc51-many .bc51-tab{flex:0 0 auto;scroll-snap-align:start;white-space:nowrap}.bc51-many .bc51-caption:after{content:' · Swipe for more';text-transform:none;letter-spacing:0;font-weight:500;color:#66827d}}
