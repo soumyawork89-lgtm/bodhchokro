@@ -1,0 +1,2 @@
+BodhChokro v59 — Approved Homepage
+Replace only index.html in the existing v58/v57 repository. Exact approved four lines implemented. Begin Your Journey retains #explore navigation. Existing animation, Bodhi and dependencies unchanged. Static text, navigation and script/style reference checks passed; browser and live deployment not tested.
