@@ -1,14 +1,14 @@
 /* Route-based workspace. Keep old module IDs, direct links and existing event handlers. */
 (()=>{'use strict';
 const $=id=>document.getElementById(id), links=[...document.querySelectorAll('.module-card[data-module]')], groups=[...document.querySelectorAll('[data-category-panel]')];
-const ids=links.map(x=>x.dataset.module), panelFor=id=>id==='semantic-lab'?'lab':id, panelIds=[...new Set(ids.map(panelFor))], cats=groups.map(g=>g.dataset.categoryPanel), titles={morphology:'Morphology Analyzer',syntax:'Syntactic Analyzer',semantics:'Semantic Analyzer',pragmatics:'Semanto-Pragmatic Analyzer'}, infos={'about':'About the project','sources-v39':'Research foundations','copyright-policy-v44':'Copyright & attribution','developer-v39':'Contact'};
+const ids=links.map(x=>x.dataset.module), panelFor=id=>id==='semantic-lab'?'lab':id, panelIds=[...new Set(ids.map(panelFor))], cats=groups.map(g=>g.dataset.categoryPanel), titles={morphology:'Morphology Analyzer',syntax:'Syntactic Analyzer',semantics:'Semantic Analyzer',pragmatics:'Semanto-Pragmatic Analyzer'}, infos={'explore':'Explore the language world','about':'About the project','sources-v39':'Research foundations','copyright-policy-v44':'Copyright & attribution','developer-v39':'Contact'};
 const catFor=id=>links.find(x=>x.dataset.module===id)?.closest('[data-category-panel]')?.dataset.categoryPanel;
 let route='home'; const marker='bodh46RouteDepth';
 function readHash(){try{return decodeURIComponent(location.hash.slice(1))||'home';}catch{return 'home';}}
 function normalize(r){if(r==='modules'||r==='workspace')return 'category-morphology'; if(r==='home'||ids.includes(r)||Object.hasOwn(infos,r)||cats.includes(r.replace(/^category-/,''))&&r.startsWith('category-'))return r;const e=$(r);if(e){const p=e.closest('main > section, footer');if(p&&Object.hasOwn(infos,p.id))return p.id;if(p&&ids.includes(p.id))return p.id;}return 'home';}
 function voice(){const v=$('voiceV34'),dock=$('bc-voice-dock');if(v&&dock&&v.parentElement!==dock){dock.append(v);const h=v.querySelector('h3');if(h)h.textContent='Voice commands';}}
 function render(r){const previous=route;route=normalize(r);const tool=ids.includes(route),cat=tool?catFor(route):route.startsWith('category-')?route.slice(9):null;
- $('home').hidden=route!=='home';$('modules').hidden=!cat||tool;$('bc-route-nav').hidden=route==='home'||tool;
+ $('home').hidden=route!=='home';$('modules').hidden=!cat||tool;$('bc-route-nav').hidden=route==='home'||route==='explore'||tool;
  $('bc53-toolnav').hidden=!tool;document.body.classList.toggle('bc53-tool-active',tool);
  if(previous!==route){$('bc53-settings').open=false;$('bc-voice-dock').open=false;}
  if(tool){const back=$('bc53-back');back.href='#category-'+cat;back.textContent='← All '+({morphology:'morphology',syntax:'syntax',semantics:'semantic',pragmatics:'pragmatics'}[cat]||'')+' tools';}

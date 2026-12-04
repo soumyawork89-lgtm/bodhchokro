@@ -1,0 +1,95 @@
+startup [] object object
+object
+PASS pos route
+PASS nominal route
+PASS analyzer route
+PASS compound route
+PASS derivation route
+PASS sandhi route
+PASS ner route
+PASS karak route
+PASS phrase route
+PASS sentence route
+PASS syntax-v34 route
+PASS semantic-parser route
+PASS semantic-lab route
+PASS lab route
+PASS no duplicate home category cards
+PASS all four nav groups
+PASS art + title + copyright
+PASS animation pause
+PASS no Meet Bodhi hero
+PASS no challenge or formula
+PASS no decorative semantic notation
+PASS single language entrance
+PASS entrance opens domain chooser
+PASS chooser morphology
+PASS chooser syntax
+PASS chooser semantics
+PASS chooser pragmatics
+PASS animation resume
+PASS hover tool menu
+PASS syntax route
+PASS Bodhi animated avatar opens chat
+PASS initial greeting
+PASS device-hour 0
+PASS device-hour 4
+PASS device-hour 5
+PASS device-hour 11
+PASS device-hour 12
+PASS device-hour 15
+PASS device-hour 16
+PASS device-hour 17
+PASS device-hour 18
+PASS device-hour 20
+PASS device-hour 21
+PASS device-hour 23
+PASS reopen no duplicate greeting
+CHAT Analyse: রাম দুটো বই পড়ল। 'Overview: রাম দুটো বই পড়ল।\n\nPOS\nরাম — PROPN\nদুটো — NUM · দুই\nবই — NOUN\nপড়ল — VERB · পড়া\n\nStructure\nসরল বাক্য (সম্ভাব্য) · \nরাম — Subject; দুটো বই — Theme\n\nMeaning\n∃X [N*⟦বই⟧(X) ∧ CARD_2(X) ∧ ∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦রাম⟧) ∧ Theme(e, X) ∧ Past(e, w₀)]]\n\nEntities\nরাম — Person\n\nResearch candidates, not validated annotations.\nAsk “show syntax”, “show gloss”, “show NER” or “show morphology” to inspect this example.\nOpen tool with example'
+PASS Analyse: রাম দুটো বই পড়ল।
+CHAT show syntax 'Syntax: রাম দুটো বই পড়ল।\n\nসরল বাক্য (সম্ভাব্য)\n[TP [NP [N রাম]] [VP [DP [Num দুটো] [NP [N বই]]] [VP [V পড়ল]]]]\nরাম — Subject / কর্তৃ\nদুটো বই — Theme / কর্ম\n\nResearch candidates, not validated annotations.\nOpen tool with example'
+PASS show syntax
+CHAT show gloss 'Interlinear gloss: রাম দুটো বই পড়ল।\n\nরাম / Ram\nদু-টো / two-CLF\nবই / book\nপড়-ল / read-PST.3\n\nResearch candidates, not validated annotations.\nOpen tool with example'
+PASS show gloss
+CHAT show NER 'Named entity candidates:\nরাম — Person (PER)\nOpen tool with example'
+PASS show NER
+CHAT show POS 'Parts of speech: রাম দুটো বই পড়ল।\n\nরাম — PROPN\nদুটো — NUM · দুই\nবই — NOUN\nপড়ল — VERB · পড়া\n\nResearch candidates, not validated annotations.\nOpen tool with example'
+PASS show POS
+CHAT show morphology 'Morphology: রাম দুটো বই পড়ল।\n\nরাম — PROPN\nNo supported segmentation returned.\nKnown lexical category; no supported suffix split\n\nদুটো — NUM\nদু + টো · বিভক্তি / বচন / নির্দেশক (প্রত্যয় নয়) [V52-I-CLF]\ninflection / classifier candidate; no outer derivation\n\nবই — NOUN\nNo supported segmentation returned.\nKnown lexical category; no supported suffix split\n\nপড়ল — VERB\nপড়-ল / read-PST.3\nContext-selected verbal morphology (not a derivational suffix analysis).\n\nResearch candidates, not validated annotations.\nOpen Suffix Analyser'
+PASS show morphology
+CHAT show rule evidence 'Rule evidence: রাম দুটো বই পড়ল।\n\nরাম — PROPN\nNo supported segmentation returned.\nKnown lexical category; no supported suffix split\n\nদুটো — NUM\nদু + টো · বিভক্তি / বচন / নির্দেশক (প্রত্যয় নয়) [V52-I-CLF] · reconstruction: matches input\ninflection / classifier candidate; no outer derivation\n\nবই — NOUN\nNo supported segmentation returned.\nKnown lexical category; no supported suffix split\n\nপড়ল — VERB\nপড়-ল / read-PST.3\nContext-selected verbal morphology (not a derivational suffix analysis).\n\nResearch candidates, not validated annotations.\nOpen Suffix Analyser'
+PASS show rule evidence
+CHAT show IPA 'Approximate IPA: ram d̪uʈo boi̯ pɔɽlo.\nOpen tool with example'
+PASS show IPA
+CHAT show grammatical roles 'Grammatical roles: রাম দুটো বই পড়ল।\n\nসরল বাক্য (সম্ভাব্য)\nরাম — Subject / কর্তৃ\nদুটো বই — Theme / কর্ম\n\nResearch candidates, not validated annotations.\nOpen tool with example'
+PASS show grammatical roles
+CHAT show syntax 'Syntax: রাম দুটো বই পড়ল।\n\nসরল বাক্য (সম্ভাব্য)\n[TP [NP [N রাম]] [VP [DP [Num দুটো] [NP [N বই]]] [VP [V পড়ল]]]]\nরাম — Subject / কর্তৃ\nদুটো বই — Theme / কর্ম\n\nResearch candidates, not validated annotations.\nOpen tool with example'
+PASS show syntax
+PASS transfer example to syntax
+CHAT analyse morphology of ভাষাবিজ্ঞানমূলকতা 'Morphology: ভাষাবিজ্ঞানমূলকতা\n\nভাষাবিজ্ঞানমূলকতা — NOUN\nভাষাবিজ্ঞানমূলক + তা · তদ্ধিত / প্রত্যয়সদৃশ গঠন [V52-D01]\nভাষাবিজ্ঞান + মূলক · তদ্ধিত / প্রত্যয়সদৃশ গঠন [V52-D15]\nRule-supported candidate; lexical meaning not verified\n\nResearch candidates, not validated annotations.\nOpen tool with example'
+PASS analyse morphology of ভাষাবিজ্ঞানমূলকতা
+CHAT analyse: ঝুম্বকতা 'Overview: ঝুম্বকতা\n\nPOS\nঝুম্বকতা — X [unresolved]\n\nStructure\nপদগুচ্ছ (পূর্ণ বাক্য নয়) · \n\n\nMeaning\nUnresolved: No complete supported syntactic candidate.\n\nEntities\nNo supported entity candidate.\n\nResearch candidates, not validated annotations.\nAsk “show syntax”, “show gloss”, “show NER” or “show morphology” to inspect this example.\nOpen tool with example'
+PASS analyse: ঝুম্বকতা
+CHAT compare "সে আসবে।" and "সে আসবে না।" 'A · সে আসবে।\nStructure: সরল বাক্য (সম্ভাব্য)\nRoles: সে — Subject\nLogical form: FUT(w₀, λw:s. ∃e [COME(e) ∧ InWorld(e, w) ∧ Agent(e, ⟦সে⟧)])\n\nB · সে আসবে না।\nStructure: সরল বাক্য (সম্ভাব্য)\nRoles: সে — Subject\nLogical form: ¬[FUT(w₀, λw:s. ∃e [COME(e) ∧ InWorld(e, w) ∧ Agent(e, ⟦সে⟧)])]\n\nThe engine returned different logical forms; entailment or contradiction is not established by this comparison. The selected sentence classifications match.\nCandidate comparison only.\nOpen Semantic Parser'
+PASS compare "সে আসবে।" and "সে আসবে না।"
+CHAT show syntax 'Syntax: সে আসবে না।\n\nসরল বাক্য (সম্ভাব্য)\n[TP [DP [Pron সে]] [NegP [Neg′ [VP [V আসবে]] [Neg⁰ [Neg না]]]]]\nসে — Subject / কর্তৃ\n\nResearch candidates, not validated annotations.\nOpen tool with example'
+PASS show syntax
+CHAT what is lambda calculus? 'Lambda calculus\nLambda notation represents functions and binds variables. In formal semantics it lets meanings combine by functional application. λx.P(x) denotes a function from individuals to truth values.\n\nExample: (λx.READ(x))(ram) → READ(ram). Here READ is an illustrative one-place predicate.\nOpen Semantic Parser'
+PASS what is lambda calculus?
+CHAT give me a reference 'Suggested reading: Heim & Kratzer (1998), Semantics in Generative Grammar; Partee, ter Meulen & Wall (1990), Mathematical Methods in Linguistics.\nOpen Semantic Parser'
+PASS give me a reference
+CHAT বাংলায় বলুন 'আমি বাংলায় উত্তর দেব।'
+PASS বাংলায় বলুন
+CHAT বিশ্লেষণ: আমি তো আজ যাব। 'সারাংশ: আমি তো আজ যাব।\n\nPOS\nআমি — PRON\nতো — PART\nআজ — ADV\nযাব — VERB · যাওয়া\n\nStructure\nসরল বাক্য (সম্ভাব্য) · \nআমি তো — Subject; আজ — Adjunct\n\nMeaning\nFUT(w₀, λw:s. ∃e [GO(e) ∧ InWorld(e, w) ∧ Agent(e, ⟦আমি⟧) ∧ Time⟦আজ⟧(e)])\n\nEntities\nআজ — Date / period\n\nএগুলি সম্ভাব্য বিশ্লেষণ, যাচাইকৃত ফল নয়।\nপরবর্তী প্রশ্নে syntax, gloss, NER বা morphology দেখতে পারেন।\nOpen tool with example'
+PASS বিশ্লেষণ: আমি তো আজ যাব।
+CHAT show pragmatics 'ওয়েবসাইটের বিশ্লেষণ: আমি তো আজ যাব।\nসম্ভাব্য লজিক্যাল ফর্ম:\nFUT(w₀, λw:s. ∃e [GO(e) ∧ InWorld(e, w) ∧ Agent(e, ⟦আমি⟧) ∧ Time⟦আজ⟧(e)])\nPragmatic contribution: তো — Commitment / discourse management: CommitInvolved(Speaker(c₀), p, c₀) · Records an involved speaker-commitment presentation of p in context c. Ordinary assertions can also involve commitment. Alternative: the prejacent does not settle the discourse issue.\nDeclarative content candidate; discourse conditions are not additional asserted conjuncts.\nবিস্তারিত ফলের জন্য পূর্ণ বিশ্লেষক খুলুন।\nOpen tool with example'
+PASS show pragmatics
+CHAT show syntax 'বাক্যতত্ত্ব: আমি তো আজ যাব।\n\nসরল বাক্য (সম্ভাব্য)\n[TP [DP [PrtP [DP [Pron আমি]] [Prt তো]]] [VP [AdvP [Adv আজ]] [VP [V যাব]]]]\nআমি তো — Subject / কর্তৃ\nআজ — Adjunct / অনির্ণীত\n\nএগুলি সম্ভাব্য বিশ্লেষণ, যাচাইকৃত ফল নয়।\nOpen tool with example'
+PASS show syntax
+PASS reset clears chat and greets once
+CHAT show syntax 'Enter a Bengali word or sentence first, then I can show Syntax.'
+PASS show syntax
+PASS mobile chooser visible
+PASS mobile no overflow
+PASS reduced motion
+page errors []
