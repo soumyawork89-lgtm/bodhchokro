@@ -1,0 +1,76 @@
+BodhChokro v52 — targeted local Chromium verification
+Actual assembled v50/v51 scripts and changed v52 scripts in declared order, data-URL loaded HTML/JS/CSS, recovered original verbs.csv and complex_predicates.csv, empty lexicon.js fixture (approved live database not available); no live GitHub deployment. Extended v51 UI retest did not complete; targeted derivation UI did complete. Syntax checks passed for the four changed JS files. 23/23 targeted assertions passed; not independent accuracy evaluation.
+startup [] object object
+object
+PASS no unsupported split জুতো
+PASS no unsupported split খাতা
+PASS no unsupported split কাটা
+PASS no unsupported split ঝুম্বকতা
+PASS no unsupported split ঝুম্বকগুলোকে
+PASS valid round trip মিষ্টতা
+PASS valid round trip সুন্দরতা
+PASS valid round trip ভাষাবিজ্ঞানমূলকতা
+PASS valid round trip গবেষণামূলকতা
+PASS recursive 2 layers
+PASS not in lexical inventory
+PASS known classifier
+PASS generation
+PASS unknown generation
+PASS known sandhi
+PASS unknown sandhi
+PASS known compound
+PASS unknown compound
+PASS POS from productive rule
+PASS unknown POS
+PASS syntax flags unknown
+PASS semantics flags unknown
+PASS unknown predicate unresolved
+passed 23 / 23
+errors []
+derivation UI True প্রকৃতি ও প্রত্যয় · ভাষাবিজ্ঞানমূলকতা
+RESULT VIEWS
+Overview
+Leipzig gloss
+Export & feedback
+All results
+
+Rule-supported candidate; lexical meaning not verified · all results are candidates
+
+শব্দ / স্তর	প্রকৃতি	প্রত্যয় / বিভক্তি	শ্রেণি	উপশ্রেণি	বিশ্লেষণ	উৎস / পদ্ধতি
+ভাষাবিজ্ঞানমূলকতা	ভাষাবিজ্ঞানমূলক	তা	তদ্ধিত / প্রত্যয়সদৃশ গঠন	ভাব/গুণ	ভাষাবিজ্ঞানমূলক + তা	Rule-supported candidate · V52-D01 · ADJ → N · round-trip passed
+Suggest correction
+
+ভাষাব
+
+Additional observed regression outputs:
+startup [] object object
+object
+জুতো ['Recorded lexical noun; no supported synchronic derivation', [], [['NOUN', 'জুতো']]]
+খাতা ['Recorded lexical noun; no supported synchronic derivation', [], [['NOUN', 'খাতা']]]
+কাটা ['Known lexical category; no supported suffix split', [], [['VERB', 'কাটানো']]]
+মিষ্টতা ['Rule-supported candidate; lexical meaning not verified', [['মিষ্টতা', 'মিষ্টি', 'তা', 'V52-D01A']], [['NOUN', 'মিষ্টতা']]]
+সুন্দরতা ['Rule-supported candidate; lexical meaning not verified', [['সুন্দরতা', 'সুন্দর', 'তা', 'V52-D01']], [['NOUN', 'সুন্দরতা']]]
+বইগুলোকে ['inflection / classifier candidate; no outer derivation', [['বইগুলোকে', 'বই', 'গুলো + কে', 'V52-I-CLF']], [['NOUN', 'বই']]]
+বইটা ['inflection / classifier candidate; no outer derivation', [['বইটা', 'বই', 'টা', 'V52-I-CLF']], [['NOUN', 'বই']]]
+দুটো ['inflection / classifier candidate; no outer derivation', [['দুটো', 'দু', 'টো', 'V52-I-CLF']], [['NUM', 'দুই']]]
+মানবিকতা ['Rule-supported alternatives; lexical identity/meaning may require context', [['মানবিকতা', 'মানবিক', 'তা', 'V52-D01']], [['NOUN', 'মানবিকতা']]]
+ভাষাবিজ্ঞানমূলকতা ['Rule-supported candidate; lexical meaning not verified', [['ভাষাবিজ্ঞানমূলকতা', 'ভাষাবিজ্ঞানমূলক', 'তা', 'V52-D01'], ['ভাষাবিজ্ঞানমূলক', 'ভাষাবিজ্ঞান', 'মূলক', 'V52-D15']], [['NOUN', 'ভাষাবিজ্ঞানমূলকতা']]]
+ঝুম্বকতা ['Unresolved: no category-supported decomposition; provide sentence context', [], [['X', '']]]
+ঝুম্বকগুলোকে ['Unresolved: no category-supported decomposition; provide sentence context', [], [['X', '']]]
+শিক্ষামূলকতা ['Rule-supported alternatives; lexical identity/meaning may require context', [['শিক্ষামূলকতা', 'শিক্ষামূলক', 'তা', 'V52-D01'], ['শিক্ষামূলক', 'শিক্ষা', 'মূলক', 'V52-D15']], [['NOUN', 'শিক্ষামূলকতা']]]
+অমলিনতা ['Unresolved: no category-supported decomposition; provide sentence context', [], [['X', '']]]
+সহযোগিতা ['Earlier hand-specified analysis candidate; not independent validation', [['সহযোগিতা', 'সহযোগী', 'তা', None]], [['NOUN', 'সহযোগিতা']]]
+লেখক ['Supplied reference analysis; not independent validation', [['লেখক', 'লিখ্', 'অক (ণক)', 'P35-R3']], [['NOUN', 'লেখক']]]
+হরি ['Whole proper name; no supported synchronic derivation', [], [['PROPN', 'হরি']]]
+হরিকে ['Proper name with contextual suffix; not derivation', [['হরিকে', 'হরি', 'কে', None]], [['PROPN', 'হরি']]]
+পাঠযোগ্য ['Rule-supported candidate; lexical meaning not verified', [['পাঠযোগ্য', 'পাঠ', 'যোগ্য', 'V52-D20']], [['ADJ', 'পাঠযোগ্য']]]
+গবেষণামূলকতা ['Rule-supported candidate; lexical meaning not verified', [['গবেষণামূলকতা', 'গবেষণামূলক', 'তা', 'V52-D01'], ['গবেষণামূলক', 'গবেষণা', 'মূলক', 'V52-D15']], [['NOUN', 'গবেষণামূলকতা']]]
+sandhi বিদ্যালয় ['বিদ্যা + আলয়']
+sandhi মহর্ষি ['মহা + ঋষি']
+sandhi ঝুম্বকালয় []
+sandhi নরেন্দ্র ['নর + ইন্দ্র']
+regression হরি দুটো বই পড়ল। [['candidate', '∃X [N*⟦বই⟧(X) ∧ CARD_2(X) ∧ ∃e [READ(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦হরি⟧) ∧ Theme(e, X) ∧ Past(e, w₀)]]']]
+regression সে না খেয়ে চলে গেল। [['candidate', '∃e [LEAVE(e) ∧ InWorld(e, w₀) ∧ Agent(e, ⟦সে⟧) ∧ Past(e, w₀) ∧ ¬[∃e₁ [EAT(e₁) ∧ InWorld(e₁, w₀) ∧ Agent(e₁, ⟦সে⟧) ∧ Before(e₁, e)]]]']]
+regression তুমি কি দরজাটা খুলতে পারবে? [['candidate', 'λq:⟨s,t⟩. PropEq(q, λw:s. FUT(w, λw′:s. ∃w′′ [AbilityAccessible(⟦তুমি⟧, w′, w′′) ∧ ∃u [N⟦দরজা⟧(u) ∧ CARD_1(u) ∧ ContextIdentified(u) ∧ ∃e [OPEN(e) ∧ InWorld(e, w′′) ∧ Agent(e, ⟦তুমি⟧) ∧ Theme(e, u)]]])) ∨ PropEq(q, λw:s. ¬[FUT(w, λw′:s. ∃w′′ [AbilityAccessible(⟦তুমি⟧, w′, w′′) ∧ ∃u [N⟦দরজা⟧(u) ∧ CARD_1(u) ∧ ContextIdentified(u) ∧ ∃e [OPEN(e) ∧ InWorld(e, w′′) ∧ Agent(e, ⟦তুমি⟧) ∧ Theme(e, u)]]])])']]
+regression আমি তো আজ যাব। [['candidate', 'FUT(w₀, λw:s. ∃e [GO(e) ∧ InWorld(e, w) ∧ Agent(e, ⟦আমি⟧) ∧ Time⟦আজ⟧(e)])']]
+errors []
