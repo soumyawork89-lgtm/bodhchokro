@@ -8,7 +8,10 @@ function readHash(){try{return decodeURIComponent(location.hash.slice(1))||'home
 function normalize(r){if(r==='modules'||r==='workspace')return 'category-morphology'; if(r==='home'||ids.includes(r)||Object.hasOwn(infos,r)||cats.includes(r.replace(/^category-/,''))&&r.startsWith('category-'))return r;const e=$(r);if(e){const p=e.closest('main > section, footer');if(p&&Object.hasOwn(infos,p.id))return p.id;if(p&&ids.includes(p.id))return p.id;}return 'home';}
 function voice(){const v=$('voiceV34'),dock=$('bc-voice-dock');if(v&&dock&&v.parentElement!==dock){dock.append(v);const h=v.querySelector('h3');if(h)h.textContent='Voice commands';}}
 function render(r){const previous=route;route=normalize(r);const tool=ids.includes(route),cat=tool?catFor(route):route.startsWith('category-')?route.slice(9):null;
- $('home').hidden=route!=='home';$('modules').hidden=!cat;$('bc-route-nav').hidden=route==='home';
+ $('home').hidden=route!=='home';$('modules').hidden=!cat||tool;$('bc-route-nav').hidden=route==='home'||tool;
+ $('bc53-toolnav').hidden=!tool;document.body.classList.toggle('bc53-tool-active',tool);
+ if(previous!==route){$('bc53-settings').open=false;$('bc-voice-dock').open=false;}
+ if(tool){const back=$('bc53-back');back.href='#category-'+cat;back.textContent='← All '+({morphology:'morphology',syntax:'syntax',semantics:'semantic',pragmatics:'pragmatics'}[cat]||'')+' tools';}
  for(const id of panelIds){const p=$(id);if(p){const on=tool&&id===panelFor(route);p.hidden=!on;p.classList.toggle('active',on);}}
  for(const id of Object.keys(infos)){const p=$(id);if(p)p.hidden=id!==route;}
  for(const g of groups)g.hidden=tool||g.dataset.categoryPanel!==cat;
@@ -16,7 +19,7 @@ function render(r){const previous=route;route=normalize(r);const tool=ids.includ
  $('bc-route-title').textContent=cat?titles[cat]:'';
  $('bc-crumb').textContent=tool?titles[cat]+' / '+links.find(a=>a.dataset.module===route).querySelector('.module-en').textContent:cat?titles[cat]:infos[route]||'';
  $('bc-page-jump').value=cat?'category-'+cat:route;
- $('bc-tool-switch').hidden=!tool;$('bc-voice-dock').hidden=!tool;$('bc-workspace-toolbar').hidden=!tool;
+ $('bc-tool-switch').hidden=true;$('bc-voice-dock').hidden=!tool;$('bc-workspace-toolbar').hidden=!tool;
  const back=$('bc-category-back');back.href=tool?'#category-'+cat:'#home';back.textContent=tool?'← All tools':'← Home';
  if(tool){const sel=$('bc-tool-select');sel.replaceChildren(...links.filter(a=>catFor(a.dataset.module)===cat).map(a=>new Option(a.querySelector('.module-en').textContent,a.dataset.module)));sel.value=route;$('bc-all-tools').href='#category-'+cat;}
  if(route==='semantic-lab'||route==='lab'){

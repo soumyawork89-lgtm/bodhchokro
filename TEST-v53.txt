@@ -1,0 +1,32 @@
+v53 targeted local Chromium verification
+HTML script order, local verb data, empty lexical-sense fixture; no live GitHub deployment or actual microphone/audio test. All four v52 updated engine scripts matched v52 SHA-256 checks.
+
+startup [] object object
+object
+PASS pos focused route
+PASS nominal focused route
+PASS analyzer focused route
+PASS compound focused route
+PASS derivation focused route
+PASS sandhi focused route
+PASS ner focused route
+PASS karak focused route
+PASS phrase focused route
+PASS sentence focused route
+PASS syntax-v34 focused route
+PASS semantic-parser focused route
+PASS semantic-lab focused route
+PASS lab focused route
+PASS settings controls accessible
+PASS IPA off
+PASS voice controls accessible
+PASS settings collapsed
+PASS return to syntax category
+PASS category to syntax
+PASS IPA preference retained on navigation
+PASS syntax result available
+PASS syntax tree tab
+PASS mobile no document overflow
+PASS semantic lab mode
+PASS pragmatics lab mode
+page errors []

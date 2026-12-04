@@ -1,0 +1,30 @@
+/* v53: keep a single navigation line above the tool, not a second workspace. */
+.bc46-routed.bc53-tool-active #bc-main{padding-top:12px}
+#bc53-toolnav{margin:0 0 10px;padding:0;min-width:0;color:#244b50}
+.bc53-navline{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#bc53-back,#bc53-settings>summary{display:inline-flex;align-items:center;min-height:36px;box-sizing:border-box;padding:7px 10px;border-radius:8px;font-size:13px;line-height:1.3;font-weight:650;color:#15564f;text-decoration:none;cursor:pointer;background:transparent;border:1px solid transparent}
+#bc53-back:hover,#bc53-settings>summary:hover{background:#e6efec;border-color:#c5dcd4}
+#bc53-back:focus-visible,#bc53-settings>summary:focus-visible{outline:2px solid #a46b19;outline-offset:2px}
+#bc53-settings{margin:0;max-width:100%;min-width:0}
+#bc53-settings>summary{list-style:none;justify-content:flex-end;float:right}
+#bc53-settings>summary::-webkit-details-marker{display:none}
+#bc53-settings[open]{flex-basis:100%}
+#bc53-settings[open]>summary{background:#e6efec;border-color:#c5dcd4}
+#bc53-settings-body{clear:both;margin-top:45px;padding:12px 14px;border:1px solid #d7e4df;border-radius:12px;background:white;box-sizing:border-box}
+.bc46-routed #bc53-settings-body .bs-toolbar{padding:0;margin:0}
+.bc46-routed #bc53-settings-body .bs-toolbar p{margin:6px 0 0;line-height:1.5;max-width:65ch}
+.bc46-routed #bc53-settings-body #bc-voice-dock{margin-top:12px}
+.bc46-routed.bc53-tool-active #bc-main>section.panel.active{margin-top:0;padding:clamp(14px,2.3vw,26px)}
+.bc53-tool-active #bc-main>section.panel.active>.eyebrow{display:none}
+.bc53-tool-active #bc-main>section.panel.active>h2{margin:0 0 10px;line-height:1.3;font-size:clamp(22px,2.5vw,29px);overflow-wrap:anywhere}
+.bc53-tool-active .bc51-bar{background:transparent;border:0;border-radius:0;padding:0 0 9px;border-bottom:1px solid #d7e3e1;margin:10px 0 13px}
+.bc53-tool-active .bc51-caption{font-size:10px;letter-spacing:.035em;margin-bottom:6px}
+@media(max-width:560px){.bc46-routed.bc53-tool-active #bc-main{padding-top:8px}.bc53-navline{gap:6px}#bc53-back,#bc53-settings>summary{min-height:44px;padding:8px 7px}.bc46-routed.bc53-tool-active #bc-main>section.panel.active{padding:14px}.bc53-tool-active .bc51-tab{font-size:12px!important}.bc53-tool-active .bc51-bar{padding:0 0 8px}.bc53-tool-active header .header-links{display:none}.bc53-tool-active header .nav-right{display:none}}
+@media print{#bc53-toolnav{display:none!important}}
+/* One-field input rows: compact microphone alongside the input, not a full-width row. */
+@media(max-width:560px){
+ .bc53-tool-active .searchrow:has(> .voice-mic-v34):not(:has(> .voice-mic-v34 ~ .voice-mic-v34)){display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:8px;align-items:start}
+ .bc53-tool-active .searchrow:has(> .voice-mic-v34):not(:has(> .voice-mic-v34 ~ .voice-mic-v34))>*{grid-column:1/-1}
+ .bc53-tool-active .searchrow:has(> .voice-mic-v34):not(:has(> .voice-mic-v34 ~ .voice-mic-v34))>:is(input,textarea){grid-column:1;width:100%;box-sizing:border-box}
+ .bc53-tool-active .searchrow:has(> .voice-mic-v34):not(:has(> .voice-mic-v34 ~ .voice-mic-v34))>.voice-mic-v34{grid-column:2;grid-row:1;width:44px;min-width:44px;min-height:44px;padding:0;margin:0;background:#edf5f2;color:#15564f;border:1px solid #c5dcd4}
+}

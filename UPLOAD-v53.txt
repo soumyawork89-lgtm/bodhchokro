@@ -1,0 +1,4 @@
+BodhChokro v53 — Focused Workspace Edition
+Prerequisite: existing v52 deployment with all prior runtime and data files.
+Extract this ZIP. In the bodhsutra repository root replace index.html and workspace-v49-lab.js, and add focus-v53.css. Commit all three together. Leave existing engines, interface-v51 files, data, and notices in place. Do not upload test fixtures. Refresh after GitHub Pages deploys.
+Individual tools now hide the duplicate category workspace and general route navigation. One category-back link plus collapsed Settings replaces these blocks. IPA and voice controls are the original nodes and event handlers. Mobile input microphone is compact. Category and information navigation remains unchanged. Mobile tool header uses the brand link for Home; category back restores tool browsing. Existing sub-tabs remain. No linguistic engine changes.
