@@ -1,0 +1,18 @@
+15 checks passed; 19 actual forms covered.
+Unconfigured: opt-in disabled and no tag
+Unconfigured: no fabricated count
+No tag before consent
+Declining does not load tag
+Opt-in inserts tag
+One page view on consent
+Every actual form mapped
+Submitted text absent in event payload
+All events fixed names and canonical URL
+Quick Bodhi question counted
+Whitespace-only submission not counted
+Withdrawal stops custom events
+Re-enabling does not duplicate pageview
+Configured report frame created
+No JS errors in isolated integration
+Mock owner service checks passed: empty cache, report metric mapping, filtered requests, cached read without API call, failed refresh retains previous report, malformed snapshot rejected, trigger deduplication. Mock values only; no live data.
+Scope: local Chromium test used the actual v59 HTML form structure and new analytics JS, with existing engine scripts/styles removed and Google requests mocked. Local storage mocked; live persistence not verified. The test origin was blocked by the browser environment. No actual Google tag transmission, GA4 authorization, production report iframe, or live GitHub deployment tested. Node mock tests exercise the server code against fake metrics; no values are shipped. Existing production linguistic engine files are untouched. The v59 1,000-case linguistic audit has not been rerun. This release addresses website usage only.
