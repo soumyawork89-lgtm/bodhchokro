@@ -1,0 +1,8 @@
+BodhChokro v64.0 — Interlinear Glossing Research Pilot
+Prerequisite for platform integration: v63.5 already installed. This is an additive patch, not a full repository.
+1. Upload index.html, gloss-lab-v64.html and gloss-research-v64.js into the existing GitHub Pages root; retain ALL other current files. The index is based on the recovered v63.5 patch; if the live index has newer edits, do not overwrite it: simply add a link to gloss-lab-v64.html from the existing Lab section instead.
+2. Open the existing Lab panel and choose Interlinear Glossing Research Lab, or open /gloss-lab-v64.html directly.
+3. For offline preview, open gloss-lab-v64.html with gloss-research-v64.js in the same folder. The main platform link requires the existing repository.
+4. Node.js QA: node test-gloss-v64.js. test-report-v64.json contains actual run results. These are authored regression tests, not independent accuracy measures.
+5. For benchmarking, export draft annotations, have a linguist independently review segmentation/glosses and metadata, then mark reviewStatus as independently-reviewed. Import an array of records in the benchmark section. M4 is assisted, not fully automatic. Do not report it as an automatic score.
+Limitations: bounded prototype lexicon and heuristic parsing; no live core integration yet; unknown items and alternatives remain explicit. No automatic IPA, no external calls; sample IPA is illustrative, manual annotations remain editable. Full website regression and deployment have not been run. Existing Leipzig and verb analyser remain unchanged.

@@ -1,0 +1,224 @@
+{
+  "version": "64.0-pilot",
+  "scope": "Developer-written regression fixtures, not an independent linguistic benchmark",
+  "targeted": {
+    "total": 20,
+    "passed": 20,
+    "results": [
+      {
+        "id": "F01",
+        "input": "সে কাজ করে।",
+        "word": "করে",
+        "expected": "do-PRS.3",
+        "observed": "do-PRS.3",
+        "status": "candidate",
+        "pass": true
+      },
+      {
+        "id": "F02",
+        "input": "সে কাজ করে বাড়ি গেল।",
+        "word": "করে",
+        "expected": "do-CVB",
+        "observed": "do-CVB",
+        "status": "candidate",
+        "pass": true
+      },
+      {
+        "id": "F03",
+        "input": "আমি বইটা পড়ি।",
+        "word": "বইটা",
+        "expected": "book-CLF",
+        "observed": "book-CLF",
+        "status": "candidate",
+        "pass": true
+      },
+      {
+        "id": "F04",
+        "input": "দুটো বই",
+        "word": "দুটো",
+        "expected": "two-CLF",
+        "observed": "two-CLF",
+        "status": "candidate",
+        "pass": true
+      },
+      {
+        "id": "F05",
+        "input": "তিনটে বই",
+        "word": "তিনটে",
+        "expected": "three-CLF",
+        "observed": "three-CLF",
+        "status": "candidate",
+        "pass": true
+      },
+      {
+        "id": "F06",
+        "input": "বইগুলো",
+        "word": "বইগুলো",
+        "expected": "book-CLF.PL",
+        "observed": "book-CLF.PL",
+        "status": "candidate",
+        "pass": true
+      },
+      {
+        "id": "F07",
+        "input": "পতাকা",
+        "word": "পতাকা",
+        "expected": "flag",
+        "observed": "flag",
+        "status": "candidate",
+        "pass": true
+      },
+      {
+        "id": "F08",
+        "input": "আমার বই",
+        "word": "আমার",
+        "expected": "1SG-GEN",
+        "observed": "1SG-GEN",
+        "status": "candidate",
+        "pass": true
+      },
+      {
+        "id": "F09",
+        "input": "আমি পড়লাম",
+        "word": "পড়লাম",
+        "expected": "read-PST.1",
+        "observed": "read-PST.1",
+        "status": "candidate",
+        "pass": true
+      },
+      {
+        "id": "F10",
+        "input": "আমি করছিলাম",
+        "word": "করছিলাম",
+        "expected": "do-PST.PROG.1",
+        "observed": "do-PST.PROG.1",
+        "status": "candidate",
+        "pass": true
+      },
+      {
+        "id": "F11",
+        "input": "রাম আর শ্যাম",
+        "word": "আর",
+        "expected": "and",
+        "observed": "and",
+        "status": "candidate",
+        "pass": true
+      },
+      {
+        "id": "F12",
+        "input": "আমি আর যাব না",
+        "word": "আর",
+        "expected": "anymore",
+        "observed": "anymore",
+        "status": "ambiguous",
+        "pass": true
+      },
+      {
+        "id": "F13",
+        "input": "সে কাজ করে না",
+        "word": "করে",
+        "expected": "do-PRS.3",
+        "observed": "do-PRS.3",
+        "status": "candidate",
+        "pass": true
+      },
+      {
+        "id": "F14",
+        "input": "আমি আর যাব না",
+        "word": "না",
+        "expected": "NEG",
+        "observed": "NEG",
+        "status": "ambiguous",
+        "pass": true
+      },
+      {
+        "id": "F15",
+        "input": "তুমি করতে পারবে",
+        "word": "করতে",
+        "expected": "do-INF",
+        "observed": "do-INF",
+        "status": "candidate",
+        "pass": true
+      },
+      {
+        "id": "F16",
+        "input": "কলমটি",
+        "word": "কলমটি",
+        "expected": "pen-CLF",
+        "observed": "pen-CLF",
+        "status": "candidate",
+        "pass": true
+      },
+      {
+        "id": "F17",
+        "input": "সে স্কুলে গেল",
+        "word": "স্কুলে",
+        "expected": "school-LOC",
+        "observed": "school-LOC",
+        "status": "candidate",
+        "pass": true
+      },
+      {
+        "id": "F18",
+        "input": "অজানাশব্দ",
+        "word": "অজানাশব্দ",
+        "expected": "UNK",
+        "observed": "UNK",
+        "status": "unresolved",
+        "pass": true
+      },
+      {
+        "id": "F19",
+        "input": "আমি করছি",
+        "word": "করছি",
+        "expected": "do-PRS.PROG.1",
+        "observed": "do-PRS.PROG.1",
+        "status": "candidate",
+        "pass": true
+      },
+      {
+        "id": "F20",
+        "input": "আপনি করবেন",
+        "word": "করবেন",
+        "expected": "do-FUT.HON",
+        "observed": "do-FUT.HON",
+        "status": "candidate",
+        "pass": true
+      }
+    ]
+  },
+  "structural": {
+    "total": 7,
+    "passed": 7,
+    "results": [
+      {
+        "name": "All outputs reconstruct original token across all 4 modes",
+        "pass": true
+      },
+      {
+        "name": "Unknown words explicitly unresolved",
+        "pass": true
+      },
+      {
+        "name": "Polarity reading remains ambiguous without discourse evidence",
+        "pass": true
+      },
+      {
+        "name": "Assisted mode marks supplied reading",
+        "pass": true
+      },
+      {
+        "name": "Morphology-only retains finite/nonfinite ambiguity",
+        "pass": true
+      },
+      {
+        "name": "Reject invalid annotation",
+        "pass": true
+      },
+      {
+        "name": "Perfect hand fixture yields exact score",
+        "pass": true
+      }
+    ]
+  }
+}
