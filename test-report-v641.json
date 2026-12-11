@@ -1,0 +1,113 @@
+{
+  "version": "64.1-scarcity",
+  "scope": "Developer-authored engineering checks only; not independent linguistic accuracy",
+  "total": 26,
+  "passed": 26,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "Draft data rejected in research mode",
+      "pass": true
+    },
+    {
+      "name": "Duplicate ID rejected",
+      "pass": true
+    },
+    {
+      "name": "Duplicate tokenised sentence rejected across splits",
+      "pass": true
+    },
+    {
+      "name": "Group leakage rejected",
+      "pass": true
+    },
+    {
+      "name": "Bad surface reconstruction rejected",
+      "pass": true
+    },
+    {
+      "name": "Unknown gold labels rejected",
+      "pass": true
+    },
+    {
+      "name": "Missing test split rejected",
+      "pass": true
+    },
+    {
+      "name": "Zero-shot learned baseline abstains",
+      "pass": true
+    },
+    {
+      "name": "Zero-budget hybrid equals fixed rules",
+      "pass": true
+    },
+    {
+      "name": "Learned baseline genuinely uses seen word annotations",
+      "pass": true
+    },
+    {
+      "name": "Learned baseline recombines observed stem and suffix",
+      "pass": true
+    },
+    {
+      "name": "Hybrid uses learned fallback on unsupported stem",
+      "pass": true
+    },
+    {
+      "name": "Finite and nonfinite rule contrast retained",
+      "pass": true
+    },
+    {
+      "name": "Unavailable budgets are skipped",
+      "pass": true
+    },
+    {
+      "name": "Three configurations per seed and budget",
+      "pass": true
+    },
+    {
+      "name": "Fixed held-out IDs unchanged",
+      "pass": true
+    },
+    {
+      "name": "Training IDs exclude test IDs",
+      "pass": true
+    },
+    {
+      "name": "Nested subsets per seed",
+      "pass": true
+    },
+    {
+      "name": "Fixed rule performance invariant over budgets and seeds",
+      "pass": true
+    },
+    {
+      "name": "Fixed rules report zero actual training tokens",
+      "pass": true
+    },
+    {
+      "name": "Reproducibility",
+      "pass": true
+    },
+    {
+      "name": "Test reference labels cannot affect inference",
+      "pass": true
+    },
+    {
+      "name": "Metric bounds and denominator",
+      "pass": true
+    },
+    {
+      "name": "Smoke report unmistakably labelled",
+      "pass": true
+    },
+    {
+      "name": "CSV summary includes all metric rows",
+      "pass": true
+    },
+    {
+      "name": "All five target budgets executed on engineering load fixture",
+      "pass": true
+    }
+  ]
+}
