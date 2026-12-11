@@ -1,0 +1,20 @@
+{
+  "dataset": "BCIG-Bench 400",
+  "version": "0.1-draft",
+  "sha256": "10ba34521d172efc6f803dd6e5fa5eb0f767e39be73ea5c68221aa12e61fa333",
+  "partitionCounts": {
+    "train": 200,
+    "test": 120,
+    "dev": 80
+  },
+  "uniqueTokenizedSentences": 400,
+  "constructionFamilies": 40,
+  "wordTokens": 1422,
+  "morphemes": 1986,
+  "structuralValidation": "passed",
+  "normalEvaluationRejectsDraft": true,
+  "independentReviewCount": 0,
+  "modelPredictionsExecuted": false,
+  "accuracy": null,
+  "limitations": "Declared construction groups checked; wider template similarity, reference linguistic quality and historical rule exposure not established."
+}

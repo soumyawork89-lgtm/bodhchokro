@@ -1,0 +1,9 @@
+﻿phenomenon,development,training,test,total
+nominal_case,10,20,20,50
+classifier_number,10,30,10,50
+finite_verbal,10,30,10,50
+nonfinite_verbal,10,20,20,50
+complex_predicate,10,20,20,50
+negation,10,30,10,50
+particles,10,30,10,50
+lexical_context,10,20,20,50
